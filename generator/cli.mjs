@@ -20,6 +20,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { SIZES, buildIndex, generatePuzzle, validatePuzzle } from './arrowword.mjs';
+import { parseTheme, generateThemed } from './crisscross.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const args = Object.fromEntries(
@@ -39,6 +40,23 @@ const index = buildIndex(lexicon, { handOnly: !args['allow-auto'] });
 
 // --theme NAME: one special puzzle where every answer comes from data/themes/NAME.txt
 // ("WORD|Clue|Clue" per line), written to public/puzzles/special-NAME.json.
+// --theme NAME (default): a criss-cross grid where every answer comes from the theme file.
+// Add --dense for the older dense grid that fills gaps from the everyday word list.
+if (args.theme && !args.dense) {
+  const words = parseTheme(fs.readFileSync(path.join(here, 'data', 'themes', `${args.theme}.txt`), 'utf8'));
+  const size = sizes[0];
+  const p = generateThemed({ words, size, seed, tries: Number(args.tries || 3000) });
+  if (!p) { console.error('no layout found'); process.exit(1); }
+  p.theme = args.theme;
+  p.title = args.title || args.theme;
+  fs.mkdirSync(soloDir, { recursive: true });
+  const out = path.join(soloDir, `special-${args.theme}.json`);
+  fs.writeFileSync(out, JSON.stringify({ size, count: 1, title: p.title, puzzles: [p] }));
+  console.log(p.rows.map((r) => r.replace(/#/g, '·')).join('\n'));
+  console.log(p.clues.map((c) => c.answer).join(' '));
+  console.log(`${p.clues.length} words, ${p.stats.letters} letter squares, ${p.stats.crossings} crossings -> ${path.relative(process.cwd(), out)}`);
+  process.exit(0);
+}
 if (args.retheme) {
   // refresh a special puzzle's clues from its theme file (after adding themed clues for gap words)
   const file = path.join(soloDir, `special-${args.retheme}.json`);

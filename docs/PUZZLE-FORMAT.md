@@ -41,19 +41,15 @@ players send their hashes and the server avoids clues either has seen.
 
 ## Special puzzles
 
-`public/puzzles/special-<theme>.json` holds one Large puzzle built from `generator/data/themes/<theme>.txt`
-(`WORD|Clue|Clue|Clue`, every clue angled at the theme). The home screen's **Special themes** button lists
-them from `public/js/specials.js`; the worker imports the same files so friend rooms can use them.
-Themes today: Christmas, Bake Off & baking, Ted Lasso, Dog breeds, Italy vacation, Canada, Thanksgiving.
+`public/puzzles/special-<theme>.json` holds one Large puzzle built only from `generator/data/themes/<theme>.txt`
+(`ANSWER|Clue|Clue|Clue`). The home screen's **Special themes** button lists them from `public/js/specials.js`;
+the worker imports the same files so friend rooms can use them. Themes: Christmas, Bake Off & baking,
+Ted Lasso, Dog breeds, Italy vacation, Canada (criss-cross) and Thanksgiving (older dense grid).
 
-    node generator/cli.mjs --theme christmas --size large --title "Christmas special" --max-gaps 40 --best 30 --tries 800
-    # add themed clues for any gap words it lists to the theme file, then
-    node generator/cli.mjs --retheme christmas
+    node generator/cli.mjs --theme dogs --size large --title "Dog breeds special" --tries 400 --seed 3
 
-Long words (the 4 anchors) always come from the theme. Short gap words may come from the main word list.
-After each fill an improvement pass (`--improve N`, default 400 rounds) clears a non-theme word and the
-words crossing it and refills that patch, keeping the change when the grid ends up with more theme words.
-`--best N` keeps searching until N puzzles qualify and saves the one with the fewest gap words.
-`--retheme` then gives the gap words the themed clues you wrote, so every clue in the puzzle is on theme.
-To add a theme: write the theme file, generate, retheme, then add it to `public/js/specials.js` and
-`worker/index.js`.
+Specials use a **criss-cross** layout (`generator/crisscross.mjs`): theme words are placed one at a time,
+each crossing words already on the board, so every answer is on theme. Squares no word uses become blank
+(a clue square with no clue). Answers can be names or phrases: `ROY KENT|...` goes in the grid as ROYKENT and
+its clues get the word lengths, "(3,4)". A word that sits inside another one on the board (ROJAS in
+DANIROJAS) is skipped. `--dense` gives the older dense grid, which fills gaps from the everyday word list.

@@ -1,498 +1,96 @@
-# Dog breeds theme: every answer, every clue angled at dogs and their breeds.
+# Dog breeds theme: almost every answer is a breed name; a few are dog words.
+# Spaces in an answer are dropped from the grid and shown as word lengths in the clue.
 # Used by: node generator/cli.mjs --theme dogs --size large --title "Dog breeds special"
-LABRADOR|Popular retriever|Guide-dog breed|Yellow or chocolate retriever
-LABRADORS|Popular retrievers|Guide-dog breed|Chocolate or yellow retrievers
-RETRIEVER|Golden or Labrador|Gun dog that fetches|Fetcher
-RETRIEVERS|Goldens and Labs|Gun dogs that fetch|Fetchers
-DALMATIAN|Spotty firehouse dog|101 of them in a film|Spotted coach dog
-DALMATIANS|Spotted dogs of film|Firehouse breed|Coach dogs with spots
-CHIHUAHUA|Tiny Mexican breed|Handbag dog|Smallest breed
-DACHSHUND|Sausage dog|Long-bodied badger hound|Wiener dog
-DACHSHUNDS|Sausage dogs|Badger hounds|Wiener dogs
-ROTTWEILER|Powerful German guard dog|Black-and-tan guard breed|Rottie
-BLOODHOUND|Scent tracker with droopy jowls|Super-sniffer|Wrinkly tracker
-GREYHOUND|Racing breed|Fastest dog|Sleek sprinter
-GREYHOUNDS|Racing dogs|Track sprinters|Sleek hounds
-SHEEPDOG|Herder of flocks|Old English ___|Collie, e.g.
-SHEEPDOGS|Flock herders|Collies, e.g.|Farm dogs
-SCHNAUZER|Bearded German breed|Whiskery terrier type|Mini ___
-POMERANIAN|Fluffy toy spitz|Pom|Tiny fox-faced fluffball
-PEKINGESE|Lion dog of China|Flat-faced toy breed|Peke
-SPRINGER|English ___ spaniel|Bouncy gun dog|Flushing spaniel
-MALAMUTE|Alaskan sled breed|Big Arctic hauler|Husky cousin
-MASTIFFS|Giant guard breeds|Huge dogs|Bullmastiff relatives
-BULLDOGS|Wrinkly British breed|Churchillian dogs|Squat dogs
-TERRIERS|Westies and Jacks|Feisty earth dogs|Ratters
-SPANIELS|Cockers and springers|Floppy-eared gun dogs|King Charles dogs
-COCKER|___ spaniel|Merry spaniel|Golden spaniel
-HUSKY|Siberian sled dog|Blue-eyed sledder|Hoarse
-COLLIE|Lassie's breed|Border ___|Herding dog
-BORDER|___ collie|___ terrier|Boundary
-BEAGLE|Snoopy's breed|Small scent hound|Baying hound
-POODLE|Curly-coated breed|Standard or toy|Pompom-clipped dog
-BOXER|Square-jawed German breed|Bouncy brindle breed|Pugilist
-BOXERS|Bouncy German breeds|Pugilists|Shorts
-PUG|Wrinkly flat-faced breed|Curly-tailed toy dog|Frowning little dog
-PUGS|Wrinkly toy dogs|Flat-faced breed|Snorting dogs
-CORGI|Royal herding breed|Welsh short-legged dog|Queen's favourite
-CORGIS|Royal dogs|Welsh herders|Short-legged breed
-SETTER|Irish ___|Red gun dog|Pointer's cousin
-SHIH|___ Tzu|Toy breed start|Lion dog start
-TZU|Shih ___|Tibetan toy dog end|Lion dog part
-LHASA|___ Apso|Tibetan city|Long-coated breed's home
-APSO|Lhasa ___|Tibetan breed|Long-haired breed
-AKITA|Japanese breed|Hachiko's breed|Spitz from Japan
-AKITAS|Japanese breeds|Loyal spitzes|Hachiko types
-SHIBA|___ Inu|Doge meme breed|Japanese spitz
-INU|Shiba ___|Dog, in Japanese|Akita ___
-CHOW|Blue-tongued breed|Lion-like Chinese dog|Grub
-CHOWS|Blue-tongued breeds|Lion-like dogs|Grub
-BASSET|___ hound|Long-eared hound|Droopy breed
-SALUKI|Ancient sighthound|Persian greyhound|Desert hound
-AFGHAN|___ hound|Silky sighthound|Woolly blanket
-BORZOI|Russian wolfhound|Elegant sighthound|Tsar's hound
-VIZSLA|Hungarian pointer|Rust-red gun dog|Velcro breed
-SPITZ|Pointy-eared type|Pomeranian, e.g.|Fluffy northern breed
-WESTIE|White Highland terrier|Scottie cousin|White terrier
-CAIRN|___ terrier|Toto's breed|Stone pile
-JACK|___ Russell|Terrier name|Lifting tool
-YORKIE|Little silky terrier|Handbag terrier|Tiny tan-and-steel dog
-LAB|Popular retriever, briefly|Golden's cousin|Black ___
-LABS|Popular retrievers|Guide dogs|Black, yellow or chocolate dogs
-GOLDEN|___ retriever|Blond, like a retriever|Gilded
-DOBERMAN|Sleek guard breed|Black-and-tan protector|Pinscher
-SHEPHERD|German ___|Herder|Alsatian, e.g.
-SHEPHERDS|German ___|Herders|Police dogs
-ALSATIAN|German shepherd|Police dog|Guard breed
-ALSATIANS|German shepherds|Police dogs|Guard breeds
-KELPIE|Australian herding dog|Aussie sheepdog|Water spirit
-HEELER|Australian cattle dog|Blue ___|Nipping herder
-CAVALIER|___ King Charles spaniel|Cheerful lap spaniel|Royalist
-NEWFIE|Giant water rescuer|Big black swimmer|Canadian giant
-WOLFHOUND|Irish giant|Tallest breed|Tsar's dog
-WOLFHOUNDS|Irish giants|Tall breeds|Sighthounds
-FOXHOUND|Pack hunter|Hunt hound|English ___
-FOXHOUNDS|Pack hunters|Hunt hounds|English ___
-DEERHOUND|Scottish sighthound|Tall rough hound|Highland hound
-HOUND|Basset or beagle|Pursue|Dog
-HOUNDS|Bassets and beagles|Pursues|Dogs
-BULL|___ terrier|___dog|Ox
-PIT|___ bull|Stone|Hole
-STAFFY|Smiley muscled terrier|Popular British bull breed|Nanny dog
-PINSCHER|Doberman ___|Miniature ___|German terrier type
-DANE|Great ___|Giant breed|Viking
-DANES|Great ___|Giant dogs|Scandinavians
+LABRADOR|Britain's favourite family retriever|Guide-dog breed in yellow, black or chocolate|Retriever named after a Canadian region
+RETRIEVER|Golden or Labrador gun dog|Fetching breed type|Flat-coated ___
+BEAGLE|Snoopy's breed|Small baying scent hound|Pack hound used for hunting hares
+POODLE|Curly-coated breed in toy, miniature and standard|Pompom-clipped show dog|Water dog behind every doodle
+BOXER|Bouncy square-jawed German breed|Brindle or fawn guard dog|Breed named for how it uses its front paws
+PUG|Flat-faced Chinese toy breed|Curly-tailed little frowner|Wrinkly snorer
+CORGI|Short-legged Welsh herder|The late Queen's favourite breed|Pembroke or Cardigan
+HUSKY|Siberian sled dog|Blue-eyed sled puller|Sled breed known for howling
+COLLIE|Lassie's breed|Rough or smooth herder|Border ___
+BASSET|Long-eared, short-legged hound|Droopy-faced scent hound|___ hound
+BASSET HOUND|Droopy-eared scent hound|Hush Puppies mascot breed|Low-slung French hound
+AKITA|Hachiko's breed|Large Japanese spitz|Loyal dog of Odate
+SHIBA INU|Doge meme breed|Small Japanese spitz|Fox-like dog from Japan
+CHOW CHOW|Blue-tongued Chinese breed|Lion-maned spitz|Breed with a stilted walk
+SHIH TZU|Lion dog of Tibet and China|Toy breed with a topknot|Long-coated lap dog
+LHASA APSO|Tibetan monastery watchdog|Long-coated Tibetan breed|Shaggy little sentinel
+PEKINGESE|Imperial Chinese lap dog|Flat-faced lion dog|Peke
+POMERANIAN|Tiny fox-faced fluffball|Toy spitz named after a Baltic region|Pom
+CHIHUAHUA|World's smallest breed|Mexican toy dog|Handbag dog with big ears
+DACHSHUND|Sausage dog|German badger hound|Wiener dog
+DALMATIAN|Spotted firehouse breed|101 of them in a Disney film|Coach dog with spots
+ROTTWEILER|Black-and-tan German guard dog|Butcher's dog of Rottweil|Rottie
+DOBERMAN|Sleek German guard breed|Pinscher named after a tax collector|Black-and-tan protector
+BULLDOG|Wrinkly British symbol of grit|Churchillian breed|Squat, jowly breed
+MASTIFF|Giant English guard breed|Heavyweight dog|Bull___
+BULLMASTIFF|Gamekeeper's night dog|Big brindle guard breed|Mastiff-bulldog cross turned breed
+GREYHOUND|Fastest breed|Track racer|Sighthound of the Waterloo Cup
+WHIPPET|Little racing sighthound|Miniature greyhound lookalike|Snap dog of the north of England
+SALUKI|Ancient Middle Eastern sighthound|Persian greyhound|Feathered-eared desert hound
+BORZOI|Russian wolfhound|Silky Russian sighthound|Tsarist hunting hound
+AFGHAN HOUND|Silky-coated sighthound|Long-haired hound from the mountains|Glamorous hound with a ring tail
+BLOODHOUND|Wrinkly super-sniffer|Scent tracker used by police|St Hubert hound
+FOXHOUND|Pack hound|English or American ___|Hunt kennel dog
+SAMOYED|Smiling white Siberian spitz|Fluffy sled breed|Sammy
+MALAMUTE|Big Alaskan sled breed|Freight-hauling spitz|Husky's heavier cousin
+NEWFIE|Giant Canadian water rescuer|Newfoundland, for short|Big black swimmer
+BERNESE|Swiss mountain dog in tricolour|Bernese mountain dog, for short|Swiss farm breed
+GREAT DANE|Giant German breed|Scooby-Doo's breed|Gentle giant
+SCHNAUZER|Bearded German breed|Whiskery breed in three sizes|Mini ___
+WEIMARANER|Grey ghost gun dog|Silver-grey German pointer|Breed in William Wegman photos
+VIZSLA|Rust-red Hungarian pointer|Velcro dog of Hungary|Magyar gun dog
+POINTER|Gun dog that freezes on scent|English ___|Breed that shows where the game is
+IRISH SETTER|Red gun dog|Red setter|Silky russet bird dog
+SETTER|English, Irish or Gordon gun dog|Bird dog that crouches|Red ___
+SPRINGER|English ___ spaniel|Bouncy flushing dog|Sniffer dog at airports, often
+SPANIEL|Floppy-eared gun dog|Cocker or springer|King Charles ___
+COCKER|Merry little spaniel|___ spaniel|Golden spaniel, often
+CAVALIER|___ King Charles spaniel|Royal toy spaniel|Gentle lap spaniel
 PAPILLON|Butterfly-eared toy dog|French toy spaniel|Butterfly dog
-BICHON|___ frise|White powder-puff dog|Fluffy toy breed
-HAVANESE|Cuban toy breed|Silky Havana dog|National dog of Cuba
-PEKE|Pekingese, briefly|Lion dog|Flat-faced pet
-POM|Fluffy toy dog, briefly|Fox-faced fluffball|Brit, to an Aussie
-POMS|Pomeranians|Fluffballs|Brits, to Aussies
-DOXIE|Dachshund, informally|Sausage dog|Wiener
-WIENER|Sausage dog|Dachshund, informally|Hot dog
-TOY|Breed group for tiny dogs|Small breed type|Chew item
-TOYS|Tiny breeds|Chew items|Squeakers
-MUTT|Mixed breed|Mongrel|Heinz 57
-MUTTS|Mixed breeds|Mongrels|Crossbreeds
-CROSS|Mixed breed|Hybrid|Annoyed
-CUR|Mongrel|Mutt|Scoundrel
-DOODLE|Poodle cross|Labradoodle, e.g.|Scribble
-LASSIE|Famous collie|TV hero dog|Girl
-TOTO|Dorothy's cairn terrier|Wizard of Oz dog|In ___
-SNOOPY|Famous beagle|Peanuts pup|Red Baron foe
-ODIE|Garfield's dog|Dopey cartoon pup|Beagle-ish friend
-REX|Common dog name|King|T. ___
-FIDO|Classic dog name|Faithful one|Rover
-ROVER|Classic dog name|Wanderer|Mars vehicle
-SPOT|Classic dog name|Dot|Notice
-BUDDY|Dog name|Pal|Friend
-MAX|Dog name|Most|Top
-BELLA|Dog name|Pretty, in Italian|Popular pet name
-DOG|Canine|Pooch|Hound
-DOGS|Canines|Pooches|Hounds
-PUP|Young dog|Whelp|Litter member
-PUPS|Young dogs|Litter|Whelps
-PUPPY|Young dog|Pup|Whelp
-WHELP|Puppy|Give birth|Cub
-LITTER|Puppies|Brood|Rubbish
-SIRE|Dog's father|Father|Your Majesty
-DAM|Dog's mother|Mother|Barrier
-STUD|Breeding dog|Sire|Earring
-BREED|Labrador, e.g.|Type|Raise
-BREEDS|Labs and pugs|Types|Raises
-KENNEL|Dog house|Dog hotel|Pen
-CRATE|Dog box|Cage|Travel box
-PEN|Dog run|Enclosure|Writer
-CAGE|Crate|Pen|Coop
-BED|Dog basket|Cushion|Cot
-BASKET|Dog bed|Hamper|Wicker
-LEAD|Dog walker's line|Leash|Guide
-LEASH|Lead|Tether|Restraint
-COLLAR|Neck band|Choker|Tag holder
-TAG|Collar ID|Label|Game
-TAGS|Collar IDs|Labels|Games
-CHIP|ID implant|Microchip|Bit
-NAME|Rex, e.g.|Title|Moniker
-BONE|Chew treat|Skeleton bit|Bury it
-BONES|Chew treats|Skeleton|Buried things
-BURY|Hide a bone|Inter|Hide
-DIG|Bury a bone|Excavate|Burrow
-DUG|Excavated|Burrowed|Delved
-HOLE|Dug spot|Pit|Burrow
-BALL|Fetch item|Sphere|Toy
-BALLS|Fetch items|Spheres|Toys
-STICK|Fetch item|Twig|Branch
-STICKS|Fetch items|Twigs|Branches
-FETCH|Bring back|Retrieve|Game
-CATCH|Grab the ball|Snag|Snare
-CHEW|Gnaw|Bite|Munch
-CHEWS|Gnaws|Bites|Treats
-GNAW|Chew|Nibble|Wear
-BITE|Nip|Snap|Chomp
-BITES|Nips|Snaps|Chomps
-NIP|Little bite|Pinch|Sip
-SNAP|Bite|Crack|Snarl
-TREAT|Reward|Biscuit|Goody
-TREATS|Rewards|Biscuits|Goodies
-FOOD|Kibble|Chow|Grub
-KIBBLE|Dry dog food|Biscuits|Pellets
-BOWL|Dog dish|Basin|Dish
-BOWLS|Dog dishes|Basins|Dishes
-DISH|Bowl|Plate|Dog's dinner
-WATER|Bowl filler|Drink|H2O
-DRINK|Lap water|Sip|Beverage
-LAP|Drink like a dog|Knees|Circuit
-LICK|Dog kiss|Lap|Slurp
-LICKS|Dog kisses|Laps|Slurps
-DROOL|Slobber|Dribble|Salivate
-SNIFF|Smell|Nose about|Inhale
-SNIFFS|Smells|Noses|Inhales
-SCENT|Trail|Smell|Odour
-SMELL|Scent|Whiff|Sniff
-NOSE|Sniffer|Snout|Smeller
-NOSES|Sniffers|Snouts|Smellers
-SNOUT|Muzzle|Nose|Snoot
-MUZZLE|Snout|Mouth guard|Gag
-JOWL|Droopy cheek|Jaw|Dewlap
-JOWLS|Droopy cheeks|Jaws|Dewlaps
-FANG|Canine tooth|Tusk|Long tooth
-FANGS|Canine teeth|Tusks|Long teeth
-TEETH|Fangs|Biters|Dentition
-TOOTH|Fang|Canine|Molar
-EAR|Floppy feature|Lug|Listener
-EARS|Floppy features|Lugs|Listeners
-FLOPPY|Like spaniel ears|Droopy|Limp
-TAIL|Wagger|Rear end|Follow
-TAILS|Waggers|Rear ends|Follows
-WAG|Tail motion|Shake|Joker
-WAGS|Tail motions|Shakes|Jokers
-PAW|Foot|Shake hands|Pad
-PAWS|Feet|Pads|Mitts
-PAD|Paw cushion|Foot|Flat
-PADS|Paw cushions|Feet|Flats
-CLAW|Nail|Talon|Scratch
-CLAWS|Nails|Talons|Scratches
-NAIL|Claw|Talon|Peg
-NAILS|Claws|Talons|Pegs
-FUR|Coat|Pelt|Hair
-COAT|Fur|Pelt|Jacket
-COATS|Furs|Pelts|Jackets
-HAIR|Fur|Shedding stuff|Coat
-SHED|Moult|Lose fur|Outbuilding
-SHEDS|Moults|Loses fur|Outbuildings
-MOULT|Shed|Lose fur|Change coat
-CURLY|Like a poodle|Coiled|Wavy
-WIRY|Like a terrier coat|Coarse|Sinewy
-SILKY|Like an Afghan's coat|Smooth|Glossy
-FLUFFY|Like a Pomeranian|Fuzzy|Soft
-FLUFF|Pom fur|Fuzz|Down
-SHAGGY|Like a sheepdog|Hairy|Unkempt
-SMOOTH|Short-coated|Sleek|Silky
-SLEEK|Like a greyhound|Glossy|Streamlined
-SPOTS|Dalmatian marks|Dots|Patches
-SPOTTY|Like a Dalmatian|Dotty|Patchy
-MERLE|Marbled coat pattern|Blue ___|Dappled coat
-TAN|Black-and-___|Bronze|Beige
-BLACK|Lab colour|Dark|Ebony
-YELLOW|Lab colour|Golden|Lemon
-BROWN|Chocolate lab hue|Tan|Coffee colour
-WHITE|Westie colour|Snowy|Pale
-RED|Setter colour|Russet|Ruby
-GREY|Weimaraner colour|Silver|Ashen
-FAWN|Pug colour|Light tan|Baby deer
-CREAM|Pale coat|Off-white|Dairy
-BLUE|Merle shade|Slate|Sad
-BARK|Woof|Yap|Tree skin
-BARKS|Woofs|Yaps|Tree skins
-WOOF|Bark|Ruff|Dog's word
-RUFF|Bark|Woof|Collar
-YAP|Small-dog bark|Yelp|Chatter
-YAPS|Small-dog barks|Yelps|Chatters
-YIP|Yelp|Squeal|High bark
-YELP|Yip|Squeal|Cry
-HOWL|Wolf cry|Bay|Wail
-HOWLS|Wolf cries|Bays|Wails
-BAY|Hound's howl|Howl|Inlet
-GROWL|Snarl|Rumble|Grumble
-GROWLS|Snarls|Rumbles|Grumbles
-SNARL|Growl|Tangle|Bare teeth
-WHINE|Whimper|Moan|Grizzle
-PANT|Heavy breath|Gasp|Huff
-PANTS|Gasps|Huffs|Trousers
-WALK|Daily outing|Stroll|Amble
-WALKS|Daily outings|Strolls|Ambles
-WALKER|Dog ___|Rambler|Hiker
-STROLL|Walk|Amble|Saunter
-PARK|Walk spot|Green|Garden
-RUN|Dash|Sprint|Race
-RUNS|Dashes|Sprints|Races
-JOG|Run|Trot|Nudge
-TROT|Jog|Gait|Pace
-GAIT|Trot|Stride|Walk
-CHASE|Pursue|Hunt|Run after
-CHASED|Pursued|Hunted|Ran after
-CAT|Chased pet|Feline|Moggie
-CATS|Chased pets|Felines|Moggies
-SQUIRREL|Chased critter|Tree climber|Nut hoarder
-RABBIT|Chased critter|Bunny|Hare
-HARE|Coursing target|Jackrabbit|Race lure
-FOX|Hunt quarry|Vixen|Tod
-DUCK|Retrieved bird|Waterfowl|Dodge
-DUCKS|Retrieved birds|Waterfowl|Dodges
-BIRD|Gun dog's quarry|Fowl|Flyer
-GAME|Gun dog's quarry|Fowl|Sport
-GUN|___ dog|Rifle|Shotgun
-HUNT|Track game|Chase|Search
-HUNTER|Gun dog owner|Tracker|Chaser
-TRACK|Scent trail|Follow|Race course
-TRAIL|Scent line|Track|Path
-POINT|Gun dog's freeze|Aim|Tip
-FLUSH|Spaniel's job|Drive out|Blush
-HERD|Collie's job|Flock|Drove
-FLOCK|Sheep|Herd|Throng
-SHEEP|Collie's charges|Flock|Ewes
-GUARD|Protect|Watch|Sentry
-GUARDS|Protects|Watches|Sentries
-WATCH|Guard|Look out|Clock
-POLICE|___ dog|Cops|Law
-RESCUE|Save|Adopt|Free
-ADOPT|Take in|Rehome|Foster
-HOME|Forever ___|House|Base
-HOUSE|Dog___|Home|Abode
-VET|Animal doctor|Check|Old soldier
-VETS|Animal doctors|Checks|Veterans
-JAB|Vaccine|Shot|Poke
-FLEA|Itchy pest|Parasite|Hopper
-FLEAS|Itchy pests|Parasites|Hoppers
-TICK|Parasite|Mark|Moment
-TICKS|Parasites|Marks|Moments
-ITCH|Flea result|Scratch|Urge
-ITCHY|Flea-bitten|Scratchy|Twitchy
-WORM|Deworm|Parasite|Wriggler
-BATH|Dog wash|Tub|Soak
-WASH|Bath|Clean|Rinse
-GROOM|Brush a dog|Tidy|Bridegroom
-BRUSH|Groom|Comb|Stroke
-COMB|Brush|Groom|Rake
-CLIP|Trim|Shear|Cut
-TRIM|Clip|Cut|Neat
-SHOW|Crufts, e.g.|Display|Exhibit
-SHOWS|Crufts and others|Displays|Exhibits
-CRUFTS|Big British dog show|Best in Show venue|Birmingham show
-RING|Show ___|Arena|Circle
-BEST|___ in Show|Top|Finest
-JUDGE|Show assessor|Critic|Referee
-PRIZE|Rosette|Award|Trophy
-TROPHY|Cup|Prize|Award
-TRICK|Roll over, e.g.|Stunt|Feat
-TRICKS|Party pieces|Stunts|Feats
-SIT|Basic command|Be seated|Rest
-STAY|Basic command|Remain|Wait
-HEEL|Walk close command|Foot back|Cad
-DOWN|Lie ___!|Below|Fluff
-COME|Recall command|Approach|Arrive
-SPEAK|Bark on command|Talk|Say
-BEG|Sit up and plead|Plead|Ask
-ROLL|___ over|Turn|Tumble
-OVER|Roll ___|Done|Above
-SHAKE|Paw trick|Wobble|Tremble
-TRAIN|Teach a pup|Coach|School
-CLICK|Trainer's sound|Tick|Snap
-GOOD|___ boy!|Fine|Nice
-BOY|Good ___!|Lad|Male pup
-GIRL|Good ___!|Lass|Female pup
-NO|Firm command|Nay|Not
-PET|Dog, e.g.|Stroke|Favourite
-PETS|Dogs and cats|Strokes|Favourites
-PAT|Stroke|Tap|Dab
-STROKE|Pat|Caress|Pet
-RUB|Belly ___|Massage|Stroke
-BELLY|___ rub|Tummy|Stomach
-TUMMY|Belly|Stomach|Gut
-CUDDLE|Hug|Snuggle|Embrace
-HUG|Cuddle|Embrace|Squeeze
-LOVE|Puppy ___|Affection|Adore
-LOYAL|Faithful|True|Devoted
-FAITHFUL|Loyal, like Fido|True|Devoted
-TRUE|Loyal|Faithful|Real
-FRIEND|Man's best ___|Pal|Companion
-MATE|Pal|Buddy|Friend
-PAL|Buddy|Friend|Chum
-CHUM|Pal|Mate|Buddy
-POOCH|Dog|Hound|Mutt
-DOGGY|Canine|___ bag|___ paddle
-DOGGO|Dog, online|Pupper|Woofer
-PUPPER|Small dog, online|Doggo|Pup
-CANINE|Dog|Fang|Doggy
-WOLF|Dog's ancestor|Gobble|Lupine
-WOLVES|Wild ancestors|Gobblers|Pack animals
-PACK|Dog group|Gang|Bag
-DINGO|Wild Australian dog|Outback canine|Native dog
-JACKAL|Wild canine|African scavenger|Golden ___
-COYOTE|Wild canine|Prairie wolf|Howler
-FERAL|Wild|Untamed|Stray
-STRAY|Lost dog|Wander|Homeless pet
-LOST|Missing|Strayed|Gone
-SLED|Husky team's haul|Toboggan|Snow ride
-SNOW|Husky habitat|Flakes|Winter white
-TEAM|Sled dog group|Squad|Side
-MUSH|Sled cry|Porridge|Drive dogs
-ARCTIC|Husky home|Polar|Icy
-FARM|Collie's home|Ranch|Holding
-GUIDE|___ dog|Lead|Steer
-BLIND|Guide dog's partner|Sightless|Shade
-SAFE|Secure|Guarded|Protected
-BRAVE|Rescue dog trait|Bold|Valiant
-SMART|Like a collie|Clever|Bright
-CLEVER|Smart|Bright|Quick
-DOPEY|Dim|Dozy|Slow
-LAZY|Like a basset|Idle|Slothful
-NAP|Doze|Snooze|Kip
-NAPS|Dozes|Snoozes|Kips
-SLEEP|Doze|Slumber|Rest
-SNOOZE|Nap|Doze|Kip
-SNORE|Pug noise|Rumble|Saw logs
-SNORES|Pug noises|Rumbles|Saws logs
-TIRED|Pooped|Weary|Worn
-POOPED|Tired|Worn out|Spent
-BAG|Poop ___|Sack|Pouch
-BIN|Dog waste ___|Trash|Rubbish
-MESS|Accident|Muddle|Clutter
-MUD|Messy paws|Dirt|Mire
-MUDDY|Messy-pawed|Dirty|Murky
-DIRTY|Muddy|Grimy|Soiled
-WET|Soggy|Damp|Soaked
-SWIM|Lab activity|Paddle|Bathe
-PADDLE|Doggy ___|Swim|Oar
-POND|Swimming spot|Pool|Lake
-STICKY|Muddy|Gooey|Tacky
-BOWWOW|Bark|Woof|Dog, in baby talk
-WOOFS|Barks|Yaps|Ruffs
-HOT|___ dog|Warm|Spicy
-TOP|___ dog|Best|Lid
-UNDER|___dog|Below|Beneath
-LAPDOG|Pampered pet|Toy dog|Sycophant
-HOTDOG|Frankfurter|Show off|Wiener
-DOGHOUSE|Kennel|Trouble spot|Kennel, in trouble
-WATCHDOG|Guard dog|Monitor|Overseer
-PATTERDALE|Fell terrier|Lakeland earth dog|Black working terrier
-WEIMARANER|Grey ghost gun dog|Silver-coated pointer|German grey dog
-STAFFORD|Bull terrier town|Staffie's county town|English town
-LEONBERGER|Giant lion-like German breed|Gentle giant|Lion dog
-BLOODLINE|Pedigree|Lineage|Ancestry
-PEDIGREE|Breeding record|Lineage|Purebred papers
-PUREBRED|Pedigreed|Thoroughbred|Pure line
-CROSSBRED|Mixed|Hybrid|Of two breeds
-FOXTERRIER|Wire-coated hunting dog|Tintin's breed|Snowy's breed
-DOGTOOTH|Houndstooth check|Pattern|Canine tooth
-AH|Sigh from a dog having its ears scratched|Oh|Aha
-OH|Good boy! reaction|Ah|Wow
-OF|Best ___ Breed|About|From
-TO|Fetch it back ___ me|Bound for|Until
-SO|Who's ___ good? You are!|Very|Thus
-IS|Who ___ a good boy?|Exists|Lives
-ARE|Who ___ the good dogs?|Exist|Be
-US|The family a dog adopts|We|Ourselves
-WE|A dog's people|Us|Ourselves
-ME|Throw it to ___!|Myself|I
-IT|Fetch ___!|Tag|The thing
-AT|Bark ___ the postman|Located|In
-ON|Lead ___|Atop|Switched in
-IN|Let the dog ___|Home|Trendy
-UP|Paws ___!|Awake|Higher
-OK|Good enough|All right|Fine
-YES|Walkies? ___!|Aye|Agreed
-BE|Let sleeping dogs ___|Exist|Live
-DO|Party|Act|Hairstyle, at the groomer's
-GO|Off-lead command|Leave|Run
-HI|Greeting at the door|Hello|Hey
-YO|Hey there, pup|Hey|Hi
-OW|Puppy-teeth cry|Ouch|Yelp
-EL|Spanish article|Letter after K|Chicago train
-LA|Note in a howl|Sixth note|Sing-song syllable
-FA|Note in a howl|Fourth note|Do-re-mi note
-MI|Note in a howl|Third note|Me, musically
-RE|Note in a howl|Second note|About
-AX|Axe, in the US|Chop|Hatchet
-OX|Strong beast|Bull|Yoked animal
-EGO|Show dog's swagger|Self|Pride
-ARC|Path of a thrown ball|Curve|Bow
-AIR|Head-out-of-the-window joy|Breeze|Sky
-SALT|Winter grit, hard on paws|Seasoning|Sodium
-TEA|Doggy biscuit time|Cuppa|Brew
-ALE|Pint at a dog-friendly pub|Beer|Bitter
-MAMA|Mother of the litter|Mum|Mother
-IDEA|Thought|Notion|Plan
-LEFT|Heel side|Port|Departed
-SET|Pointer's frozen pose|Ready|Put down
-LOT|Rescue ___|Plenty|Many
-RATE|Grade|Speed|Rank
-LINER|Crate ___|Lining|Ship
-GURU|Dog whisperer|Expert|Mentor
-LESS|Fewer|Minus|Not as much
-EYE|Puppy-dog ___s|Peeper|Watch
-EYES|Puppy-dog ___|Peepers|Watchers
-TOE|Paw digit|Digit|Claw holder
-TOES|Paw digits|Digits|Claw holders
-LEG|Cocked limb|Limb|Pin
-LEGS|Four of them|Limbs|Pins
-ARM|Throwing limb|Limb|Sleeve filler
-ALL|Dogs go to heaven, ___ of them|Everyone|Every one
-ONE|Best friend, number ___|Single|Unit
-TWO|Pair of pups|Pair|Duo
-TEN|Pups in a big litter|Decade|Number
-SEA|Beach walk sight|Ocean|Main
-SAND|Beach walk ground|Grit|Beach
-ODD|Like mismatched eyes|Strange|Uneven
-OLD|Like a grey-muzzled dog|Aged|Senior
-NEW|Like a puppy|Fresh|Brand ___
-ERA|Age|Epoch|Period
-AGE|Dog years|Era|Grow old
-AGED|Grey-muzzled|Old|Elderly
-EASE|Comfort|Relax|Rest
-ROSE|Woke from a nap|Got up|Bloom
-SEAT|Dog's spot on the sofa|Chair|Place
-SOFA|Forbidden dog bed|Couch|Settee
-RUG|Hearth napping spot|Mat|Carpet
-MAT|Door ___|Rug|Bed
-DOOR|Scratched at|Entrance|Portal
-GATE|Garden barrier|Entrance|Barrier
-YARD|Dog run|Garden|Back ___
-LAWN|Dog's playground|Grass|Green
-GRASS|Lawn|Turf|Green stuff
-REMOTE|Chewed-up TV gadget|Far-off|Clicker
-DEMO|Agility ___ at a show|Sample|Trial run
-MOTOR|Car a dog rides in|Engine|Drive
-MINI|___ schnauzer|Little|___ dachshund
-IDOL|Lassie, to fans|Hero|Star
-COLORS|Merle and brindle, e.g.|Hues|Coat shades
-SON|Pup of a champion sire|Boy|Junior
-ARROW|Dog-park signpost|Dart|Pointer
-AREA|Off-lead ___|Zone|Region
-REST|Snooze after walkies|Relax|Nap
-DUKE|Classic big-dog name|Nobleman|Peer
-ARMOR|Protection|Plating|Knight's suit
-WATTS|Heat-lamp ratings|Power units|Bulb units
-YE|Old "you"|Thee|You lot
-QUOTE|Every dog has its day, e.g.|Saying|Cite
-MINOR|Lesser|Small|Not major
+MALTESE|White silky toy breed|Mediterranean lap dog|Ancient toy dog of an island
+HAVANESE|Cuban toy breed|National dog of Cuba|Silky Havana lap dog
+BICHON FRISE|White powder-puff breed|Curly white lap dog|Tenerife's little dog
+YORKIE|Yorkshire terrier, for short|Tiny tan-and-steel terrier|Handbag terrier
+WESTIE|West Highland white terrier|White Scottish terrier|Cesar dog food breed
+SCOTTIE|Black Scottish terrier|Monopoly token breed|Aberdeen terrier
+CAIRN|Toto's breed|Scottish terrier from the rock piles|___ terrier
+JACK RUSSELL|Feisty little fox terrier|Parson's terrier|Eddie's breed in Frasier
+AIREDALE|King of terriers|Big Yorkshire terrier|Waterside terrier
+BEDLINGTON|Lamb-like terrier|Northumberland terrier|Terrier with a pear-shaped head
+STAFFIE|Staffordshire bull terrier|Smiley muscled terrier|Nanny dog
+BULL TERRIER|Egg-faced terrier|Target's mascot breed|Spuds MacKenzie's breed
+PIT BULL|American bull breed|Muscular terrier type|Banned breed in the UK
+KELPIE|Australian sheepdog|Red Dog's breed|Aussie herder
+BLUE HEELER|Australian cattle dog|Bluey's breed|Nippy Aussie herder
+SHELTIE|Shetland sheepdog|Mini collie lookalike|Island herder
+LURCHER|Sighthound cross|Poacher's dog|Greyhound mix
+BASENJI|Barkless African breed|Yodelling hound|Congo dog
+SHAR PEI|Very wrinkly Chinese breed|Hippo-faced dog|Blue-tongued wrinkle dog
+LEONBERGER|Lion-like German giant|Big shaggy water dog|Breed from Leonberg
+KOMONDOR|Dreadlocked Hungarian guard dog|Mop dog|White corded flock guardian
+PULI|Small corded Hungarian herder|Little mop dog|Dreadlocked sheepdog
+ALSATIAN|German shepherd, in old British usage|Police dog|Rin Tin Tin's breed
+SHEPHERD|German ___|Australian ___|Anatolian ___
+KEESHOND|Dutch barge dog|Wolfish grey spitz|Spectacled spitz
+ELKHOUND|Norwegian hunting spitz|Grey Nordic hound|Moose hunter's dog
+MALINOIS|Belgian police dog|Belgian shepherd|Military dog
+CANE CORSO|Italian mastiff|Roman guardian breed|Big Italian guard dog
+WOLFHOUND|Tallest breed|Irish ___|Russian ___
+DEERHOUND|Scottish sighthound|Rough-coated coursing hound|Highland hound
+PINSCHER|Miniature ___|Doberman ___|German terrier type
+SPITZ|Pointy-eared northern type|Japanese ___|Finnish ___
+TERRIER|Earth dog|Westie or Yorkie|Feisty ratter
+HOUND|Beagle or basset|Scent or sight dog|Pack dog
+DOODLE|Poodle cross|Labra___|Cockapoo, e.g.
+COCKAPOO|Cocker and poodle cross|Curly crossbreed|Popular doodle
+PUGGLE|Pug and beagle cross|Wrinkly crossbreed|Designer hound mix
+DINGO|Australia's wild dog|Outback canine|Native dog Down Under
+PUPPY|Young dog|Whelp|Litter member
+KENNEL|Dog house|Boarding place|___ Club
+CRUFTS|Big British dog show|Best in Show contest|Birmingham dog show
+PEDIGREE|Breeding papers|Purebred line|Show-dog record
+WALKIES|Word that sets tails wagging|Dog stroll|Lead time
+FETCH|Bring back the ball|Retriever's game|Stick game

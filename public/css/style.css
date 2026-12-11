@@ -238,7 +238,7 @@ body[data-screen=game] #app { max-width: 1680px; }
 }
 .cell { position: relative; background: var(--cell); border-radius: 5px; display: grid; place-items: center; cursor: pointer; transition: background .15s; }
 .cell.sq { background: var(--clue-bg); color: var(--clue-ink); display: flex; flex-direction: column; overflow: visible; }
-.cell.sq.empty { cursor: default; background: #8f88c9; }
+.cell.sq.empty { cursor: default; background: rgba(255, 255, 255, .05); box-shadow: none; border-color: transparent; }
 .sq .ct {
   flex: 1; width: 100%; display: flex; align-items: center; justify-content: center; text-align: center; position: relative; min-height: 0;
   font: 800 max(7px, calc(var(--cell-size) * .2))/1.05 var(--font-body); letter-spacing: -.01em; padding: 1px 2px;
