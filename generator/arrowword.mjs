@@ -374,6 +374,8 @@ function fill(slots, w, h, idx, rand, opts) {
   const assigned = new Array(slots.length).fill(null);
   const usedWords = new Set();
   let nodes = 0;
+  let budget = opts.maxNodes;
+  let collect = null;
   const avoid = opts.avoid || new Map();
 
   const pattern = (s) => s.cells.map(([r, c]) => grid[r][c]);
@@ -399,7 +401,7 @@ function fill(slots, w, h, idx, rand, opts) {
   };
 
   const solve = () => {
-    if (++nodes > opts.maxNodes) return false;
+    if (++nodes > budget) return false;
     // choose unassigned slot with fewest candidates (MRV)
     let best = -1, bestSet = null, bestCount = Infinity;
     for (let si = 0; si < slots.length; si++) {
@@ -411,7 +413,13 @@ function fill(slots, w, h, idx, rand, opts) {
       if (n < bestCount) { best = si; bestSet = set; bestCount = n; }
       if (n === 1) break;
     }
-    if (best < 0) return true;
+    if (best < 0) {
+      if (!collect) return true;
+      // improvement search: remember the best complete patch and keep looking
+      const sc = collect.score();
+      if (sc > collect.best) { collect.best = sc; collect.grid = grid.map((row) => row.slice()); collect.assigned = assigned.slice(); }
+      return false;
+    }
     const s = slots[best];
     for (const word of order(s, bestSet)) {
       if (usedWords.has(word)) continue;
@@ -446,12 +454,56 @@ function fill(slots, w, h, idx, rand, opts) {
       usedWords.delete(word);
       assigned[best] = null;
       for (const [r, c] of placed) grid[r][c] = null;
-      if (nodes > opts.maxNodes) return false;
+      if (nodes > budget) return false;
     }
     return false;
   };
   const ok = solve();
+  if (ok && opts.improve) improve(opts.improve);
   return ok ? { grid, words: assigned, nodes } : null;
+
+  // Themed specials: after a fill, repeatedly clear a non-theme word and the words crossing it,
+  // refill that patch (theme words are tried first) and keep the change if it raises the number
+  // of theme words in the grid. Anchors are never touched.
+  function improve(rounds) {
+    const theme = new Set();
+    for (const entry of idx.index.values()) entry.words.forEach((wd, i) => { if (entry.hand[i]) theme.add(wd); });
+    const crossers = slots.map((s) => {
+      const set = new Set();
+      for (const [r, c] of s.cells) for (const { si } of cellSlots.get(r * w + c)) set.add(si);
+      return set;
+    });
+    const score = () => assigned.reduce((n, wd) => n + (theme.has(wd) ? 1 : 0), 0);
+    let cur = score();
+    for (let round = 0; round < rounds; round++) {
+      const weak = slots.map((s, si) => si).filter((si) => !slots[si].anchor && !theme.has(assigned[si]));
+      if (!weak.length) break;
+      const pick = weak[Math.floor(rand() * weak.length)];
+      const patch = new Set([...crossers[pick]].filter((si) => !slots[si].anchor));
+      const spread = opts.improveSpread ?? 0.5;
+      for (const si of [...patch]) for (const x of crossers[si]) if (!slots[x].anchor && rand() < spread) patch.add(x);
+      const saveGrid = grid.map((row) => row.slice());
+      const saveAssigned = assigned.slice();
+      for (const si of patch) { usedWords.delete(assigned[si]); assigned[si] = null; }
+      for (const si of patch) for (const [r, c] of slots[si].cells) {
+        if (!cellSlots.get(r * w + c).some(({ si: o }) => assigned[o])) grid[r][c] = null;
+      }
+      nodes = 0; budget = opts.improveNodes ?? 3000;
+      collect = { best: -1, score };
+      solve();
+      const found = collect; collect = null;
+      if (found.best > cur || (found.best === cur && rand() < 0.3)) {
+        for (let r = 0; r < h; r++) for (let c = 0; c < w; c++) grid[r][c] = found.grid[r][c];
+        usedWords.clear();
+        found.assigned.forEach((wd, si) => { assigned[si] = wd; if (wd) usedWords.add(wd); });
+        cur = found.best;
+        continue;
+      }
+      for (let r = 0; r < h; r++) for (let c = 0; c < w; c++) grid[r][c] = saveGrid[r][c];
+      usedWords.clear();
+      saveAssigned.forEach((wd, si) => { assigned[si] = wd; if (wd) usedWords.add(wd); });
+    }
+  }
 }
 
 // ---------------------------------------------------------------- puzzle
@@ -464,7 +516,7 @@ function fill(slots, w, h, idx, rand, opts) {
  * @param {Map<string,number>} [args.avoid]  word -> how strongly to avoid (reuse across a pack)
  * @returns {object|null} puzzle with solution (see docs/PUZZLE-FORMAT.md)
  */
-export function generatePuzzle({ size = 'regular', index, seed = Date.now(), avoid, maxTemplates = 600, maxNodes = 1500, anchors, spec: specOverride, handBoost }) {
+export function generatePuzzle({ size = 'regular', index, seed = Date.now(), avoid, maxTemplates = 600, maxNodes = 1500, anchors, spec: specOverride, handBoost, improve }) {
   const spec = specOverride || SIZES[size];
   if (!spec) throw new Error(`unknown size ${size}`);
   const rand = mulberry32(seed);
@@ -478,7 +530,7 @@ export function generatePuzzle({ size = 'regular', index, seed = Date.now(), avo
     const { slots } = layout;
     const letters = slots.length && clue.flat().filter((x) => !x).length;
     if (letters < w * h * 0.55) continue;
-    const res = fill(slots, w, h, index, rand, { maxNodes, avoid, handBoost, rareLimit: Math.max(2, Math.round(letters / 30)) });
+    const res = fill(slots, w, h, index, rand, { maxNodes, avoid, handBoost, improve, rareLimit: Math.max(2, Math.round(letters / 30)) });
     if (!res) continue;
     return finalize({ size, spec, clue, slots, res, rand, index, seed, attempt });
   }

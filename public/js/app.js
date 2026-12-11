@@ -1,6 +1,7 @@
 import { newGame, submit, swap, resign, tick, viewFor, cellsOfClue, clueHash, HAND_SIZE } from './engine.js';
 import { botTurn, thinkTime, BOT_LEVELS } from './bot.js';
 import { RemoteGame, createRoom, roomInfo, store, seenClues, rememberClues } from './net.js';
+import { SPECIALS, specialById } from './specials.js';
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -20,7 +21,26 @@ const prefs = {
   timer: Number(store.get('cc.timer') ?? 60),
   mode: 'bot',
   special: '', // themed puzzle for a friend room, '' for the everyday packs
+  theme: '', // the special theme picked for a bot game
 };
+
+// special themes: the picker screen and the room setup choices
+for (const t of SPECIALS) {
+  const b = document.createElement('button');
+  b.className = 'big special';
+  b.dataset.theme = t.id;
+  b.innerHTML = `<span class="em" aria-hidden="true">${t.emoji}</span>${t.name}<small>${t.blurb}</small>`;
+  $('#theme-list').append(b);
+  const r = document.createElement('button');
+  r.dataset.special = t.id;
+  r.innerHTML = `<span aria-hidden="true">${t.emoji}</span> ${t.name}<small>Large</small>`;
+  $('#special-seg').append(r);
+}
+$('#theme-list').addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-theme]'); if (!b) return;
+  prefs.theme = b.dataset.theme;
+  setupScreen('special');
+});
 if (!(prefs.timer in TIMER_LABEL)) prefs.timer = 60;
 const nameInput = $('#name');
 nameInput.value = store.get('cc.name') || '';
@@ -30,14 +50,16 @@ const playerName = () => nameInput.value.trim().slice(0, 16) || 'Player';
 function setupScreen(mode) {
   prefs.mode = mode;
   const solo = mode !== 'room';
-  $('#setup-title').textContent = mode === 'special' ? 'Thanksgiving special' : solo ? 'Play vs Bot' : 'Create a private room';
+  const theme = specialById(prefs.theme);
+  $('#setup-title').textContent = mode === 'special' ? `${theme.emoji} ${theme.name} special` : solo ? 'Play vs Bot' : 'Create a private room';
+  $('#screen-setup .back').dataset.go = mode === 'special' ? 'specials' : 'home';
   $('#level-group').classList.toggle('hidden', !solo);
   $('#puzzle-group').classList.toggle('hidden', mode !== 'room');
   $('#size-group').classList.toggle('hidden', mode === 'special' || (mode === 'room' && !!prefs.special));
   $('#setup-friend').classList.toggle('hidden', mode !== 'special');
   $('#setup-go').textContent = solo ? 'Start game' : 'Create room';
   $('#setup-hint').textContent = mode === 'special'
-    ? 'A Large grid where every word and clue is about Thanksgiving. You play the bot.'
+    ? `A Large grid where every word and clue is on theme: ${theme.blurb.toLowerCase()}. You play the bot.`
     : solo ? 'The bot is clearly marked as a bot. It plays in your browser.'
     : 'You get a code and a link to send to one friend.';
   for (const [seg, key, attr] of [['#size-seg', 'size', 'size'], ['#level-seg', 'level', 'level'], ['#timer-seg', 'timer', 'timer'], ['#special-seg', 'special', 'special']]) {
@@ -53,7 +75,7 @@ document.addEventListener('click', (e) => {
   if (to === 'home') goHome();
   else if (to === 'setup-bot') setupScreen('bot');
   else if (to === 'setup-room') { prefs.special = ''; setupScreen('room'); }
-  else if (to === 'setup-special') setupScreen('special');
+  else if (to === 'specials') show('specials');
   else if (to === 'howto') $('#dlg-howto').showModal();
 });
 for (const [seg, key, attr, num] of [['#size-seg', 'size', 'size'], ['#level-seg', 'level', 'level'], ['#timer-seg', 'timer', 'timer', true]]) {
@@ -70,10 +92,10 @@ $('#special-seg').addEventListener('click', (e) => {
   $$('#special-seg button').forEach((x) => x.classList.toggle('on', x === b));
   $('#size-group').classList.toggle('hidden', !!prefs.special);
 });
-$('#setup-friend').addEventListener('click', () => { prefs.special = 'thanksgiving'; setupScreen('room'); });
+$('#setup-friend').addEventListener('click', () => { prefs.special = prefs.theme; setupScreen('room'); });
 $('#setup-go').addEventListener('click', async () => {
   if (prefs.mode === 'bot') return startBotGame();
-  if (prefs.mode === 'special') return startBotGame('thanksgiving');
+  if (prefs.mode === 'special') return startBotGame(prefs.theme);
   const btn = $('#setup-go');
   btn.disabled = true;
   try {

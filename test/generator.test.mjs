@@ -45,12 +45,15 @@ test('shipped packs are valid, unique and fully hand-clued', () => {
   }
 });
 
-test('Thanksgiving special: every clue is themed', () => {
-  const theme = new Set(fs.readFileSync(new URL('../generator/data/themes/thanksgiving.txt', import.meta.url), 'utf8')
-    .split('\n').filter((l) => l && !l.startsWith('#')).map((l) => l.split('|')[0]));
-  const pack = JSON.parse(fs.readFileSync(new URL('../public/puzzles/special-thanksgiving.json', import.meta.url)));
-  const [p] = pack.puzzles;
-  assert.equal(p.size, 'large');
-  for (const c of p.clues) assert.ok(theme.has(c.answer), `${c.answer} has a themed clue`);
-  assert.equal(p.clues.filter((c) => c.anchor).length, SIZES.large.anchors);
-});
+for (const { id } of (await import('../public/js/specials.js')).SPECIALS) {
+  test(`${id} special: Large, every clue themed`, () => {
+    const theme = new Set(fs.readFileSync(new URL(`../generator/data/themes/${id}.txt`, import.meta.url), 'utf8')
+      .split('\n').filter((l) => l && !l.startsWith('#')).map((l) => l.split('|')[0]));
+    const pack = JSON.parse(fs.readFileSync(new URL(`../public/puzzles/special-${id}.json`, import.meta.url)));
+    const [p] = pack.puzzles;
+    assert.equal(p.size, 'large');
+    for (const c of p.clues) assert.ok(theme.has(c.answer), `${c.answer} has a themed clue`);
+    for (const c of p.clues) assert.ok(c.options.length >= 2, `${c.answer} has rotating clues`);
+    assert.equal(p.clues.filter((c) => c.anchor).length, SIZES.large.anchors);
+  });
+}

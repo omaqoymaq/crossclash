@@ -73,12 +73,24 @@ if (args.theme) {
   const themeIndex = buildIndex(pool, { handOnly: !!args.strict });
   const size = sizes[0];
   const t0 = Date.now();
+  let best = null, found = 0;
   for (let tries = 0; tries < Number(args.tries || 200); tries++) {
-    const p = generatePuzzle({ size, index: themeIndex, seed: seed++, maxTemplates: 400, maxNodes: 4000, handBoost: 12, anchors: args.anchors != null ? Number(args.anchors) : undefined });
+    const p = generatePuzzle({ size, index: themeIndex, seed: seed++, maxTemplates: 400, maxNodes: 4000, handBoost: 12, improve: Number(args.improve ?? 400), anchors: args.anchors != null ? Number(args.anchors) : undefined });
     if (!p || validatePuzzle(p, pool).length) continue;
     for (const c of p.clues) if (words[c.answer]) { c.options = [...words[c.answer].c]; c.text = c.options[0]; }
     const gaps = p.clues.filter((c) => !words[c.answer]).map((c) => c.answer);
     if (gaps.length > Number(args['max-gaps'] ?? 0)) { console.log(`seed ${p.stats.seed}: ${gaps.length} non-theme words: ${gaps.join(' ')}`); continue; }
+    // --best N: keep trying until N puzzles qualified, then keep the one with the fewest gap words
+    if (args.best) {
+      if (!best || gaps.length < best.gaps.length) best = { p, gaps };
+      if (++found < Number(args.best)) continue;
+    }
+    save(p, gaps);
+  }
+  if (best) save(best.p, best.gaps);
+  console.error('no themed puzzle found; add more theme words or raise --tries');
+  process.exit(1);
+  function save(p, gaps) {
     p.theme = args.theme;
     p.title = args.title || args.theme;
     fs.mkdirSync(soloDir, { recursive: true });
@@ -89,8 +101,6 @@ if (args.theme) {
     console.log(`${p.clues.length} words (${p.clues.filter((c) => c.anchor).length} long anchors), seed ${p.stats.seed}, ${((Date.now() - t0) / 1000).toFixed(1)}s -> ${path.relative(process.cwd(), out)}`);
     process.exit(0);
   }
-  console.error('no themed puzzle found; add more theme words or raise --tries');
-  process.exit(1);
 }
 
 if (args.print) {
