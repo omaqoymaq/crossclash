@@ -41,11 +41,19 @@ players send their hashes and the server avoids clues either has seen.
 
 ## Special puzzles
 
-`public/puzzles/special-<theme>.json` holds one solo puzzle built from `generator/data/themes/<theme>.txt`:
+`public/puzzles/special-<theme>.json` holds one Large puzzle built from `generator/data/themes/<theme>.txt`
+(`WORD|Clue|Clue|Clue`, every clue angled at the theme). The home screen's **Special themes** button lists
+them from `public/js/specials.js`; the worker imports the same files so friend rooms can use them.
+Themes today: Christmas, Bake Off & baking, Ted Lasso, Dog breeds, Italy vacation, Canada, Thanksgiving.
 
-    node generator/cli.mjs --theme thanksgiving --size large --title "Thanksgiving special" --max-gaps 10
+    node generator/cli.mjs --theme christmas --size large --title "Christmas special" --max-gaps 40 --best 30 --tries 800
     # add themed clues for any gap words it lists to the theme file, then
-    node generator/cli.mjs --retheme thanksgiving
+    node generator/cli.mjs --retheme christmas
 
-Long words always come from the theme. Short gap words may come from the main word list, and
-`--retheme` gives them the themed clues you wrote, so every clue in the puzzle is on theme.
+Long words (the 4 anchors) always come from the theme. Short gap words may come from the main word list.
+After each fill an improvement pass (`--improve N`, default 400 rounds) clears a non-theme word and the
+words crossing it and refills that patch, keeping the change when the grid ends up with more theme words.
+`--best N` keeps searching until N puzzles qualify and saves the one with the fewest gap words.
+`--retheme` then gives the gap words the themed clues you wrote, so every clue in the puzzle is on theme.
+To add a theme: write the theme file, generate, retheme, then add it to `public/js/specials.js` and
+`worker/index.js`.

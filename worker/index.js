@@ -13,9 +13,15 @@ import regular from '../puzzles/regular.json';
 import large from '../puzzles/large.json';
 import xl from '../puzzles/xl.json';
 import thanksgiving from '../public/puzzles/special-thanksgiving.json';
+import christmas from '../public/puzzles/special-christmas.json';
+import baking from '../public/puzzles/special-baking.json';
+import tedlasso from '../public/puzzles/special-tedlasso.json';
+import dogs from '../public/puzzles/special-dogs.json';
+import italy from '../public/puzzles/special-italy.json';
+import canada from '../public/puzzles/special-canada.json';
 
 // themed one-off puzzles a room can be created with; add new specials here
-const SPECIALS = { thanksgiving };
+const SPECIALS = { thanksgiving, christmas, baking, tedlasso, dogs, italy, canada };
 
 // every 4th puzzle is published for solo play, so rooms only use the others
 const ROOM_PUZZLES = Object.fromEntries(

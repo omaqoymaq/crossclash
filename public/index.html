@@ -32,7 +32,7 @@
       <div class="menu">
         <button class="big primary" data-go="setup-bot">Play vs Bot</button>
         <button class="big" data-go="setup-room">Create a private room</button>
-        <button class="big special" data-go="setup-special"><span aria-hidden="true">🦃</span> Thanksgiving special<small>Every word and clue is about the holiday</small></button>
+        <button class="big special" data-go="specials"><span aria-hidden="true">✨</span> Special themes<small>Christmas, Bake Off, Ted Lasso, dogs, Italy, Canada, Thanksgiving</small></button>
         <form id="join-form" class="join">
           <input id="join-code" maxlength="7" placeholder="Room code" autocapitalize="characters" autocomplete="off" spellcheck="false" aria-label="Room code">
           <button type="submit">Join</button>
@@ -40,6 +40,14 @@
         <button class="link" data-go="howto">How to play</button>
       </div>
       <footer class="foot">No ads, no accounts, no tracking. Bots are always labelled as bots.<br><a href="about.html">About &amp; credits</a></footer>
+    </section>
+
+    <!-- SPECIAL THEMES -->
+    <section id="screen-specials" class="screen">
+      <button class="back" data-go="home" aria-label="Back">←</button>
+      <h2>Special themes</h2>
+      <p class="small">Large grids where every word and clue fits the theme. Play the bot, or a friend.</p>
+      <div class="themes" id="theme-list"></div>
     </section>
 
     <!-- SETUP (bot or room) -->
@@ -50,7 +58,7 @@
         <h3>Puzzle</h3>
         <div class="seg" id="special-seg" role="radiogroup">
           <button data-special="" class="on">Everyday words<small>any size</small></button>
-          <button data-special="thanksgiving"><span aria-hidden="true">🦃</span> Thanksgiving<small>Large</small></button>
+          <!-- special themes are added by app.js from js/specials.js -->
         </div>
       </div>
       <div class="group" id="size-group">

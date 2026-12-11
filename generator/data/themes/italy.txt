@@ -1,0 +1,483 @@
+# Italy vacation theme (Dolomites, Lake Como, Tuscan wineries, Rome): every clue angled at the trip.
+# Used by: node generator/cli.mjs --theme italy --size large --title "Italy vacation special"
+DOLOMITES|Jagged peaks of the Alto Adige|Pale Mountains|Tre Cime range
+DOLOMITI|The peaks, in Italian|Northern Italian mountain range|UNESCO peaks above Cortina
+COLOSSEUM|Rome's great amphitheatre|Gladiator arena|Flavian Amphitheatre
+PANTHEON|Domed Roman temple|Temple with an oculus|Rome's best-kept ancient building
+TRASTEVERE|Rome's cobbled district across the river|Bohemian Roman quarter|Trattoria-filled neighbourhood
+CAPPUCCINO|Morning coffee, never after noon|Frothy espresso drink|Bar order before eleven
+ESPRESSO|Caffe, to an Italian|Tiny strong coffee|Shot at the bar
+ESPRESSOS|Shots at the bar|Tiny strong coffees|Caffes
+GELATERIA|Ice cream shop|Scoop shop|Sweet stop on the piazza
+GONDOLAS|Cable cars up the peaks|Ski lift cabins|Venetian boats
+VINEYARD|Tuscan hillside of vines|Wine estate|Grape farm
+VINEYARDS|Tuscan hillsides|Wine estates|Grape farms
+WINERY|Tuscan stop for a tasting|Cantina|Estate with a cellar door
+WINERIES|Tuscan tasting stops|Cantinas|Wine estates
+CYPRESSES|Tall trees lining Tuscan drives|Pencil-thin trees|Val d'Orcia sentinels
+SANGIOVESE|Chianti's main grape|Red Tuscan grape|Brunello grape
+BRUNELLO|Montalcino red|Big Tuscan wine|___ di Montalcino
+MONTALCINO|Hill town of Brunello|Tuscan wine town|Fortress town in Val d'Orcia
+FLORENCE|Tuscan capital|City of the Uffizi|Firenze
+TUSCAN|Like Chianti|From Florence's region|Like a cypress-lined hill
+SIENA|Palio city|Tuscan city with a shell-shaped piazza|Gothic hill town
+PISA|Leaning tower city|Tuscan city by the Arno|Galileo's birthplace
+LUCCA|Walled Tuscan city|Puccini's birthplace|Bike-the-walls town
+COMO|Lake ___|Lakeside city north of Milan|Silk city
+BELLAGIO|Pearl of Lake Como|Lakeside town at the fork|Point between the lake's arms
+MENAGGIO|Lake Como ferry town|Western-shore resort|Lakeside town opposite Varenna
+LAKESIDE|Where Como's villas sit|Shoreline|By the water
+LAKEFRONT|Villa setting|Shore|Waterside
+VILLA|Lakeside mansion|Grand house|Country estate
+VILLAS|Lakeside mansions|Grand houses|Country estates
+FERRY|Lake Como transport|Boat between towns|Crossing
+BOAT|Lake transport|Vessel|Ferry
+BOATS|Lake transport|Vessels|Ferries
+LAKE|Como, e.g.|Body of water|Lago
+LAKES|Como and Garda|Bodies of water|Laghi
+LAGO|Lake, in Italian|___ di Como|Water in the Alps
+SHORE|Lakeside|Coast|Bank
+PIER|Ferry dock|Jetty|Landing
+DOCK|Ferry stop|Pier|Moor
+MOOR|Tie up a boat|Dock|Heath
+OAR|Rowing blade|Paddle|Scull
+OARS|Rowing blades|Paddles|Sculls
+ROW|Paddle across the lake|Oar|Line
+SAIL|Glide on the lake|Canvas|Voyage
+SWIM|Lake dip|Bathe|Paddle
+MOUNTAINS|Dolomiti|Peaks|Alps
+MOUNTAIN|Dolomite peak|Monte|Peak
+CABLEWAY|Lift up the Dolomites|Aerial ropeway|Funivia
+CHAIRLIFT|Seated ride up a slope|Ski lift|Seggiovia
+SKIING|Winter sport in Cortina|Piste fun|Downhill sport
+SKI|Hit the slopes|Glide|Piste sport
+SKIS|Piste gear|Runners|Planks
+SLOPE|Piste|Incline|Hillside
+SLOPES|Pistes|Inclines|Hillsides
+PISTE|Ski run|Slope|Track
+SNOW|Winter cover on the peaks|Powder|Flakes
+PEAK|Dolomite top|Summit|Cima
+PEAKS|Dolomite tops|Summits|Cime
+CIMA|Peak, in Italian|Tre ___ di Lavaredo|Summit
+CIME|Tre ___ di Lavaredo|Peaks, in Italian|Summits
+TRE|___ Cime di Lavaredo|Three, in Italian|Number on a menu
+TOWER|Pisa's lean one|Spire|Campanile
+TOWERS|Tre Cime, in effect|Spires|San Gimignano's skyline
+ROCK|Dolomite|Stone|Crag
+ROCKS|Crags|Stones|Boulders
+CLIFF|Rock face|Crag|Precipice
+CRAG|Rock face|Cliff|Tor
+LEDGE|Rock shelf|Shelf|Sill
+RIDGE|Mountain crest|Crest|Arete
+TRAIL|Hiking path|Sentiero|Track
+TRAILS|Hiking paths|Tracks|Routes
+PATH|Mountain trail|Track|Route
+HIKE|Dolomite day out|Trek|Ramble
+HIKES|Dolomite outings|Treks|Rambles
+HIKING|Walking the peaks|Trekking|Rambling
+HIKER|Trail walker|Trekker|Rambler
+HIKERS|Trail walkers|Trekkers|Ramblers
+TREK|Long hike|Journey|Slog
+CLIMB|Scale a peak|Ascend|Mount
+CLIMBS|Ascents|Scales|Mounts
+ROPE|Via ferrata line|Cord|Line
+CABLE|Via ferrata line|Wire|Cord
+LADDER|Via ferrata rungs|Steps|Rungs
+IRON|Ferrata, translated|Metal|Steel
+HUT|Mountain rifugio|Cabin|Shelter
+HUTS|Mountain refuges|Cabins|Shelters
+REFUGE|Rifugio|Mountain hut|Shelter
+LODGE|Alpine inn|Chalet|Cabin
+CHALET|Alpine lodge|Cabin|Ski hut
+ALPINE|Like the Dolomites|Mountain|High
+ALPS|Range to the north|Mountains|Peaks
+ALP|Mountain pasture|Peak|Summit
+MEADOW|Alpine pasture|Field|Prairie
+COW|Alpine grazer|Bell wearer|Heifer
+COWS|Alpine grazers|Bell wearers|Cattle
+BELL|Cowbell|Church peal|Chime
+BELLS|Cowbells|Church peals|Chimes
+VIEW|Panorama|Vista|Outlook
+VIEWS|Panoramas|Vistas|Outlooks
+VISTA|View|Panorama|Outlook
+PANORAMA|Sweeping view|Vista|Wide shot
+SUNSET|Golden hour over the lake|Dusk|Evening glow
+DUSK|Aperitivo hour|Twilight|Evening
+SPRITZ|Orange aperitivo drink|Aperol ___|Fizzy cocktail
+APEROL|Orange spritz ingredient|Bitter liqueur|Spritz maker
+PROSECCO|Italian bubbly|Spritz fizz|Veneto sparkler
+GRAPPA|Pomace brandy|After-dinner spirit|Fiery digestif
+LIMONCELLO|Lemon liqueur|Sweet yellow digestif|Amalfi sip
+WINE|Vino|Chianti, e.g.|Tasting pour
+WINES|Vini|Chiantis|Tasting pours
+VINO|Wine|Rosso or bianco|House ___
+ROSSO|Red, as vino|Red, in Italian|Vino ___
+BIANCO|White, as vino|White, in Italian|Vino ___
+RED|Chianti, e.g.|Rosso|Vino rosso
+REDS|Chiantis|Rossos|Brunellos
+WHITE|Bianco|Vernaccia, e.g.|Pale wine
+GRAPE|Sangiovese, e.g.|Vine fruit|Uva
+GRAPES|Harvest fruit|Vine fruits|Bunches
+VINE|Grape plant|Climber|Pergola plant
+VINES|Grape plants|Climbers|Rows on a Tuscan hill
+CASK|Wine barrel|Butt|Keg
+CASKS|Wine barrels|Butts|Kegs
+BARREL|Oak cask|Wine vessel|Keg
+OAK|Barrel wood|Tree|Cask timber
+CELLAR|Cantina|Wine store|Basement
+CORK|Bottle stopper|Bung|Seal
+BOTTLE|Wine vessel|Flask|Fiasco
+GLASS|Bicchiere|Tumbler|Goblet
+TASTE|Sample the wine|Flavour|Sip
+SIP|Small taste|Sample|Nip
+SWIRL|Wine-tasting move|Twirl|Eddy
+NOSE|Wine's aroma|Bouquet|Smell
+AROMA|Bouquet|Scent|Smell
+DRY|Like a good Chianti|Not sweet|Brut
+TOAST|Salute!|Cin cin!|Raise a glass
+CHEERS|Salute!|Cin cin!|Toast
+VENDEMMIA|Grape harvest, in Italian|Autumn picking|Wine harvest
+OLIVE|Tuscan tree|Oil fruit|Green fruit
+OLIVES|Tuscan crop|Oil fruits|Green fruits
+OIL|Olive ___|Drizzle|Lubricant
+GROVE|Olive orchard|Copse|Thicket
+FARM|Agriturismo|Ranch|Estate
+ESTATE|Tenuta|Property|Farm
+HILL|Tuscan rise|Slope|Mound
+HILLS|Tuscan rises|Slopes|Mounds
+VALLEY|Val d'Orcia|Vale|Dale
+VALE|Valley|Dale|Glen
+FIELD|Sunflower patch|Meadow|Pasture
+FIELDS|Sunflower patches|Meadows|Pastures
+POPPY|Red field flower|Wildflower|Seed head
+SUN|Sole|Tuscan heat source|Rays
+SUNNY|Tuscan weather|Bright|Clear
+SOLE|Sun, in Italian|Fish|Only
+HOT|Roman summer|Warm|Spicy
+WARM|Tuscan evening|Mild|Balmy
+ROME|Eternal City|Roma|Capital on seven hills
+ROMA|Rome, locally|Eternal City|Capital
+ROMAN|Like the Colosseum|Of the capital|Latin
+ROMANS|Locals of the capital|Latins|Ancient people
+TIBER|Rome's river|Tevere|River by Trastevere
+RIVER|Tiber, e.g.|Stream|Flow
+FORUM|Ancient Roman market|Ruined plaza|Public square
+RUINS|Forum remains|Relics|Ancient stones
+RUIN|Remains|Relic|Wreck
+ARCH|Constantine's monument|Arc|Bow
+ARCHES|Colosseum openings|Arcs|Bows
+COLUMN|Trajan's monument|Pillar|Post
+DOME|Pantheon roof|Cupola|Duomo top
+DOMES|Cupolas|Roofs|Church tops
+DUOMO|Florence's cathedral|Cathedral|Brunelleschi's dome
+CHURCH|Chiesa|Chapel|Basilica
+BASILICA|St Peter's, e.g.|Grand church|Cathedral
+FOUNTAIN|Trevi, e.g.|Fontana|Coin spot
+FOUNTAINS|Trevi and others|Fontane|Coin spots
+TREVI|Coin-throwing fountain|Rome's grandest fountain|Fountain of La Dolce Vita
+COIN|Tossed into Trevi|Euro|Penny
+COINS|Tossed into Trevi|Euros|Change
+WISH|Make one at Trevi|Hope|Desire
+STEPS|Spanish ___|Stairs|Stages
+PIAZZA|Italian square|Navona, e.g.|Plaza
+SQUARE|Piazza|Plaza|Four-sided
+NAVONA|Piazza ___|Rome's oval square|Bernini fountain square
+POPE|Vatican resident|Pontiff|Holy Father
+SAINT|San Pietro, e.g.|Holy one|Santo
+PETER|St ___'s Basilica|Apostle|Pietro
+CHAPEL|Sistine ___|Church|Oratory
+FRESCO|Wall painting|Michelangelo work|Mural
+MURAL|Fresco|Wall art|Painting
+ART|Uffizi treasure|Painting|Botticelli's work
+ARTS|Belle arti|Crafts|Skills
+STATUE|David, e.g.|Sculpture|Figure
+DAVID|Michelangelo's statue|Florence's famous marble|Biblical giant-slayer
+MARBLE|Carrara stone|Statue stone|Sculpture rock
+STONE|Marble|Rock|Pietra
+MUSEUM|Uffizi, e.g.|Gallery|Vatican ___
+PALACE|Grand residence|Pitti, e.g.|Royal house
+CASTLE|Fort|Keep|Tuscan hilltop stronghold
+TOWN|Borgo|Village|Paese
+TOWNS|Borghi|Villages|Paesi
+STREET|Via|Road|Lane
+VIA|Street, in Italian|___ Appia|By way of
+VIE|Streets, in Italian|Compete|Strive
+ALLEY|Vicolo|Lane|Passage
+LANE|Vicolo|Alley|Path
+COBBLE|Street stone|Sampietrino|Paving stone
+VESPA|Iconic scooter|Roman Holiday ride|Two-wheeler
+MOPED|Vespa, e.g.|Scooter|Sulked
+TRAIN|Treno|Rail ride|Frecciarossa
+TRAINS|Treni|Rail rides|Railways
+CAR|Rental for Tuscany|Auto|Macchina
+DRIVE|Tuscan road trip|Motor|Spin
+ROAD|Strada|Route|Highway
+ROADS|Strade|Routes|Highways
+ROUTE|Itinerary|Road|Way
+MAP|Guide to the hills|Chart|Plan
+TRIP|Vacation|Journey|Viaggio
+TRIPS|Vacations|Journeys|Viaggi
+TOUR|Guided visit|Trip|Excursion
+TOURS|Guided visits|Trips|Excursions
+TOURISTS|Visitors|Sightseers|Day-trippers
+VISIT|See the sights|Call|Stay
+TRAVEL|Viaggiare|Journey|Go abroad
+VACATION|Trip to Italy|Holiday|Getaway
+ESCAPE|Getaway|Break|Flee
+BREAK|Holiday|Rest|Pause
+PASSPORT|Travel document|Border papers|ID abroad
+BAG|Suitcase|Valigia|Sack
+BAGS|Suitcases|Valigie|Luggage
+CASE|Suitcase|Box|Valise
+PACK|Fill a suitcase|Bundle|Rucksack
+HOTEL|Albergo|Inn|Lodging
+HOTELS|Alberghi|Inns|Lodgings
+INN|Locanda|Lodge|Tavern
+ROOM|Camera, in Italian|Space|Chamber
+BED|Letto|Bunk|Cot
+STAY|Soggiorno|Remain|Visit
+GUEST|Ospite|Visitor|Lodger
+VIEWER|Sightseer|Watcher|Onlooker
+PHOTO|Foto|Snap|Picture
+PHOTOS|Foto|Snaps|Pictures
+CAMERA|Photo taker|Room, in Italian|Snapper
+SELFIE|Trevi snap|Phone photo|Arm-length picture
+POSTCARD|Cartolina|Holiday mailer|Picture card
+CARD|Postcard|Cartolina|Greeting
+EURO|Italian currency|Coin for Trevi|Money
+EUROS|Italian money|Coins|Cash
+TIP|Mancia|Gratuity|Hint
+MENU|Bill of fare|Carta|List
+BILL|Il conto|Check|Tab
+CAFE|Bar, in Italy|Coffee shop|Bistro
+BAR|Italian coffee spot|Cafe|Counter
+COFFEE|Caffe|Java|Brew
+LATTE|Milk, to an Italian|Caffe ___|Milky coffee
+MILK|Latte|Dairy|White drink
+CROSTINI|Toasted bread bites|Tuscan starter|Antipasto toast
+BRUSCHETTA|Tomato-topped toast|Garlic toast starter|Antipasto bite
+ANTIPASTO|Starter course|Cold cuts and olives|Before the pasta
+PASTA|Primo|Spaghetti, e.g.|Noodles
+PIZZA|Roman slice|Margherita, e.g.|Pie
+PIZZAS|Margheritas|Pies|Slices
+SLICE|Pizza al taglio|Piece|Cut
+GELATO|Italian ice cream|Pistachio scoop|Cone filler
+CONE|Gelato holder|Cono|Cornet
+CONES|Gelato holders|Coni|Cornets
+SCOOP|Pallina|Gelato ball|Dip
+SCOOPS|Palline|Gelato balls|Dips
+PISTACHIO|Green gelato flavour|Sicilian nut|Pale green hue
+TIRAMISU|Coffee-soaked dessert|Pick-me-up pudding|Mascarpone layers
+BISCOTTI|Tuscan almond biscuits|Cantucci|Vin Santo dunkers
+CANTUCCI|Tuscan almond biscuits|Biscotti di Prato|Vin Santo dunkers
+SPAGHETTI|Long pasta|Carbonara strands|Noodles
+CARBONARA|Roman egg-and-pancetta pasta|Guanciale dish|Rome's classic pasta
+PESTO|Basil sauce|Genoese sauce|Green sauce
+SAUCE|Sugo|Gravy|Ragu
+RAGU|Meat sauce|Bolognese|Sugo
+TOMATO|Pomodoro|Sauce base|Red fruit
+TOMATOES|Pomodori|Sauce fruits|Red fruits
+BASIL|Pesto herb|Margherita leaf|Sweet herb
+GARLIC|Aglio|Bruschetta rub|Pungent bulb
+HERB|Basil, e.g.|Rosemary|Seasoning
+HERBS|Basil and sage|Seasonings|Rosemary and thyme
+SAGE|Salvia|Herb|Wise one
+CHEESE|Formaggio|Pecorino, e.g.|Parmesan
+PECORINO|Sheep's cheese|Roman grating cheese|Tuscan cheese
+PARMESAN|Grated cheese|Parmigiano|Hard cheese
+HAM|Prosciutto|Cured meat|Pork
+SALAMI|Cured sausage|Deli meat|Antipasto slices
+BREAD|Pane|Loaf|Focaccia, e.g.
+LOAF|Pane|Bread|Roll
+STEAK|Bistecca|Fiorentina|Beef cut
+BEEF|Bistecca|Steak|Meat
+BOAR|Cinghiale|Wild pig|Tuscan game
+FEAST|Banchetto|Big dinner|Banquet
+DINNER|Cena|Evening meal|Supper
+LUNCH|Pranzo|Midday meal|Long Sunday meal
+MEAL|Pasto|Repast|Dinner
+EAT|Mangiare|Dine|Feast
+ATE|Dined|Feasted|Had pasta
+DINE|Eat out|Feast|Sup
+TABLE|Tavola|Seat for dinner|Board
+CHEF|Cuoco|Cook|Kitchen boss
+COOK|Cucinare|Chef|Make dinner
+MAMMA|Italian mother|Mum|Cook at home
+NONNA|Italian grandma|Gran|Pasta maker at home
+FAMILY|Kin|Relatives|Sunday lunch crowd
+CIAO|Hello or goodbye|Bye!|Hi!
+GRAZIE|Thank you, in Rome|Thanks|Ta
+PREGO|You're welcome|Please, go ahead|Don't mention it
+SI|Yes, in Italian|Aye, in Rome|Agreement in Como
+NO|Same word in Italian and English|Nay|Not
+BELLA|Beautiful|Gorgeous|Pretty, in Italian
+BELLO|Handsome|Beautiful|Lovely
+AMORE|Love, in Italian|Heart|Darling
+AMOR|Roma backwards|Love|Cupid
+LOVE|Amore|Romance|Adore
+DOLCE|Sweet|La ___ Vita|Dessert
+VITA|La Dolce ___|Life|Living
+LIFE|Vita|Living|Existence
+SWEET|Dolce|Sugary|Lovely
+SLOW|Piano piano|Unhurried|Leisurely
+RELAX|Unwind|Rest|Chill
+REST|Riposo|Relax|Break
+NAP|Riposo|Siesta|Doze
+SIESTA|Afternoon nap|Riposo|Snooze
+BEACH|Spiaggia|Shore|Sands
+SEA|Mare|Ocean|Brine
+MARE|Sea, in Italian|Horse|Moon plain
+BLUE|Azzurro|Lake colour|Sad
+AZURE|Lake colour|Sky blue|Azzurro
+GREEN|Verde|Alpine meadow|Grass colour
+GOLD|Oro|Tuscan light|Gilt
+GOLDEN|Tuscan light|Gilded|Dorato
+LIGHT|Luce|Glow|Bright
+AIR|Mountain freshness|Aria|Breeze
+FRESH|Mountain air|Crisp|New
+CRISP|Alpine air|Fresh|Brisk
+COOL|Lake breeze|Chilly|Calm
+BREEZE|Lake wind|Gust|Zephyr
+WIND|Breva on Como|Gust|Draught
+CALM|Still water|Quiet|Tranquil
+STILL|Calm lake|Quiet|Motionless
+QUIET|Calm|Peaceful|Hushed
+PEACE|Pace|Calm|Quiet
+SERENE|Lake Como mood|Calm|Tranquil
+SPA|Wellness hotel|Terme|Retreat
+POOL|Piscina|Swim spot|Lido
+LIDO|Bathing beach|Pool|Shore club
+GARDEN|Giardino|Villa grounds|Park
+FLOWER|Fiore|Bloom|Blossom
+ROSE|Rosa|Bloom|Climbed
+ROSES|Garden blooms|Villa flowers|Red bouquet
+LEMON|Limone|Citrus|Limoncello fruit
+LEMONS|Limoni|Citrus|Garden fruit
+ORANGE|Arancia|Spritz colour|Citrus
+FIG|Fico|Sweet fruit|Garden fruit
+FIGS|Fichi|Sweet fruits|Garden fruits
+PINE|Umbrella ___ of Rome|Pino|Conifer
+PINES|Umbrella trees of Rome|Pini|Conifers
+TREE|Albero|Cypress, e.g.|Pine
+TREES|Alberi|Cypresses|Pines
+WOOD|Bosco|Forest|Timber
+FOREST|Woods|Bosco|Dolomite woodland
+LARCH|Dolomite conifer|Golden autumn tree|Deciduous conifer
+DEER|Alpine grazer|Cervo|Stag
+EAGLE|Aquila|Mountain bird|Raptor
+GOAT|Mountain climber|Capra|Ibex cousin
+IBEX|Alpine goat|Stambecco|Mountain climber
+MARMOT|Whistling Alpine rodent|Burrower|Mountain groundhog
+SWAN|Lake bird|Cigno|Graceful bird
+SWANS|Lake birds|Cigni|Graceful birds
+DUCK|Lake bird|Anatra|Dodge
+FISH|Pesce|Lake catch|Trout
+TROUT|Lake fish|Trota|Mountain fish
+SILK|Como's famous fabric|Seta|Fine cloth
+SCARF|Silk souvenir|Sciarpa|Wrap
+SHOES|Italian leather buys|Scarpe|Footwear
+BELT|Leather buy|Cintura|Strap
+SHOP|Negozio|Store|Browse
+SHOPS|Negozi|Stores|Boutiques
+MARKET|Mercato|Bazaar|Stalls
+STYLE|Italian flair|Fashion|Moda
+CHIC|Stylish|Elegant|Smart
+OPERA|Verdi's art|Lirica|Show
+ARIA|Opera song|Air|Melody
+TENOR|Pavarotti's range|High voice|Drift
+SING|Cantare|Croon|Warble
+SONG|Canzone|Tune|Melody
+MUSIC|Tunes|Songs|Opera, e.g.
+DANCE|Ballo|Twirl|Jig
+NIGHT|Notte|Evening|Dark
+STARS|Stelle|Night lights|Twinklers
+MOON|Luna|Night light|Orb
+DATE|Romantic evening|Day|Fruit
+KISS|Bacio|Smooch|Peck
+HONEY|Miele|Sweet stuff|Darling
+OLD|Antico|Aged|Ancient
+AGE|Era|Epoch|Years
+ERA|Epoch|Age|Period
+EMPIRE|Roman ___|Realm|Domain
+CAESAR|Julius of Rome|Emperor|Salad name
+NERO|Fiddling emperor|Black, in Italian|Roman ruler
+GLADIATOR|Colosseum fighter|Arena warrior|Russell Crowe role
+ARENA|Colosseum|Stadium|Ring
+LION|Arena beast|Leone|Big cat
+SHIELD|Gladiator's guard|Buckler|Scudo
+SWORD|Gladiator's blade|Gladius|Spada
+LATIN|Roman tongue|Old language|Classical
+WOLF|Rome's founding beast|Lupa|She-___
+TWINS|Romulus and Remus|Gemelli|Pair
+REMUS|Romulus's twin|Founder's brother|She-wolf's suckling
+SEVEN|Hills of Rome|Sette|Number
+GATE|Porta|Entrance|Portal
+WALL|Lucca has one|Barrier|Rampart
+WALLS|Lucca's ring|Mura|Barriers
+FORT|Castle|Stronghold|Bastion
+BRIDGE|Ponte|Span|Ponte Vecchio
+SPAN|Bridge|Arch|Stretch
+ARNO|Florence's river|Pisa's river|Tuscan river
+UFFIZI|Florence gallery|Botticelli's home|Famous museum
+PITTI|Palazzo ___|Florence palace|Boboli's palace
+MEDICI|Florence's ruling family|Banking dynasty|Renaissance patrons
+DANTE|Florentine poet|Inferno writer|Alighieri
+POET|Dante, e.g.|Bard|Versifier
+ITALY|Boot-shaped country|Vacation country|Land of Rome
+ITALIA|Country, to locals|Azzurri's nation|The boot, locally
+BOOT|Italy's shape|Stivale|Shoe
+EUROPE|Continent|EU land|The Old World
+MILAN|City near Lake Como|Fashion capital|Lombardy's capital
+VENICE|Canal city|Venezia|Floating city
+VERONA|Romeo and Juliet city|Arena city|Veneto town
+ASSISI|St Francis's town|Umbrian hill town|Pilgrim town
+GARDA|Lake ___|Biggest Italian lake|Northern lake
+ADIGE|Alto ___|Verona's river|Dolomite valley river
+TYROL|South ___|Alpine region|Tirol
+ENJOY|Godere|Relish|Savour
+LOVELY|Bellissimo|Beautiful|Charming
+GRAND|Magnificent|Imposing|___ Canal of Venice
+BIG|Grande|Large|Huge
+SMALL|Piccolo|Little|Tiny
+TINY|Piccolo|Wee|Little
+AT|___ the lake|Located|In
+ON|___ the lake|Atop|Upon
+IN|___ Rome, do as the Romans|Home|Trendy
+TO|Off ___ Rome|Bound for|Until
+UP|Toward the peaks|Above|Higher
+OF|Lake ___ Como|About|From
+GO|Andare|Leave|Head off
+SO|Cosi|Thus|Very
+OH|Mamma mia!|Ah|Wow
+AH|Sigh at the view|Oh|Aha
+WOW|Bellissimo!|Gosh|Amazing
+YES|Si|Aye|Yeah
+OK|Va bene|Fine|All right
+ME|Io|Myself|I
+US|Noi|We|Ourselves
+WE|Noi|Us|Ourselves
+IT|Esso|That thing|Tag
+DO|Fare|Act|Party
+BE|Essere|Exist|Live
+ARE|Siete|Exist|Be
+IS|E, in Italian|Exists|Be
+MENTOR|Guide on a cooking course|Teacher|Coach
+ATOM|Tiny particle|Bit|Speck
+SECTOR|Rome district|Zone|Area
+DIE|The ___ is cast (Caesar)|Cube|Expire
+FINALS|Deciders|Last rounds|Cup ___
+EDIT|Trim the holiday video|Revise|Cut
+TOY|Souvenir for a child|Plaything|Trinket
+TEAM|Azzurri|Squad|Side
+OVER|___ the lake|Above|Done
+MOM|Mamma|Mother|Ma
+FA|Note in an aria|Fourth note|Do-re-mi note
+LA|Note in an aria|Sixth note|___ Scala
+EL|Spanish article|Letter after K|Chicago train
+CAN|Tin of tomatoes|Is able|Container
+BABY|Bambino|Infant|Little one
+ASH|Vesuvius fallout|Cinder|Pompeii blanket
+EGO|Self|Pride|Diva's trait
+BUS|Autobus|Coach|Tour ride
+LIAR|Pinocchio|Fibber|Storyteller
+RE|King, in Italian|Note|About

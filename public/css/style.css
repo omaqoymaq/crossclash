@@ -92,7 +92,12 @@ a { color: var(--gold); }
 .screen { display: none; padding-block: 18px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); min-height: 100dvh; }
 .screen.active { display: flex; flex-direction: column; gap: 16px; animation: screen-in .35s ease-out; }
 @keyframes screen-in { from { opacity: 0; transform: translateY(8px); } }
-#screen-home, #screen-setup, #screen-lobby { max-width: 440px; margin: 0 auto; justify-content: center; }
+#screen-home, #screen-setup, #screen-lobby, #screen-specials { max-width: 440px; margin: 0 auto; justify-content: center; }
+.themes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.themes button.special { padding: 14px 8px; font-size: 1.02rem; }
+.themes button.special .em { font-size: 1.7rem; line-height: 1.1; }
+.themes button.special small { text-align: center; }
+#special-seg button { flex: 1 1 30%; }
 .back { align-self: flex-start; border: none; background: var(--glass); font-size: 1.3rem; padding: 6px 14px; }
 h2 { font-family: var(--font-display); font-weight: 800; font-size: 1.9rem; margin: 0; line-height: 1.1; text-wrap: balance; }
 

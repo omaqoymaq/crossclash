@@ -1,0 +1,508 @@
+# Ted Lasso theme: every answer, every clue angled at AFC Richmond and the show.
+# Used by: node generator/cli.mjs --theme tedlasso --size large --title "Ted Lasso special"
+GREYHOUNDS|AFC Richmond's nickname|Richmond, on the terraces|The team Ted coaches
+GREYHOUND|Richmond player, by nickname|Racing dog on the crest|Club mascot breed
+RICHMOND|Ted's club|AFC ___|London borough of the show
+FOOTBALL|Soccer, to Ted's players|___ is life!|The beautiful game
+FOOTBALLS|Kit room items|Training balls|Things Nate pumps up
+FOOTBALLER|Jamie or Roy|Pro player|Pitch professional
+MUSTACHE|Ted's signature lip fuzz|Coach's upper-lip look|Kansas-style whiskers
+MOUSTACHE|Ted's lip fuzz, British spelling|Coach's signature look|Upper-lip feature
+BISCUITS|Ted's daily gift to Rebecca|Box in Rebecca's office|Shortbread treats
+SHORTBREAD|Ted's homemade biscuits|Buttery baked gift|What's in the pink box
+OPTIMISM|Ted's defining trait|Hopefulness|Sunny outlook
+OPTIMIST|Ted, in one word|Glass-half-full type|Hopeful soul
+KINDNESS|Ted's secret weapon|Decency|Goodness
+BELIEVER|Ted, about his team|Fan of the sign|Person of faith
+TRAINING|Daily drills|Practice session|Session on the pitch
+DEFENDER|Back-line player|Centre-back, e.g.|Protector
+MIDFIELD|Area where Roy ruled|Middle of the pitch|Engine room
+GOALPOST|Woodwork upright|Net frame|Bar support
+RELEGATED|Dropped a division|Sent down|Fate of season one
+RELEGATION|Drop to the Championship|Season one ending|Being sent down
+PROMOTION|Return to the Premier League|Step up|Moving up a division
+CHAMPION|Title winner|Victor|Winner
+CHAMPIONS|Title winners|Victors|Winners
+TEAMMATE|Fellow Greyhound|Squad colleague|Side partner
+TEAMMATES|Fellow Greyhounds|Squad members|Players together
+GOALKEEPER|Last line of defence|Net minder|Shot stopper
+SCOREBOARD|Results display|Tally board|Stadium screen
+SUPPORTER|Fan in the stands|Backer|Greyhound fan
+SUPPORTERS|Fans in the stands|Backers|Baz, Jeremy and Paul
+COACHING|Ted's job|Training players|Mentoring
+THERAPIST|Dr Sharon's job|Counsellor|Shrink
+GOLDFISH|Be a ___ (Ted's advice)|Ten-second memory pet|Happy fish, per Ted
+AMSTERDAM|Dutch capital|City of the team's big night out|Home of Ajax
+DARTBOARD|Pub game target|Treble twenty spot|Where Ted beats Rupert
+BULLSEYE|Ted's winning dart|Centre of the board|Spot-on
+JUDGMENTAL|Be curious, not ___|Quick to condemn|Critical
+HAPPINESS|What Ted wants for others|Joy|Contentment
+TEAMWORK|Ted's philosophy|Joint effort|Group play
+UNDERDOG|Richmond, often|Long shot|Outsider
+UNDERDOGS|Richmond, often|Long shots|Outsiders
+JOURNALIST|Trent Crimm's job|Reporter|Writer for The Independent
+REPORTER|Trent Crimm, at first|Press pack member|Newshound
+COLUMNIST|Trent, e.g.|Writer of opinions|Pundit
+BARBECUE|Kansas City specialty Ted loves|Sauce Ted speaks of|Grill party
+PROMOTED|Back to the top flight|Moved up|Bumped up a division
+MATCHDAY|Saturday at Nelson Road|Game day|Fixture day
+MIDFIELDER|Roy Kent's position|Central player|Engine room man
+FORMATION|Four-four-two, e.g.|Team shape|Line-up layout
+SUBSTITUTE|Bench player|Sub|Replacement
+KANSAS|Ted's home state|Wichita's state|Sunflower State
+AMERICAN|Ted, abroad|Yank|Kansas native
+AMERICANS|Ted and Beard|Yanks|Visitors from the States
+SPRINTING|Pacey running|Racing|Dashing
+DRESSING|___ room|Kit change|Salad topper
+CELEBRATE|Mark a goal|Rejoice|Party
+TED|Lasso, the coach|Coach with the mustache|Kansan in London
+LASSO|Ted's surname|Cowboy rope|Lariat
+BEARD|Ted's right-hand man|Coach ___|Chin hair
+COACH|Ted's title|Manager|Trainer
+WELTON|Rebecca's surname|Owner's name|Richmond owner surname
+OWNER|Rebecca's role|Proprietor|Holder
+BOSS|Rebecca, to Ted|Gaffer|Head
+KEELEY|Jones, the PR whiz|Roy's girlfriend|Model turned PR boss
+JONES|Keeley's surname|Common Welsh surname|Craving
+ROY|Kent, the captain|Grumpy midfielder|Pundit turned coach
+KENT|Roy's surname|Garden of England|Roy ___
+JAMIE|Tartt, the striker|Cocky forward|Man City loanee
+TARTT|Jamie's surname|Striker's surname|Surname of the cocky forward
+NATE|Shelley, the kit man|Wonder Kid|Kit man turned coach
+SAM|Obisanya of Richmond|Nigerian Greyhound|Restaurant owner on the team
+DANI|Rojas of Richmond|Football is life! player|Mexican striker
+ROJAS|Dani's surname|Football is life! player|Mexican striker
+ISAAC|McAdoo of Richmond|Captain after Roy|Bearded Greyhound
+COLIN|Hughes of Richmond|Welsh Greyhound|Team-mate with a secret
+LESLIE|Higgins' first name|Director of football ops|Higgins
+SHARON|Dr Fieldstone|Team psychologist|Richmond's therapist
+TRENT|Crimm, the journalist|Writer of The Independent|Reporter who wrote a book
+CRIMM|Trent's surname|The Independent's writer|Journalist surname
+RUPERT|Rebecca's ex-husband|Mannion, the villain|West Ham owner
+MAE|Pub landlady|Crown and Anchor owner|Barmaid with the pints
+BAZ|One of the pub regulars|Greyhound fan|Mate of Jeremy and Paul
+PAUL|Pub regular|Fan in the Crown and Anchor|Friend of Baz
+JEREMY|Pub regular|Fan with Baz|Greyhound fan
+ZAVA|Season three superstar striker|Forward who quit for avocados|Guru-like signing
+JAN|Maas of Richmond|Blunt Dutch Greyhound|First month, briefly
+MAAS|Jan of Richmond|Blunt Dutch Greyhound|River through Rotterdam
+HENRY|Ted's son|Boy in Kansas|Lasso junior
+NORA|Rebecca's goddaughter|Sassy's daughter|Rebecca's teen friend
+SASSY|Rebecca's best friend|Flo Collins|Cheeky
+PHOEBE|Roy's niece|Girl with a swear jar|Young niece
+WEST|___ Ham, Nate's later club|Sunset direction|Compass point
+HAM|West ___ United|Cured meat|Overact
+NELSON|___ Road, Richmond's ground|Admiral|Wrestling hold
+ROAD|Nelson ___|Street|Route
+PITCH|Field of play|Turf|Sales talk
+KIT|Team strip|Uniform|Gear
+KITS|Team strips|Uniforms|Gear sets
+GAFFER|Manager|Boss|Coach
+SQUAD|Team|Side|Roster
+TEAM|Squad|Side|Group
+TEAMS|Sides|Squads|Clubs
+SIDE|Team|Eleven|Flank
+CLUB|Football ___|Team|Society
+FANS|Supporters|Terrace crowd|Followers
+FAN|Supporter|Follower|Baz, e.g.
+CROWD|Stadium gathering|Throng|Masses
+CHANT|Terrace song|Sing-along|Slogan
+CHANTS|Terrace songs|Sing-alongs|Slogans
+CHEER|Goal reaction|Roar|Applaud
+ROAR|Crowd noise|Bellow|Yell
+BOO|Jeer|Heckle|Hoot
+BOOS|Jeers|Heckles|Hoots
+SHOUT|Yell|Bellow|Call
+YELL|Shout|Bellow|Holler
+GOAL|Net result|Target|Score
+GOALS|Net results|Targets|Scores
+SCORE|Net a goal|Tally|Result
+SCORED|Netted|Tallied|Got one
+NET|Goal mesh|Score|Mesh
+NETS|Goal meshes|Scores|Meshes
+POST|Goal upright|Woodwork|Mail
+BAR|Cross___|Pub|Rod
+BALL|Football|Sphere|Dance
+BALLS|Footballs|Spheres|Dances
+KICK|Boot the ball|Punt|Strike
+KICKS|Boots the ball|Punts|Strikes
+SHOT|Attempt on goal|Strike|Try
+SHOTS|Attempts on goal|Strikes|Tries
+PASS|Square ball|Feed|Hand on
+PASSES|Feeds|Square balls|Hands on
+CROSS|Ball into the box|Annoyed|Angry
+HEADER|Nod at goal|Shot off the noggin|Attempt from a cross
+TACKLE|Win the ball|Challenge|Gear
+SAVE|Keeper's stop|Rescue|Block
+SAVES|Keeper's stops|Rescues|Blocks
+DIVE|Simulate a foul|Plunge|Keeper's leap
+FOUL|Illegal tackle|Infringement|Dirty
+FOULS|Illegal tackles|Infringements|Offences
+CARD|Yellow or red|Booking|Ref's punishment
+CARDS|Bookings|Ref's punishments|Yellows and reds
+RED|___ card|Sending-off colour|Scarlet
+YELLOW|Booking card colour|Caution card|Amber
+REF|Match official|Whistler|Arbiter
+SPOT|Penalty ___|Dot|Place
+BOX|Penalty area|Area|Crate
+AREA|Penalty ___|Box|Zone
+WING|Flank|Side|Where Sam often plays
+WINGER|Sam's role|Wide player|Flank runner
+BACK|Defender|Rear|Support
+BENCH|Subs' seat|Dugout|Pew
+SUB|Bench player|Replacement|Stand-in
+SUBS|Bench players|Replacements|Stand-ins
+LEAGUE|Premier ___|Division|Union
+CUP|FA ___|Trophy|Mug
+TROPHY|Silverware|Cup|Prize
+TITLE|League crown|Championship|Name
+WIN|Victory|Triumph|Prevail
+WINS|Victories|Triumphs|Prevails
+WON|Triumphed|Prevailed|Took the points
+LOSE|Be beaten|Drop points|Fall
+LOSS|Defeat|Setback|Drop
+LOST|Beaten|Defeated|Missing
+DRAW|Tie|Stalemate|Level score
+DRAWS|Ties|Stalemates|Level scores
+TIE|Draw|Level|Fixture
+POINT|Draw's reward|Dot|Tip
+POINTS|Table tally|Dots|Tips
+TABLE|League standings|Ladder|Chart
+TOP|___ of the table|Summit|Best
+BOTTOM|Foot of the table|Base|Lowest
+DROP|Relegation|Fall|Slip
+GAME|Match|Fixture|Contest
+GAMES|Matches|Fixtures|Contests
+MATCH|Game|Fixture|Contest
+DERBY|Local rival game|Big match|Clash
+RIVAL|Opponent|Foe|Competitor
+RIVALS|Opponents|Foes|Competitors
+AWAY|___ game|Not at home|Gone
+HOME|___ game|Base|Nelson Road, to fans
+SEASON|Year of football|Campaign|Series
+STAND|Terrace|Seating block|Bear
+STANDS|Terraces|Seating blocks|Bears
+LOCKER|___ room|Cupboard|Cubby
+ROOM|Locker ___|Space|Chamber
+SHOWER|Post-match wash|Rinse|Downpour
+BOOT|Football shoe|Kick|Trunk
+BOOTS|Football shoes|Kicks|Trunks
+SHIN|___ pad|Leg front|Climb
+SOCKS|Kit item|Hose|Punches
+SHIRT|Kit top|Jersey|Top
+SHIRTS|Kit tops|Jerseys|Tops
+STRIP|Kit|Uniform|Peel
+BADGE|Club crest|Emblem|Pin
+CREST|Club badge|Peak|Emblem
+SIGN|BELIEVE poster|Autograph|Recruit a player
+POSTER|BELIEVE sign|Placard|Banner
+TAPE|Fixes the torn sign|Sticky strip|Record
+HOPE|What Ted sells|Wish|Faith
+FAITH|Belief|Trust|Hope
+TRUST|Faith|Belief|Rely
+KIND|Like Ted|Caring|Type
+NICE|Like Ted|Pleasant|Kind
+GOOD|Like Ted|Decent|Fine
+DECENT|Like Ted|Proper|Fair
+HONEST|Like Ted|Truthful|Sincere
+SMILE|Ted's default look|Grin|Beam
+GRIN|Ted's look|Smile|Beam
+LAUGH|Ted's goal|Chuckle|Giggle
+JOKE|Ted's specialty|Gag|Quip
+JOKES|Ted's specialty|Gags|Quips
+PUN|Ted's wordplay|Play on words|Quip
+PUNS|Ted's wordplay|Plays on words|Quips
+QUIP|Ted's line|Joke|Wisecrack
+FOLKSY|Like Ted's sayings|Homespun|Down-home
+CORNY|Like Ted's jokes|Cheesy|Hokey
+CHEESY|Like Ted's jokes|Corny|Cheddar-like
+TEA|Garbage water, per Ted|Brew|British cuppa
+BREW|Tea|Beer|Stew
+PINT|Pub order|Beer measure|Half of a quart
+PINTS|Pub orders|Beer measures|Rounds
+PUB|Crown and Anchor, e.g.|Local|Bar
+PUBS|Locals|Bars|Taverns
+ALE|Pub drink|Beer|Bitter
+BEER|Pub drink|Ale|Lager
+LAGER|Pub pint|Beer|Pale ale
+CROWN|___ and Anchor pub|Royal headgear|Top
+ANCHOR|Crown and ___|Ship's weight|Newsreader
+DARTS|Pub game Ted wins|Arrows|Pub throws
+DART|Arrow|Dash|Pub missile
+BOARD|Dart___|Plank|Panel
+THROW|Toss a dart|Hurl|Fling
+AIM|Point a dart|Target|Goal
+WALT|Whitman, of Ted's darts speech|Poet named in Ted's speech|Disney
+FISH|Gold___|Swimmer|Angle
+MEMORY|Goldfish has a short one|Recall|Recollection
+FORGET|Be a goldfish|Overlook|Let go
+HAPPY|Like a goldfish, per Ted|Glad|Joyful
+PANIC|Ted's attack|Alarm|Fright
+DOCTOR|Sharon's title|Medic|Doc
+DOC|Sharon|Physician|Medic
+TALK|Therapy chat|Chat|Speak
+CHAT|Talk|Natter|Gossip
+LISTEN|Ted does it well|Hear|Heed
+HEAR|Listen|Heed|Catch
+HUG|Ted's greeting|Embrace|Squeeze
+HUGS|Ted's greetings|Embraces|Squeezes
+LOVE|Rom-com subject|Affection|Zero in tennis
+DATE|Night out|Outing|Day
+DATING|Courting|Seeing someone|Bantr's business
+KISS|Rom-com moment|Peck|Smooch
+EX|Rupert, to Rebecca|Former partner|Former
+SPLIT|Separation|Break up|Divide
+MAIL|Post|Send|Letters
+LETTER|Note|Missive|Character
+NOTE|Letter|Memo|Music sign
+BOOK|Beard reads one|Volume|Reserve
+BOOKS|Beard's companions|Volumes|Reserves
+READ|Beard's hobby|Peruse|Study
+READS|Beard's hobby|Peruses|Studies
+CHESS|Board game|Kings and pawns|Checkmate game
+DOG|Diamond ___|Hound|Canine
+DOGS|Diamond ___|Hounds|Canines
+RING|Diamond ___|Circle|Call
+MEN|Diamond Dogs|Fellows|Blokes
+STAFF|Coaches|Team|Employees
+CREW|Squad|Team|Gang
+GANG|Crew|Squad|Band
+BOYS|The lads|Lads|Players
+LADS|The team|Boys|Fellows
+MATE|Pal|Friend|Buddy
+MATES|Pals|Friends|Buddies
+PAL|Friend|Mate|Buddy
+BUDDY|Friend|Pal|Mate
+FRIEND|Pal|Mate|Ally
+BOND|Team spirit|Link|Tie
+UNITY|Team spirit|Oneness|Harmony
+TOGETHER|As a team|Jointly|United
+UNITED|West Ham ___|Joined|As one
+CITY|Man ___, Jamie's parent club|Town|Metropolis
+MAN|___ City|Fellow|Bloke
+LOAN|Jamie's spell at City|Lending|Advance
+STAR|Jamie, in his mind|Celebrity|Leading player
+STARS|Celebrities|Leading players|Twinklers
+EGO|Jamie's big thing|Self-image|Pride
+VAIN|Like early Jamie|Conceited|Futile
+CHANGE|Character arc|Shift|Coins
+GROW|Develop|Mature|Get bigger
+GREW|Developed|Matured|Got bigger
+ARC|Character journey|Curve|Bow
+CHARACTER|Jamie, Roy or Nate|Role|Personality
+LONDON|Show's city|UK capital|Big Smoke
+UK|Show's setting|Britain|Blighty
+US|Ted's home|America|Ourselves
+USA|Ted's country|America|The States
+YANK|American|Pull|Tug
+COWBOY|Lasso user|Rancher|Wrangler
+ROPE|Lasso|Line|Cord
+RODEO|Lasso event|Bronco show|Show
+HAT|Cowboy ___|Cap|Topper
+CAP|International honour|Hat|Lid
+VISOR|Ted's sun shade|Cap brim|Peak
+JACKET|Coach's top|Coat|Book cover
+WHITE|Snow-coloured|Pale|Kit colour
+BLUE|Down|Sad|Azure
+STRIPE|Kit design|Band|Bar
+SPEECH|Pep talk|Address|Oration
+SPEECHES|Ted's pep talks|Addresses|Orations
+PEP|___ talk|Vigour|Energy
+RALLY|Rouse the team|Rouse|Comeback
+LEAD|Guide|Be ahead|Front
+LEADER|Captain|Head|Chief
+MENTOR|Ted, to Nate|Guide|Coach
+LEARN|Ted's aim|Study|Find out
+LESSON|Life ___|Class|Moral
+RULE|Law|Regulation|Govern
+RULES|Laws|Regulations|Governs
+PLAY|Game|Perform|Set piece
+PLAYS|Set pieces|Games|Performs
+PLAYER|Greyhound on the pitch|Team member|Gamer
+TOTAL|___ Football|Sum|Complete
+SYSTEM|Total Football, e.g.|Method|Set-up
+TACTIC|Game plan|Ploy|Method
+PLAN|Game ___|Scheme|Strategy
+TRICK|Lasso Special, e.g.|Ruse|Ploy
+DRILL|Training exercise|Routine|Bore
+DRILLS|Training exercises|Routines|Bores
+CONE|Training marker|Ice-cream holder|Pine fruit
+CONES|Training markers|Ice-cream holders|Pine fruits
+BIB|Training vest|Baby's napkin|Pinny
+BIBS|Training vests|Baby napkins|Pinnies
+SPRINT|Fast run|Dash|Race
+RUN|Training lap|Jog|Race
+LAP|Training run|Circuit|Knees
+LAPS|Training runs|Circuits|Knees
+FIT|In shape|Healthy|Suit
+GYM|Weights room|Fitness room|Workout spot
+SWEAT|Training result|Perspire|Toil
+INJURY|Knee problem|Hurt|Wound
+KNEE|Roy's problem joint|Lap spot|Joint
+HURT|Injured|Pained|Ache
+OLD|Roy, as a player|Aged|Veteran
+AGE|Roy's enemy|Years|Era
+RETIRE|Roy's choice|Quit|Hang up the boots
+PUNDIT|Roy, on TV|Expert|Commentator
+TV|Roy's punditry outlet|Telly|Box
+SKY|___ Sports|Heavens|Blue above
+SWEAR|Roy's habit|Curse|Vow
+GRUMPY|Like Roy|Cross|Ratty
+GROWL|Roy's noise|Snarl|Grunt
+GRUNT|Roy's reply|Growl|Snort
+SCOWL|Roy's face|Frown|Glower
+FROWN|Roy's look|Scowl|Glower
+HARD|Tough|Firm|Difficult
+TOUGH|Like Roy|Hard|Rugged
+FURY|Roy's mood|Rage|Wrath
+RAGE|Roy's fuel|Fury|Anger
+IRE|Anger|Wrath|Fury
+MAD|Angry|Crazy|Cross
+NIECE|Phoebe, to Roy|Sister's girl|Relative
+UNCLE|Roy, to Phoebe|Relative|Aunt's husband
+JAR|Swear ___|Pot|Jolt
+SCHOOL|Phoebe's place|Academy|Class
+FAMILY|Club, per Ted|Kin|Relatives
+KID|Wonder ___|Child|Tease
+WONDER|___ Kid|Marvel|Ponder
+KITMAN|Nate's first job|Equipment man|Boot room man
+SHY|Early Nate|Timid|Bashful
+BULLY|Jamie, early on|Tormentor|Intimidate
+BETRAY|Nate's act|Double-cross|Sell out
+RETURN|Nate's homecoming|Come back|Go back
+SORRY|Apology|Regret|Remorse
+PARDON|Forgive|Excuse me?|Mercy
+GRACE|Kindness|Elegance|Mercy
+CAFE|Coffee shop|Bistro|Diner
+SHOP|Store|Buy|Workshop
+BARBER|Hair cutter|Trim pro|Clipper wielder
+TRIM|Barber's work|Neat|Cut
+HAIR|Barber's material|Locks|Tresses
+LAGOS|Nigerian city|West African port|Nigeria's biggest city
+CHEF|Cook|Kitchen boss|Restaurant pro
+DINNER|Biscuits and ___|Evening meal|Supper
+MEXICO|Dani's homeland|Latin nation|___ City
+DUTCH|Like Jan Maas|From Holland|Going ___
+WELSH|Like Colin|From Wales|Cymric
+IRISH|From Dublin|Celtic|Hibernian
+SCOTS|Some fans|Highlanders|Lowlanders
+PRESS|Media|Journalists|Squeeze
+NEWS|Media|Bulletin|Report
+PAPER|Newspaper|Tabloid|Broadsheet
+STORY|Scoop|Tale|Report
+SCOOP|Exclusive story|Ladle|Dig
+QUOTE|Press line|Citation|Cite
+INTERVIEW|Press chat|Q and A|Grilling
+BLOG|Online diary|Web log|Column
+PR|Keeley's job field|Spin|Publicity
+SPIN|PR|Twist|Rotate
+BRAND|Keeley's product|Label|Image
+MODEL|Keeley's earlier job|Pose|Example
+POSE|Model's stance|Ask|Posture
+PHOTO|Snap|Picture|Shot
+SHOOT|Photo session|Fire|Kick at goal
+CAMERA|Photo taker|Lens|Snapper
+FIRM|Company|Solid|Business
+CEO|Chief|Boss|Exec
+PARTY|Celebration|Do|Faction
+GALA|Fundraiser|Ball|Party
+SING|Belt out|Chant|Croon
+SONG|Chant|Tune|Ditty
+TUNE|Song|Melody|Air
+DANCE|Club night|Ball|Boogie
+FUN|Ted's vibe|Laughs|Enjoyment
+JOY|Happiness|Delight|Glee
+GLAD|Happy|Pleased|Cheerful
+CHEERY|Like Ted|Bright|Upbeat
+UPBEAT|Like Ted|Cheerful|Positive
+POSITIVE|Ted's outlook|Upbeat|Sure
+BRIGHT|Sunny|Cheerful|Clever
+SUNNY|Ted's disposition|Bright|Cheerful
+WARM|Like Ted|Friendly|Toasty
+NAIVE|Ted, to cynics|Green|Innocent
+GOOFY|Ted's humour|Silly|Daffy
+SILLY|Goofy|Daft|Foolish
+NOT|Be curious, ___ judgmental|Never|No way
+BE|___ a goldfish|Exist|Live
+IS|Football ___ life|Exists|Be
+LIFE|Football is ___!|Existence|Being
+AT|___ Nelson Road|Located|In
+ON|___ the pitch|Atop|Playing
+IN|___ the box|Home|Trendy
+TO|Off ___ the pub|Bound for|Until
+UP|Chin ___|Ahead|Awake
+OF|Out ___ the box|About|From
+IT|Tag|That|The thing
+DO|Act|Party|Perform
+GO|Leave|Attempt|Proceed
+HI|Greeting|Hello|Hey
+OK|All right|Fine|Not bad
+OH|Ah|Gasp|Wow
+NO|Nay|Negative|Never
+SO|Very|Thus|Therefore
+YES|Aye|Agreement|Yeah
+WOW|Gosh|Amazing|Whoa
+YEAH|Yes|Yep|Aye
+OI|Hey, British style|Hey you!|Shout
+MATEY|Pally|Friendly|Chummy
+CHUM|Pal|Friend|Mate
+CHEERS|Thanks, Brit style|Toast word|Ta
+TA|Thanks, in London|Cheers|Thank you
+BLOKE|Guy|Chap|Fellow
+CHAP|Bloke|Fellow|Guy
+GUY|Bloke|Chap|Fellow
+GUVNOR|Boss|Gaffer|Governor
+POSH|Fancy|Swanky|Upper-class
+FANCY|Posh|Like|Ornate
+TOFF|Posh type|Snob|Upper-class sort
+BRIT|UK native|Limey|Londoner, e.g.
+BRITS|UK natives|Limeys|Londoners, e.g.
+QUEUE|British line|Line|Wait in line
+LINE|Queue|Row|Cord
+RAIN|London weather|Drizzle|Shower
+RAINY|London-like|Wet|Showery
+GREY|London sky|Overcast|Ashen
+TUBE|London Underground|Pipe|Telly
+BUS|Double-decker|Coach|Team transport
+CAB|Black ___|Taxi|Hack
+TAXI|Cab|Hack|Ride
+FLAT|London home|Apartment|Level
+HOTEL|Inn|Lodge|Away-trip stay
+WINDOW|Ted's view|Pane|Opening
+VIEW|Window sight|Outlook|Scene
+OFFICE|Rebecca's room|Work room|Bureau
+DESK|Office furniture|Bureau|Table
+DOOR|Where the sign hangs|Entrance|Portal
+PINK|Biscuit box colour|Rosy|Salmon
+SWEET|Biscuit taste|Sugary|Kind
+SUGAR|Biscuit ingredient|Sweetener|Honey
+BUTTER|Shortbread ingredient|Spread|Fat
+BAKE|Make biscuits|Oven-cook|Cook
+BAKED|Like biscuits|Oven-cooked|Roasted
+BAKER|Ted, secretly|Bread maker|Pastry chef
+SECRET|Ted's recipe|Hidden|Confidential
+RECIPE|Ted's secret|Formula|Method
+GIFT|Box of biscuits|Present|Talent
+TREAT|Biscuit|Indulgence|Goody
+CRUMB|Biscuit bit|Morsel|Scrap
+PRAISE|Ted's go-to feedback|Compliment|Kudos
+SWIFT|Like a winger|Fast|Rapid
+POT|Tea___|Jar|Kitty
+NOW|Right ___ (Ted's focus)|At present|Immediately
+END|Full time|Finish|Close
+LION|England's emblem|Big cat|Brave one
+SPOIL|Ruin|Mar|Pamper
+ERA|The Lasso ___|Age|Period
+ELF|Christmas helper|Imp|Will Ferrell film
+MERIT|Worth|Deserve|Earn
+YE|You, old-style|Thee|You lot, in old pubs
+ALONG|Come ___ to the pub|Forward|Onward
+ISLE|British ___|Island|Key
+PLUS|Bonus|And|Positive
+SIT|Take a seat on the bench|Be seated|Pose
+SUM|Total|Score|Add up
+BEG|Plead|Ask|Implore
+SET|___ piece|Ready|Group
+LA|Note|Sixth note|Fa follower
+BY|Next to|Near|Via
+YO|Hey|Hi|Greeting

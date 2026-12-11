@@ -1,0 +1,440 @@
+# Canada theme: every answer, every clue angled at the Great White North.
+# Used by: node generator/cli.mjs --theme canada --size large --title "Canada special"
+CANADIAN|From the Great White North|Like a Mountie|Maple-leaf patriot
+CANADIANS|Canucks|Hosers, jokingly|People of the maple leaf
+VANCOUVER|West coast city|Stanley Park city|2010 Winter Olympics host
+MONTREAL|Quebec's biggest city|Bagel city of the north|Home of the Canadiens
+OTTAWA|Capital on the Rideau|National capital|City of Parliament Hill
+QUEBEC|French-speaking province|Old walled city|La Belle Province
+EDMONTON|Alberta's capital|Oilers' city|Giant-mall city
+WINNIPEG|Manitoba's capital|Jets' city|Winnie-the-Pooh's namesake city
+SASKATOON|Prairie city on the river|Saskatchewan city|Purple berry
+REGINA|Saskatchewan's capital|Roughriders' city|Queen, in Latin
+VICTORIA|BC's capital|City on Vancouver Island|Inner Harbour city
+WHISTLER|BC ski resort|Olympic ski town|Mountain resort
+BANFF|Alberta mountain town|Rocky Mountain park|Lake Louise's park
+JASPER|Rockies national park|Icefields Parkway end|Alberta town
+YUKON|Klondike territory|Territory up north|River of the gold rush
+MANITOBA|Prairie province|Polar bear province|Churchill's province
+LABRADOR|Newfoundland's partner|Mainland part of NL|Retriever's namesake
+MARITIMES|Atlantic provinces|East coast trio|Nova Scotia, NB and PEI
+PRAIRIES|Wheat-growing provinces|Flat grasslands|Big-sky country
+PROVINCE|Ontario, e.g.|Region|Territory's cousin
+PROVINCES|Ten of them|Regions|Ontario and Quebec, e.g.
+TERRITORY|Yukon, e.g.|Region|Land
+MOUNTIES|Red-coated police|RCMP officers|Horseback cops
+MOOSEHEAD|Brewery name|Trophy on a lodge wall|Antlered wall mount
+REINDEER|Caribou, in Europe|Antlered herders|Arctic deer
+BEAVERTAIL|Fried pastry treat|Sugared Ottawa snack|Flat-paddle tail
+POUTINES|Fries, curds and gravy|Quebec comfort dishes|Late-night plates
+HOCKEY|National winter sport|Sport on ice|Puck game
+GOALTENDER|Hockey netminder|Goalie|Crease guard
+GOALIE|Netminder|Crease guard|Keeper
+OLYMPICS|Calgary 1988 and Vancouver 2010|Games|Winter ___
+SNOWSHOES|Tennis-racket footwear|Winter walking gear|Trail webs
+SNOWSHOE|Racket-like footwear|Winter walk|Hare's namesake
+SNOWMOBILE|Skidoo|Winter sled machine|Snow machine
+TOBOGGAN|Sled from the north|Hill rider|Sledge
+BLIZZARD|Prairie storm|Whiteout|Snowstorm
+SNOWSTORM|Blizzard|Whiteout|Squall
+SNOWFALL|Winter dump|Flurry|Accumulation
+FREEZING|Minus thirty|Icy|Frigid
+WATERFALL|Niagara, e.g.|Cascade|Falls
+WATERFALLS|Cascades|Falls|Niagara and Montmorency
+MOUNTAINS|Rockies|Peaks|Ranges
+GLACIERS|Icefields Parkway sights|Ice rivers|Frozen flows
+ICEFIELD|Columbia ___|Frozen plateau|Glacier source
+WILDERNESS|Northern bush|Backcountry|The wild
+CANOEING|Paddling the lakes|Portage activity|Lake trip
+PADDLING|Canoeing|Rowing|Kayaking
+CAMPFIRE|S'mores spot|Lake evening glow|Bonfire
+CAMPSITE|Tent spot|Pitch|Park pitch
+LUMBERJACK|Logger|Axe man|Plaid-shirted woodsman
+MAPLE|Leaf on the flag|Syrup tree|Red-leaved tree
+SYRUP|Maple product|Pancake topper|Sugar shack product
+SUGAR|___ shack|Sweetener|Maple product
+SHACK|Sugar ___|Hut|Cabin
+SAP|Tree juice|Maple flow|Syrup source
+TAP|Draw sap|Spigot|Faucet
+LEAF|Flag emblem|Maple symbol|Page
+LEAFS|Toronto hockey team|Maple ___|Toronto's NHL side
+FLAG|Maple leaf banner|Banner|Ensign
+RED|Flag colour|Maple shade|Mountie coat
+WHITE|Flag colour|Great ___ North|Snowy
+NORTH|Great White ___|True ___ strong and free|Compass point
+NORTHERN|Like the lights|Arctic|Boreal
+BOREAL|Northern forest type|Northern|Taiga
+ARCTIC|Far north|Polar|Freezing
+POLAR|___ bear|Arctic|Icy
+BEAR|Grizzly|Polar ___|Churchill visitor
+BEARS|Grizzlies|Polar ___|Bruins
+MOOSE|Big antlered animal|Elk, in Europe|Bullwinkle
+ELK|Wapiti|Big deer|Antlered grazer
+DEER|White-tailed ___|Doe|Stag
+BEAVER|National animal|Dam builder|Busy rodent
+OTTER|River swimmer|Sea ___|Playful swimmer
+LOON|Bird on the dollar coin|Wailing lake bird|Diver
+LOONIE|One-dollar coin|Bird coin|Buck
+TOONIE|Two-dollar coin|Bimetal coin|Twoonie
+DOLLAR|Loonie|Buck|Currency
+GOOSE|Honking bird|Canada ___|Gander
+GEESE|Honking flock|V-shaped flyers|Ganders
+WOLF|Northern howler|Timber ___|Pack hunter
+WOLVES|Northern howlers|Pack hunters|Timber ___
+LYNX|Northern wild cat|Bobcat cousin|Tufted cat
+EAGLE|Bald ___|Raptor|Soaring bird
+WHALE|Bay of Fundy giant|Orca, e.g.|Beluga, e.g.
+WHALES|Belugas|Orcas|Bay of Fundy giants
+BELUGA|White whale|Hudson Bay whale|Canary of the sea
+ORCA|Killer whale|BC coast whale|Black-and-white swimmer
+SEAL|Arctic swimmer|Pup on the ice|Stamp
+SALMON|BC river fish|Sockeye|Pink fish
+TROUT|Lake fish|Char cousin|Angler's catch
+FISH|Lake catch|Angle|Trout or salmon
+LAKE|Louise, e.g.|Body of water|Muskoka sight
+LAKES|Great ___|Muskoka sights|Bodies of water
+LOUISE|Lake ___|Banff gem|Turquoise lake
+GREAT|___ Lakes|___ White North|Grand
+ERIE|Great Lake|Ontario neighbour|Lake by Niagara
+HURON|Great Lake|Georgian Bay's lake|Lake by Ontario
+SUPERIOR|Largest Great Lake|Top lake|Better
+RIVER|St Lawrence, e.g.|Stream|Yukon, e.g.
+BAY|Hudson ___|Inlet|Fundy, e.g.
+HUDSON|___ Bay|Bay explorer|Department store name
+FUNDY|Bay of ___|Tidal bay|Big-tide bay
+TIDE|Fundy's famous feature|Ebb and flow|Current
+TIDES|Fundy's giant ebb and flow|Currents|Surges
+COAST|East or west ___|Shore|Seaboard
+COASTS|Three of them|Shores|Seaboards
+ATLANTIC|Eastern ocean|East coast sea|Maritime ocean
+OCEAN|Atlantic or Pacific|Sea|Deep
+OCEANS|Three of them border Canada|Seas|Deeps
+SEA|Ocean|Main|Deep
+ISLAND|PEI|Isle|Cape Breton
+ISLE|Island|Cape Breton, e.g.|Key
+CAPE|___ Breton|Headland|Point
+BRETON|Cape ___|French Celt|Island name
+PEI|Anne's province|Island province|Smallest province
+ANNE|___ of Green Gables|Red-haired orphan|PEI heroine
+GABLES|Anne of Green ___|Roof ends|Peaks
+GREEN|___ Gables|Grassy|Forest colour
+NOVA|___ Scotia|New star|Bright star
+SCOTIA|Nova ___|Halifax's province, in part|Bank name in Toronto
+BRUNSWICK|New ___|German duchy|Maritime province part
+ACADIA|Old French Maritime colony|Evangeline's homeland|Atlantic region
+CAJUN|Acadian in Louisiana|Spicy style|Bayou folk
+FRENCH|Quebec's language|Second official language|Parisian tongue
+BILINGUAL|Like Canada's labels|Two-language|Speaking both tongues
+MERCI|Thanks in Quebec|Thank you|Ta, in Montreal
+OUI|Yes in Quebec|Aye, in Montreal|Affirmative
+NON|No in Quebec|Nay, in Montreal|Negative
+EH|Canadian tag question|Huh?|Right?
+SORRY|Polite national word|Pardon|Apology
+POLITE|Like Canadians|Courteous|Civil
+KIND|Nice|Caring|Gentle
+NICE|Kind|Pleasant|Friendly
+FRIENDLY|National trait|Warm|Welcoming
+HOSER|Bob and Doug's insult|Lout, jokingly|Hockey hick
+TOQUE|Woolly winter hat|Beanie|Tuque
+TUQUE|Toque|Winter hat|Beanie
+PARKA|Winter coat|Hooded jacket|Anorak
+PLAID|Lumberjack pattern|Tartan|Check
+MITTS|Hands, slangily|Winter gloves|Hockey gloves
+MITT|Glove|Hand, slangily|Baseball glove
+BOOTS|Winter footwear|Snow ___|Mukluks
+MUKLUK|Inuit boot|Soft winter boot|Sealskin boot
+SCARF|Winter wrap|Muffler|Neck warmer
+COAT|Parka|Jacket|Fur
+COLD|Minus thirty|Freezing|Chilly
+CHILLY|Cold|Nippy|Frosty
+ICY|Like winter roads|Frozen|Slippery
+ICE|Rink surface|Frozen water|Hockey surface
+SNOW|White stuff|Flakes|Powder
+SNOWY|Like winter|White|Wintry
+FLAKE|Snow ___|Crystal|Chip
+FLAKES|Snowfall|Crystals|Chips
+FROST|Jack ___|Rime|Ice coat
+FROZEN|Like the lake|Icy|Iced
+WINTER|Long season|Cold time|Hockey season
+SKATE|Glide on the rink|Blade|Hockey boot
+SKATES|Hockey boots|Blades|Rink footwear
+RINK|Hockey venue|Ice sheet|Arena
+RINKS|Hockey venues|Ice sheets|Arenas
+ARENA|Hockey venue|Rink|Stadium
+PUCK|Hockey disc|Biscuit|Vulcanised disc
+PUCKS|Hockey discs|Biscuits|Rubber discs
+STICK|Hockey ___|Twig|Cane
+STICKS|Hockey gear|Twigs|Canes
+NET|Hockey goal|Mesh|Catch
+GOAL|Hockey score|Target|Net
+GOALS|Hockey scores|Targets|Nets
+SCORE|Light the lamp|Tally|Net
+SHOT|Slap ___|Attempt|Try
+SLAP|___ shot|Smack|Hit
+CHECK|Body ___|Hit|Bill
+TEAM|Leafs or Habs|Squad|Side
+TEAMS|NHL members|Squads|Sides
+HABS|Montreal Canadiens|Les Glorieux|Bleu-blanc-rouge
+OILERS|Edmonton team|Gretzky's old team|Hockey club
+JETS|Winnipeg team|Hockey club|Planes
+FLAMES|Calgary team|Hockey club|Fires
+SENS|Ottawa Senators, for short|Hockey club|Senators
+NHL|Hockey league|Pro league|Stanley Cup league
+CUP|Stanley ___|Trophy|Mug
+STONE|Curling ___|Rock|Granite
+STONES|Curling granite|Rocks|Pebbles
+BROOM|Curling sweeper|Brush|Sweeper
+SWEEP|Curling action|Brush|Clean
+HOUSE|Curling target|Home|Bullseye
+ROCK|Curling stone|Stone|Boulder
+LACROSSE|Summer national sport|Stick-and-net game|Indigenous ball sport
+SPORT|Hockey, e.g.|Game|Pastime
+SPORTS|Hockey and curling|Games|Pastimes
+GAME|Hockey night|Match|Contest
+NIGHT|Hockey ___ in Canada|Evening|Dark
+FAN|Hockey supporter|Follower|Cooler
+FANS|Hockey supporters|Followers|Coolers
+TIM|___ Hortons|Coffee chain founder|Hockey legend Horton
+DOUBLE|Tim's two-cream, two-sugar order, ___-___|Twice|Twin
+COFFEE|Double-double|Java|Brew
+DONUT|Tim's treat|Ring cake|Cruller
+DONUTS|Tim's treats|Ring cakes|Crullers
+BAGEL|Montreal treat|Ring roll|Wood-fired roll
+BAGELS|Montreal treats|Ring rolls|Wood-fired rolls
+FRIES|Poutine base|Chips|Frites
+CURDS|Poutine cheese|Squeaky cheese|Cheese bits
+CURD|Squeaky cheese bit|Poutine topping|Lemon ___
+GRAVY|Poutine sauce|Brown sauce|Pour-over
+CHEESE|Curd source|Cheddar|Fromage
+BACON|Peameal ___|Back ___|Rasher
+BUTTER|___ tart|Spread|Dairy fat
+TART|Butter ___|Pastry|Sour
+TARTS|Butter ___|Pastries|Sours
+BAR|Nanaimo ___|Pub|Rod
+BARS|Nanaimo ___|Pubs|Rods
+CAESAR|Clamato cocktail|National cocktail|Bloody Mary cousin
+CLAM|Caesar juice source|Mollusc|Shellfish
+BEER|Two-four contents|Brew|Ale
+BEERS|Two-four contents|Brews|Ales
+ALE|Brew|Beer|Pint
+RYE|Canadian whisky|Grain|Whisky
+WHISKY|Canadian rye|Spirit|Scotch
+WINE|Niagara product|Vino|Red or white
+MAPLES|Red-leaved trees|Syrup trees|Sugar trees
+TREE|Maple or pine|Spruce|Fir
+TREES|Boreal forest|Maples|Pines
+PINE|Northern tree|Conifer|Yearn
+PINES|Northern trees|Conifers|Yearns
+SPRUCE|Northern conifer|Fir|Smarten
+FIR|Northern conifer|Evergreen|Spruce
+FIRS|Northern conifers|Evergreens|Spruces
+CEDAR|BC tree|Western red ___|Fragrant wood
+FOREST|Boreal ___|Woods|Bush
+WOODS|Bush|Forest|Timber
+BUSH|Backwoods|Forest|Shrub
+CABIN|Cottage|Hut|Log ___
+DOCK|Cottage jetty|Pier|Wharf
+CANOE|Paddle craft|Birchbark boat|Portage boat
+CANOES|Paddle craft|Birchbark boats|Portage boats
+KAYAK|Paddle boat|Inuit boat|Sea craft
+PADDLE|Canoe oar|Row|Blade
+BIRCH|Canoe bark|White-barked tree|Paper ___
+BARK|Birch coat|Dog sound|Tree skin
+CAMP|Summer ___|Pitch tents|Base
+TENT|Camp shelter|Canvas home|Bivouac
+TENTS|Camp shelters|Canvas homes|Bivouacs
+FIRE|Campfire|Blaze|Burn
+HIKE|Trail walk|Trek|Ramble
+HIKING|Trail walking|Trekking|Rambling
+TRAIL|Trans Canada ___|Path|Track
+TRAILS|Paths|Tracks|Routes
+PARK|National ___|Banff, e.g.|Reserve
+PARKS|Banff and Jasper|Reserves|Greens
+PEAK|Rocky summit|Top|Crest
+PEAKS|Rocky summits|Tops|Crests
+ROCKY|Mountain range adjective|Stony|Shaky
+RANGE|Rockies|Chain|Stove
+ALPINE|Mountain|High|Lofty
+VALLEY|Okanagan ___|Dale|Vale
+CANYON|Gorge|Ravine|Chasm
+FALLS|Niagara ___|Cascades|Drops
+MIST|Maid of the ___|Spray|Fog
+SPRAY|Falls mist|Mist|Squirt
+GORGE|Niagara ___|Canyon|Ravine
+HONEYMOON|Niagara trip|Post-wedding trip|Newlywed escape
+WHEAT|Prairie crop|Grain|Bread crop
+GRAIN|Prairie crop|Wheat|Seed
+CANOLA|Yellow prairie crop|Rapeseed|Oil crop
+FARM|Prairie homestead|Ranch|Spread
+FARMS|Prairie homesteads|Ranches|Spreads
+RANCH|Alberta spread|Farm|Spread
+COWBOY|Stampede rider|Rancher|Wrangler
+RODEO|Stampede event|Bronco show|Roundup
+STAMPEDE|Calgary rodeo|Rush|Ten-day festival
+HORSE|Mountie's mount|Steed|Stallion
+HORSES|Mounties' mounts|Steeds|Stallions
+SADDLE|Rider's seat|Pack|Burden
+HAT|Stetson|Cap|Toque
+HATS|Stetsons|Caps|Toques
+POLICE|RCMP|Cops|Force
+RCMP|Mounties' force|Federal police|Royal Canadian Mounted Police
+SERGE|Red Mountie jacket|Twill fabric|Fabric
+QUEEN|King's predecessor on coins|Monarch|Royal
+KING|Monarch on the coins|Sovereign|Royal
+CROWN|Royal symbol|Coronet|Diadem
+ROYAL|Like the Mounties' name|Regal|Majestic
+LOYAL|Faithful|True|Devoted
+PARLIAMENT|Ottawa's legislature|House of Commons|Hill building
+SENATE|Upper house|Red Chamber|Ottawa chamber
+HILL|Parliament ___|Rise|Mound
+TOWER|Peace ___|CN ___|Spire
+CN|___ Tower|Rail initials|Railway, briefly
+PEACE|___ Tower|Calm|Harmony
+RAIL|CN or CP|Train track|Track
+TRAIN|Rocky Mountaineer|Locomotive|Railway
+TRAINS|Locomotives|Railways|Coaches
+SPIKE|Last ___|Rail pin|Point
+LAST|___ Spike|Final|Endure
+CANAL|Rideau ___|Waterway|Channel
+RIDEAU|Ottawa's skating canal|Canal name|River in Ottawa
+LOCK|Canal step|Fastener|Bolt
+LOCKS|Rideau steps|Fasteners|Bolts
+SHIELD|Canadian ___|Rocky region|Protector
+INUIT|Arctic people|Nunavut people|Northern people
+IGLOO|Snow house|Ice dome|Inuit shelter
+IGLOOS|Snow houses|Ice domes|Inuit shelters
+INUK|Inuit person|Arctic dweller|Northerner
+TOTEM|___ pole|Emblem|Haida carving
+POLE|Totem ___|North ___|Post
+HAIDA|BC coast people|Totem carvers|First Nation
+CREE|First Nation|Prairie people|Algonquian people
+OJIBWE|First Nation|Anishinaabe|Great Lakes people
+METIS|Red River people|Mixed heritage nation|Riel's people
+RIEL|Louis of the Red River|Metis leader|Manitoba founder
+NATION|First ___|Country|People
+TRUE|___ North strong and free|Real|Loyal
+STRONG|True North ___ and free|Mighty|Sturdy
+FREE|Strong and ___|At liberty|Gratis
+ANTHEM|O Canada|National song|Hymn
+STAND|On guard we ___|Rise|Endure
+GUARD|On ___ for thee|Protect|Sentry
+HOME|O Canada! Our ___|House|Base
+LAND|Native ___|Ground|Country
+NATIVE|Our home and ___ land|Indigenous|Local
+GLOW|With ___ing hearts|Shine|Radiance
+HEARTS|With glowing ___|Cardiac organs|Card suit
+CANADA|Great White North|Maple Leaf nation|Dominion
+DOMINION|Old name for Canada|Rule|Realm
+JULY|Canada Day month|Summer month|Seventh month
+DAY|Canada ___|Holiday|Date
+FIRST|Canada Day date|Earliest|Initial
+PARADE|Canada Day march|Procession|March
+FIREWORKS|Canada Day sky show|Pyrotechnics|Bangers
+PARTY|Canada Day bash|Do|Celebration
+PROUD|Patriotic|Pleased|Dignified
+BOB|___ and Doug McKenzie|Hockey haircut|Bounce
+DOUG|___ and Bob McKenzie|Comic hoser|Bob's brother
+LEVY|Eugene of Schitt's Creek|Daniel of Schitt's Creek|Tax
+CREEK|Schitt's ___|Stream|Brook
+DRAKE|Toronto rapper|Male duck|Aubrey Graham
+BIEBER|Justin from Stratford|Pop idol|Belieber's idol
+CELINE|Dion from Quebec|Heart Will Go On singer|Singer
+DION|Celine from Quebec|Heart Will Go On singer|Singer
+NEIL|___ Young|Singer Young|Astronaut Armstrong
+YOUNG|Neil ___|Youthful|Junior
+JONI|___ Mitchell|Big Yellow Taxi singer|Folk singer
+RUSH|Toronto rock trio|Stampede|Hurry
+SHANIA|Twain from Ontario|Country star|Singer
+TWAIN|Shania ___|Two|Mark ___
+CARREY|Jim from Newmarket|Rubber-faced actor|Comic actor
+RYAN|___ Reynolds|Gosling|Actor name
+EUGENE|Levy of Schitt's Creek|Actor|Oregon city
+SIX|The ___, Toronto|Half a dozen|Number
+ROGERS|___ Centre|Telecom giant|Toronto stadium name
+EXPO|___ 67, Montreal|Fair|Exhibition
+FAIR|Exhibition|Just|Pale
+EXHIBITION|Toronto's summer fair|Show|Display
+CHAR|Arctic fish|Burn|Scorch
+COD|Newfoundland fish|Atlantic fish|Cape ___
+LOBSTERS|Maritime catch|Claws|Crustaceans
+CRAB|Maritime catch|Crustacean|Grouch
+OYSTER|PEI catch|Pearl maker|Shellfish
+BOAT|Fishing ___|Vessel|Craft
+BOATS|Fishing vessels|Craft|Ships
+SHIP|Vessel|Boat|Send
+PORT|Halifax|Harbour|Haven
+LIGHT|___house|Lamp|Glow
+LIGHTS|Northern ___|Lamps|Glows
+AURORA|Northern lights|Dawn|Borealis
+SKY|Lights' backdrop|Heavens|Blue
+STARS|Night sky|Celebs|Twinklers
+MOON|Night light|Orb|Satellite
+NIGHTS|Long winter ___|Evenings|Darks
+DARK|Winter afternoon|Black|Unlit
+LONG|Like winters|Lengthy|Yearn
+VAST|Like the country|Huge|Immense
+HUGE|Vast|Immense|Giant
+BIG|Huge|Large|Vast
+WIDE|Broad|Vast|Expansive
+OPEN|___ spaces|Wide|Unlocked
+SPACE|Wide open ___|Room|Expanse
+SPACES|Wide open ___|Rooms|Expanses
+WILD|Untamed|Feral|Backwoods
+NATURE|Great outdoors|Wild|Character
+ROAM|Wander the wild|Rove|Range
+ROUTE|Trans-Canada ___|Road|Way
+ROAD|Highway|Street|Route
+DRIVE|Road trip|Motor|Spin
+TRIP|Road ___|Journey|Outing
+MAP|Atlas page|Chart|Plan
+MILE|Old distance unit|Distance|Long way
+KM|Distance on Canadian signs|Kilometre|Metric distance
+METRIC|Canada's measurement system|Decimal|Kilometre-based
+AT|___ the cottage|Located|In
+ON|___ guard|Atop|Upon
+IN|___ the bush|Home|Trendy
+UP|___ north|Above|Higher
+OF|Land ___ the maple leaf|About|From
+GO|___ Leafs, ___!|Leave|Head off
+SO|Very|Thus|Therefore
+OH|___ Canada|Ah|Wow
+OK|Fine|All right|Not bad
+HI|Hey there|Hello|Greeting
+YES|Oui|Aye|Yeah
+NO|Non|Nay|Not
+US|Neighbour to the south|America|Ourselves
+USA|Southern neighbour|America|The States
+WE|Us|Ourselves|You and I
+ME|Myself|I|Moi
+BE|Exist|Live|Remain
+DO|Act|Party|Perform
+IT|That|Tag|The thing
+IS|Exists|Be|Lives
+ARE|Exist|Be|Live
+OW|Cry after a puck to the shin|Ouch!|Yelp
+INN|Country lodge|Hotel|Tavern
+VISA|Entry document|Travel paper|Card
+LEG|Stage of a cross-country trip|Limb|Pad spot
+GANG|Crew|Squad|Band
+SCARY|Like a grizzly encounter|Frightening|Spooky
+SAGA|Long tale, like the Klondike story|Epic|Story
+MAR|Spoil, as fresh snow|Damage|Blemish
+ANGEL|Snow ___|Cherub|Halo wearer
+LA|French "the"|Note|___ Belle Province
+OPT|Choose|Pick|Decide
+LAG|Jet ___ after a flight to Vancouver|Delay|Trail
+TO|Bound for|Until|Heading ___ Banff
+RAIN|Vancouver weather|Shower|Drizzle
+OR|Gold, in French|Alternatively|Heraldic gold
+ADOPT|Take up hockey|Embrace|Foster
+PUT|Place|Set|Lay
+AGO|Back, as Expo 67|Past|Since
+TIMER|Period clock|Clock|Countdown
+FATTY|Rich, like poutine|Greasy|Oily
+TOE|Frostbite risk|Digit|Skate tip
+EL|Spanish article|Letter after K|Chicago train
+MOM|Hockey ___|Mother|Ma
+MAN|Snow___|Fellow|Guy
+USERS|Consumers|Patrons|Players
+EYE|Keep an ___ on the puck|Peeper|Watch
+TOO|Also, eh|As well|Excessively
