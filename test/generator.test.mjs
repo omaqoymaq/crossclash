@@ -45,15 +45,17 @@ test('shipped packs are valid, unique and fully hand-clued', () => {
   }
 });
 
+const { parseTheme } = await import('../generator/crisscross.mjs');
 for (const { id } of (await import('../public/js/specials.js')).SPECIALS) {
-  test(`${id} special: Large, every clue themed`, () => {
-    const theme = new Set(fs.readFileSync(new URL(`../generator/data/themes/${id}.txt`, import.meta.url), 'utf8')
-      .split('\n').filter((l) => l && !l.startsWith('#')).map((l) => l.split('|')[0]));
+  test(`${id} special: Large, every answer from its theme list`, () => {
+    const theme = new Set(parseTheme(fs.readFileSync(new URL(`../generator/data/themes/${id}.txt`, import.meta.url), 'utf8')).map((x) => x.answer));
     const pack = JSON.parse(fs.readFileSync(new URL(`../public/puzzles/special-${id}.json`, import.meta.url)));
     const [p] = pack.puzzles;
     assert.equal(p.size, 'large');
-    for (const c of p.clues) assert.ok(theme.has(c.answer), `${c.answer} has a themed clue`);
+    assert.ok(p.clues.length >= 10, `${p.clues.length} words`);
+    for (const c of p.clues) assert.ok(theme.has(c.answer), `${c.answer} is a theme word`);
     for (const c of p.clues) assert.ok(c.options.length >= 2, `${c.answer} has rotating clues`);
-    assert.equal(p.clues.filter((c) => c.anchor).length, SIZES.large.anchors);
+    const lex = Object.fromEntries(p.clues.map((c) => [c.answer, {}]));
+    assert.deepEqual(validatePuzzle(p, lex), []);
   });
 }

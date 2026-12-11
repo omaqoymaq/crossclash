@@ -1,531 +1,84 @@
-# Great British Bake Off and baking theme: every answer, every clue angled at the tent and the oven.
+# Great British Bake Off and baking theme: the tent, the people and the bakes.
 # Used by: node generator/cli.mjs --theme baking --size large --title "Bake Off special"
-TECHNICAL|Blind bake-off challenge|Second challenge of the weekend|Recipe with missing steps
+BAKE OFF|The Great British ___|Tent contest|Channel 4 baking show
+SHOWSTOPPER|Third challenge of the weekend|Big final bake|Wow-factor round
 SIGNATURE|First challenge of the weekend|Bake that shows your style|Opening round
+TECHNICAL|Blind challenge with a sparse recipe|Middle round|Bake judged without names
+STAR BAKER|Weekly top honour|Best baker of the week|Title Paul and Prue award
 HANDSHAKE|Hollywood's top honour|Prized gesture from Paul|Grip of approval
-HOLLYWOOD|Paul the judge|Blue-eyed bread expert|Judge with the famous handshake
-CROISSANT|Flaky French crescent|Laminated breakfast bake|Buttery crescent
-CROISSANTS|Flaky crescents|Laminated bakes|French breakfast pastries
-ECLAIR|Long choux bun|Iced finger of choux|Cream-filled pastry
-MERINGUE|Whisked egg white bake|Pavlova base|Lemon pie topping
-MERINGUES|Pavlova bases|Whisked white bakes|Crisp sweet clouds
+HOLLYWOOD|Paul the judge|Blue-eyed bread expert|Handshake giver
+PAUL|Hollywood, the judge|Bread week's sternest critic|Judge with the handshake
+PRUE|Leith, the judge|Judge with bold glasses|Paul's co-judge
+PRUE LEITH|Judge who loves a boozy bake|Bold-specs judge|Mary's successor
+MARY BERRY|Original co-judge|Queen of cakes|Soggy-bottom spotter
+NOEL|Fielding, the host|Host with big hair|Tent comic
+SANDI|Toksvig, the host|Host before Matt Lucas|Danish-born host
+MATT LUCAS|Host from 2020 to 2023|Little Britain star turned host|Sandi's successor
+ALISON|Hammond, the host|Host who joined in 2023|Noel's co-host
+MEL AND SUE|Original hosts|Pun-loving double act|First presenters
+TENT|Bake Off venue|Marquee|Canvas kitchen
+SOGGY BOTTOM|Dreaded pastry flaw|Mary's pet hate|Underbaked base
+BAKED ALASKA|Dessert that ended up in the bin|Ice cream in meringue|2014 tent scandal
+BREAD WEEK|When Paul is hardest to please|Loaf round|Week of proving
+CAKE WEEK|Usual opening week|Sponge round|Week one
+PASTRY|Week of choux and filo|Pie dough|Puff or shortcrust
 SOURDOUGH|Bread from a starter|Tangy loaf|Wild yeast bread
-SHORTBREAD|Buttery Scottish biscuit|Petticoat tails, e.g.|Crumbly finger
-BATTENBERG|Pink and yellow chequered cake|Marzipan-wrapped sponge|Cake with a checkerboard
-CHEESECAKE|Biscuit-based dessert|Baked or set dessert|New York ___
-CUPCAKES|Little iced cakes|Fairy cakes, Stateside|Muffin cousins
-CHOCOLATE|Ganache base|Cocoa product|Tempered treat
-PASTRIES|Danishes and more|Flaky bakes|Patisserie goods
-PATISSERIE|French pastry shop|Fancy cakes|Pastry week, in French
-DOUGHNUTS|Jam-filled fried bakes|Ring bakes|Fried sweets
-DOUGHNUT|Jam-filled bake|Fried ring|Sugar-coated treat
-FLAPJACK|Oaty bar|Golden syrup traybake|Chewy oat slice
-FLAPJACKS|Oaty bars|Syrup traybakes|Chewy slices
-TRAYBAKE|Sheet-pan bake|Cake cut in squares|Brownie, e.g.
-TRAYBAKES|Sheet-pan bakes|Brownies and blondies|Squares for the fete
-BROWNIES|Fudgy squares|Chocolate traybakes|Gooey bakes
-CRUMPETS|Holey griddle bakes|Teatime rounds|Buttery holes
-TEACAKES|Toasted currant buns|Mallow-topped biscuits|Teatime buns
-KNEADING|Working the dough|Dough massage|Stretching gluten
-LAMINATED|Layered with butter, as dough|Like croissant pastry|Folded and rolled
-SCONES|Cream tea bakes|Fruit rounds|Jam-first bakes, in Cornwall
-TIRAMISU|Coffee-soaked dessert|Italian pick-me-up|Mascarpone layers
-MARZIPAN|Almond paste|Battenberg wrap|Fruit-shaped sweets
-MACARONS|Almond meringue sandwiches|Delicate French bites|Colourful sandwich biscuits
+CROISSANT|Laminated crescent|Buttery French pastry|Breakfast crescent
+ECLAIR|Long choux bun|Iced finger|Cream-filled pastry
 CHOUX|Pastry for eclairs|Profiterole pastry|Puffed pastry
-BISCUITS|Week one bakes|Cookies, in Britain|Dunkers
-SHORTCRUST|Tart pastry|Pie base pastry|Crumbly pastry
-FRANGIPANE|Almond tart filling|Bakewell layer|Almond cream
-CINNAMON|Bun spice|Swirl spice|Bark spice
-NUTMEG|Custard tart spice|Grated spice|Mace's twin
-STRAWBERRY|Victoria sponge filling fruit|Summer berry|Jam fruit
-BLUEBERRY|Muffin fruit|Blue berry|Pie fruit
-RASPBERRY|Bakewell jam fruit|Red berry|Coulis fruit
-BAKEWELL|Almond tart from Derbyshire|Iced tart with a cherry|Frangipane tart
+PROFITEROLE|Cream puff|Choux ball|Croquembouche unit
+MERINGUE|Whisked egg white bake|Pavlova base|Lemon pie topping
+PAVLOVA|Meringue dessert|Fruit-topped meringue|Dessert named for a dancer
+MACARON|Almond meringue sandwich|Pastel French bite|Feet-and-shell biscuit
+SHORTBREAD|Buttery Scottish biscuit|Petticoat tails|Crumbly finger
+BATTENBERG|Pink and yellow chequered cake|Marzipan-wrapped sponge|Checkerboard cake
 VICTORIA|___ sponge|Jam-and-cream sponge|Queen of cakes
-PUDDINGS|Desserts|Steamed sweets|Afters
-CUSTARDS|Tart fillings|Creme pats|Pouring sauces
-CRUMBLES|Fruit desserts|Oat-topped bakes|Breaks apart
+GENOISE|Whisked Italian-French sponge|Fatless sponge|Layer sponge
+BAKEWELL|Almond tart from Derbyshire|Tart with a cherry on top|Frangipane tart
+FRANGIPANE|Almond cream filling|Bakewell layer|Almond tart filling
+GANACHE|Chocolate and cream|Truffle centre|Drip-cake glaze
+CHEESECAKE|Biscuit-based dessert|New York ___|Baked or set dessert
+SCONE|Cream tea bake|Jam-first bake, in Cornwall|Fruit round
+SCONES|Cream tea bakes|Jam carriers|Fruit rounds
+CRUMPET|Holey griddle bake|Teatime round|Butter soaker
+FLAPJACK|Oaty bar|Golden syrup traybake|Chewy oat slice
+BROWNIE|Fudgy square|Chocolate traybake|Gooey bake
+DOUGHNUT|Jam-filled fried bake|Ring bake|Sugar-coated treat
+STRUDEL|Apple pastry roll|Viennese filo bake|Stretched-dough dessert
+TIRAMISU|Coffee-soaked dessert|Italian pick-me-up|Mascarpone layers
 PANETTONE|Italian festive bread|Tall fruit loaf|Milanese cake
-FOCACCIA|Dimpled Italian bread|Olive oil flatbread|Rosemary bread
+FOCACCIA|Dimpled olive oil bread|Rosemary flatbread|Italian tray bread
 CIABATTA|Slipper-shaped bread|Holey Italian loaf|Rustic bread
 BAGUETTE|French stick|Long loaf|Paris bread
-BAGUETTES|French sticks|Long loaves|Paris breads
-PRETZELS|Twisted bakes|Knotted breads|Salty twists
-BREADSTICK|Grissino|Crunchy stick|Starter nibble
-FLATBREAD|Naan or pitta|Unrisen bread|Wrap
-CRACKERS|Savoury biscuits|Cheese board bites|Crisp wafers
-OVENPROOF|Safe in the heat|Like a pie dish|Heatproof
-TEMPERED|Shiny, like proper chocolate|Heated and cooled|Moderated
-WHISKING|Beating air in|Making meringue|Fast stirring
-CREAMING|Beating butter and sugar|Fluffing up|Cake method
-PIPING|Icing work|Bag work|Decorating
-PIPED|Iced with a nozzle|Squeezed out|Played the bagpipes
-NOZZLE|Piping bag tip|Icing tip|Spout
+BRIOCHE|Enriched French bread|Buttery bun|Burger bun loaf
+PRETZEL|Twisted bake|Knotted bread|Salty twist
+BAGEL|Boiled ring roll|Lox holder|Holey roll
+CHALLAH|Plaited Jewish bread|Sabbath loaf|Egg-rich braid
+STOLLEN|German Christmas loaf|Marzipan-filled bread|Fruit bread
+YEAST|Rising agent|Leaven|Bread fungus
+PROVE|Let dough rise|Second rise|Rest the dough
+KNEAD|Work the dough|Stretch the gluten|Massage the dough
+LAMINATE|Fold butter into dough|Layer, as croissant pastry|Roll and fold
 WHISK|Balloon tool|Beat|Egg beater
-MIXER|Stand ___|Beater machine|Kitchen machine
-BOWL|Mixing ___|Basin|Batter holder
-SIEVE|Flour sifter|Strainer|Mesh tool
-SIFT|Aerate flour|Sieve|Strain
-SCALE|Weighing kit|Balance|Gram counter
-SCALES|Weighing kit|Balances|Gram counters
+PIPING BAG|Icing tool|Nozzle holder|Cream squeezer
+SPATULA|Palette knife's cousin|Scraper|Bowl scraper
+ROLLING PIN|Pastry tool|Dough flattener|Wooden roller
+STAND MIXER|Bench-top beater|Kitchen machine|Big mixer
 OVEN|Baker's box|Range|Where the bake rises
-OVENS|Tent appliances|Ranges|Bake boxes
-TIMER|Kitchen clock|Countdown|Ping device
-HOB|Stovetop|Cooker top|Ring
-TIN|Cake ___|Loaf mould|Bun tray
-TINS|Cake moulds|Loaf ___|Bun trays
-TRAY|Baking ___|Sheet|Flat pan
-TRAYS|Baking sheets|Flat pans|Racks
-RACK|Cooling ___|Wire stand|Shelf
-RACKS|Cooling stands|Wire shelves|Shelves
-MOULD|Jelly shape|Form|Fungus on old bread
-CUTTER|Biscuit shaper|Cookie ___|Pastry ring
-APRON|Baker's cover-up|Pinny|Flour shield
-PIN|Rolling ___|Peg|Fastener
-ROLL|Swiss ___|Bread bun|Flatten pastry
-ROLLS|Bread buns|Swiss ___|Dinner bakes
-BUN|Iced ___|Bread roll|Hot cross ___
-BUNS|Hot cross ___|Chelsea ___|Rolls
-LOAF|Bread week bake|Tin bread|Banana ___
-LOAVES|Bread bakes|Tin breads|Bloomers
-BREAD|Week two bake|Loaf|Staff of life
-DOUGH|Bread mix|Unbaked bread|Pastry mass
-DOUGHS|Bread mixes|Pastry masses|Proving blobs
-YEAST|Rising agent|Leaven|Brewer's fungus
-RISE|Prove|Lift|Grow in the oven
-RISEN|Proved|Puffed up|Grown in the oven
-PROVE|Let dough rise|Rise|Show
-PROVED|Risen|Puffed up|Shown
-KNEAD|Work the dough|Massage|Stretch dough
-FLOUR|Strong or plain|Baking powder|Dusting for the board
-FLOURY|Dusty, like a baker's hands|Powdery|Like a good potato
-SUGAR|Caster or icing|Sweetener|Granulated stuff
-BUTTER|Pastry fat|Creamed with sugar|Unsalted spread
-EGG|Binding ingredient|Glaze|Yolk holder
-EGGS|Cake binders|Yolks and whites|Glaze source
-YOLK|Yellow part|Custard ingredient|Egg centre
-YOLKS|Custard ingredients|Egg centres|Curd enrichers
-WHITES|Meringue ingredients|Albumen|Egg parts
-MILK|Liquid for a batter|Dairy|Bread enricher
-CREAM|Scone topping|Whipped filling|Clotted ___
-JAM|Scone spread|Victoria filling|Preserve
-CURD|Lemon ___|Fruit spread|Tart filling
-LEMON|___ drizzle|Curd fruit|Citrus
-LEMONS|Drizzle cake fruit|Curd fruits|Citrus
-LIME|Key ___ pie|Citrus|Green citrus
-CHERRY|Bakewell topper|Glace ___|Red fruit
-CHERRIES|Black Forest fruit|Glace fruits|Bakewell toppers
-APPLE|Pie fruit|Strudel filling|Tarte Tatin fruit
-APPLES|Pie fruits|Strudel fillings|Bramleys
-PEAR|Poached fruit|Frangipane fruit|Tart fruit
-PEARS|Poached fruits|Tart fruits|Belle Helene fruit
-PLUM|Crumble fruit|Purple fruit|Damson, e.g.
-FIG|Dried fruit|Fruit in a ___ roll|Newton filling
-DATE|Sticky toffee fruit|Dried fruit|Medjool
-DATES|Sticky toffee fruits|Dried fruits|Medjools
-RAISIN|Scone fruit|Dried grape|Sultana
-NUTS|Praline makers|Walnuts and pecans|Crunchy bits
-NUT|Hazel ___|Kernel|Pecan, e.g.
-PECAN|Pie nut|Praline nut|Brownie nut
-ALMOND|Frangipane nut|Marzipan nut|Macaron nut
-HAZEL|___nut|Praline nut tree|Tree
-WALNUT|Coffee cake nut|Brain-like nut|Topping nut
-COCOA|Chocolate powder|Brownie ingredient|Dusting
-CACAO|Bean for chocolate|Chocolate source|Nib
-HONEY|Bee sweetener|Glaze|Baklava drizzle
-SYRUP|Golden ___|Treacle|Drizzle
-TOFFEE|Sticky ___ pudding|Chewy sweet|Caramel
-FUDGE|Sweet square|Fondant cousin|Chocolate ___ cake
-SPICE|Ginger or nutmeg|Mixed ___|Seasoning
-GINGER|Biscuit spice|Snap spice|Root
-SALT|Pinch in pastry|Caramel's partner|Seasoning
-ZEST|Lemon peel|Grated rind|Citrus kick
-RIND|Zest source|Peel|Skin
-PEEL|Candied ___|Rind|Skin
-CAKE|Week one bake|Sponge|Gateau
-CAKES|Week one bakes|Sponges|Gateaux
-SPONGE|Victoria ___|Light cake|Genoise, e.g.
-TART|Pastry dish|Bakewell, e.g.|Sour
-TARTS|Pastry dishes|Bakewells|Jam ___
-TARTE|___ Tatin|French pie|Upside-down ___
-PIE|Pastry week bake|Pork ___|Crust dish
-PIES|Pastry week bakes|Crust dishes|Pork ___
-CRUST|Pie case|Bread edge|Shell
-PASTRY|Week of choux and filo|Dough case|Pie shell
-FILO|Paper-thin pastry|Baklava pastry|Strudel sheets
-PUFF|Flaky pastry|Rise|Blow
-FLAKY|Like good puff|Crumbly|Unreliable
-SHORT|Like crumbly pastry|Crumbly|Brief
+FLOUR|Strong or plain|Baking powder|Self-raising ___
+BUTTER|Pastry fat|Creamed with sugar|Croissant layer
+SUGAR|Caster or icing|Sweetener|Muscovado, e.g.
+ICING|Royal ___|Frosting|Cake topping
+FONDANT|Rolled icing|Sugar paste|Smooth cake cover
+MARZIPAN|Almond paste|Battenberg wrap|Fruit-shaped sweets
+CUSTARD|Creme anglaise|Tart filling|Pudding pourer
+CREME PAT|Pastry cream, for short|Eclair filling|Custard filling
+GLAZE|Shiny top|Mirror ___|Egg wash
+DRIZZLE|Lemon ___ cake|Thin icing trickle|Light pour
+SPONGE|Light cake|Victoria ___|Genoise, e.g.
+TART|Pastry case dish|Bakewell, e.g.|Lemon ___
 CRUMB|Cake texture|Inner bread|Bit
-CRUMBS|Cake texture|Bits|Dropped bits
-CRISP|Like a good biscuit|Snappy|Crunchy
-CRUNCH|Biscuit bite|Snap|Crispness
-CHEWY|Like a flapjack|Gooey|Toothsome
-GOOEY|Like a brownie centre|Sticky|Underdone
-STICKY|___ toffee pudding|Gooey|Tacky
-SOGGY|Bottom no one wants|Wet|Underbaked
-BOTTOM|Soggy ___|Base|Underside
-RAW|Underbaked|Uncooked|Doughy
-BAKE|Make a cake|Cook in the oven|Weekly challenge
-BAKED|Oven-cooked|Done|Crisped
-BAKER|Contestant in the tent|Bread maker|Star ___
-BAKERS|Tent contestants|Bread makers|Twelve to start
-BAKES|Tent creations|Cooks|Entries
-BAKING|Week's activity|Scorching|Oven work
-COOK|Bake|Chef|Prepare
-COOKED|Baked|Done|Prepared
-CHEF|Pastry ___|Cook|Head of the kitchen
-TENT|Bake Off venue|Marquee|Canvas kitchen
-JUDGE|Paul or Prue|Taster|Critic
-JUDGES|Paul and Prue|Tasters|Critics
-PRUE|Leith, the judge|Judge with bold glasses|Paul's co-judge
-LEITH|Prue the judge|Judge's surname|Edinburgh port
-PAUL|Hollywood, the judge|Handshake giver|Judge
-MARY|Berry, the original judge|Original co-judge|Berry of the tent
-BERRY|Mary the judge|Small fruit|Summer fruit
-NOEL|Fielding, the host|Tent host|Host with big hair
-SANDI|Toksvig, the host|Host before Matt Lucas|Former tent host
-ALISON|Hammond, the host|Tent co-host|Host with Noel
-MEL|Host alongside Sue|Former host|Co-host
-SUE|Host alongside Mel|Former host|Perkins of the tent
-HOST|Tent presenter|Presenter|Compere
-HOSTS|Tent presenters|Presenters|Comperes
-WEEK|Cake ___|Bread ___|Seven-day round
-WEEKS|Rounds in the tent|Series stretch|Episodes, in effect
-FINAL|Last weekend in the tent|Last round|Grand ___
-FINALE|Last show|Climax|Grand end
-WINNER|Cake stand holder|Champion|Victor
-WIN|Take the cake stand|Triumph|Victory
-STAR|___ Baker|Top bake|Celebrity
-ROUND|Signature or technical|Stage|Circular
-TASK|Challenge|Job|Bake set
-BRIEF|Challenge instructions|Short|Concise
-RECIPE|Method sheet|Instructions|Formula
-METHOD|Recipe steps|Technique|Way
-STEPS|Method stages|Stages|Instructions
-WEIGH|Measure flour|Scale up|Measure
-MIX|Combine|Blend|Stir together
-MIXED|Blended|Combined|Stirred
-STIR|Mix|Blend|Agitate
-FOLD|Gently combine|Turn over|Crease
-BEAT|Whisk|Mix fast|Pulse
-BLEND|Mix|Combine|Merge
-POUR|Add the batter|Tip|Flow
-GLAZE|Shiny top|Egg wash|Mirror ___
-GLAZED|Shiny-topped|Egg-washed|Glossy
-MIRROR|___ glaze|Shiny surface|Reflector
-ICING|Cake topping|Frosting|Royal ___
-ICED|Frosted|Topped|Decorated
-FROST|Ice a cake|Top with icing|Rime
-DUST|Sprinkle sugar|Coat with cocoa|Powder
-DRIP|___ cake|Ganache run|Trickle
-LAYER|Tier|Stratum|Coat
-LAYERS|Tiers|Strata|Sponge stack
-TIER|Wedding cake level|Layer|Storey
-TIERS|Wedding cake levels|Layers|Storeys
-TOWER|Showstopper shape|Stack|Spire
-STACK|Tower|Pile|Heap
-SHAPE|Mould|Form|Silhouette
-COLOUR|Food dye|Hue|Shade
-SWIRL|Chelsea bun pattern|Spiral|Twist
-TWIST|Knot of dough|Spiral|Turn
-PLAIT|Braided loaf|Braid|Challah shape
-BRAID|Plait|Woven loaf shape|Weave
-KNOT|Dough twist|Tie|Bun shape
-BAGEL|Boiled bread ring|Ring roll|Lox holder
-BAGELS|Boiled bread rings|Ring rolls|Breakfast rings
-NAAN|Indian flatbread|Tandoor bread|Curry bread
-PITTA|Pocket bread|Flatbread|Greek bread
-WRAP|Flatbread|Tortilla|Enclose
-SODA|___ bread|Bicarb|Fizzy drink
-RYE|Dark bread grain|Pumpernickel grain|Grain
-WHEAT|Flour grain|Grain|Bread crop
-GRAIN|Wheat or rye|Seed|Texture
-OAT|Flapjack grain|Cereal|Porridge grain
-OATS|Flapjack grains|Crumble topping|Porridge
-BRAN|Muffin fibre|Husk|Wheat husk
-SEED|Poppy ___|Pip|Topping
-SEEDS|Loaf toppings|Pips|Sunflower ___
-POPPY|___ seed|Red flower|Seed topping
-SESAME|Bagel seed|Bun seed|Open ___
-MUFFIN|Blueberry bake|English ___|Cup bake
-SCONE|Cream tea bake|Jam carrier|Fruit round
-TEA|Cream ___|Brew|Afternoon ___
-CUPPA|Tea|Brew|Tent break drink
-CUP|Tea vessel|Measure|Mug
-POT|Tea___|Kettle partner|Pan
-PAN|Frying ___|Tin|Skillet
-WAFFLE|Grid bake|Batter square|Ramble
-WAFER|Thin biscuit|Ice-cream crisp|Thin slice
-SNAP|Ginger ___|Crack|Brittle bite
-SNAPS|Ginger ___|Brandy ___|Cracks
-BRANDY|___ snaps|Cognac|Pudding flame
-RUM|___ baba|Spirit|Soaking syrup
-BABA|Rum ___|Yeast cake|Syrup-soaked cake
-GATEAU|Black Forest ___|Fancy cake|Layered cake
-TORTE|Sachertorte, e.g.|Rich cake|Layered cake
-FRUIT|___ cake|Berries|Filling
-FRUITS|Fillings|Berries|Produce
-CHOC|Cocoa treat, briefly|___ chip|___ ice
-CHIP|Chocolate ___|Bit|Crumb
-CHIPS|Chocolate bits|Bits|Cookie add-ins
-COOKIE|Chocolate chip bake|Biscuit|Crisp treat
-BATCH|Ovenload|Lot|Tray of bakes
-DOZEN|Batch of twelve|Twelve|Baker's thirteen
-TWELVE|Bakers at the start|Dozen|Count
-BATTER|Pancake mix|Cake mix|Crepe base
-CREPE|Thin pancake|Suzette base|Pancake
-CREPES|Thin pancakes|Suzettes|Galettes
-TOAST|Grilled bread|Cheers!|Crisp slice
-GRILL|Brown the top|Broiler|Toast
-BURNT|Overbaked|Charred|Scorched
-BURN|Overbake|Scorch|Char
-CHAR|Burn|Scorch|Blacken
-HOT|Like the tent in summer|Warm|Scorching
-HEAT|Oven setting|Warmth|Swelter
-WARM|Proving place|Cosy|Tepid
-MELT|Liquefy butter|Soften|Thaw
-MELTED|Liquid, as butter|Softened|Thawed
-MELTS|Sags in the heat|Softens|Thaws
-CHILL|Rest pastry|Cool|Fridge time
-COOL|Let it ___ on a rack|Chill|Calm
-COOLED|Off the rack|Chilled|Set
-SET|Firm up|Ready|Gel
-SETS|Firms up|Gels|Groups
-FIRM|Set|Solid|Steady
-FRIDGE|Chiller|Pastry rester|Cooler
-ICE|Freeze|Frost|___ cream
-LID|Cover|Top|Cap
-FOIL|Wrap|Pie edge shield|Thwart
-WIRE|Cooling ___|Rack material|Cable
-KNIFE|Palette ___|Blade|Cutter
-FORK|Prick the base|Tine tool|Utensil
-SPOON|Measuring ___|Ladle|Utensil
-SPOONS|Measuring tools|Ladles|Utensils
-JUG|Measuring ___|Pitcher|Custard pourer
-DISH|Pie ___|Plate|Serving bowl
-PLATE|Serving dish|Cake stand|Dish
-STAND|Cake ___|Platform|Tiered holder
-GLASS|Dome cover|Tumbler|Pane
-DOME|Cake cover|Mousse shape|Glass cloche
-RING|Bundt shape|Pastry cutter|Circle
-CROSS|Hot ___ bun|Mark|Annoyed
-EASTER|Hot cross bun time|Simnel season|Spring feast
-SIMNEL|Easter fruit cake|Marzipan-topped cake|Eleven-ball cake
-PARTY|Celebration|Do|Bash
-TREAT|Cake, say|Indulgence|Goody
-TREATS|Goodies|Cakes|Indulgences
-SWEET|Sugary|Dessert|Candy
-SWEETS|Desserts|Candies|Confections
-SAVORY|Not sweet|Herby|Salty
-CHEESE|Scone filling|Cheddar|Straw topping
-HAM|Pie filling|Picnic meat|Cured meat
-PORK|___ pie|Pig meat|Hot water crust filling
-STEAK|___ pie|Beef cut|Pie filling
-SUET|Pudding fat|Dumpling fat|Mincemeat fat
-LARD|Hot water crust fat|Pig fat|Shortening
-OIL|Olive ___|Grease|Fat
-OLIVE|Focaccia topping|___ oil|Green fruit
-HERB|Rosemary, e.g.|Flavouring|Thyme, e.g.
-HERBS|Focaccia toppings|Flavourings|Basil and thyme
-ONION|Savoury tart topping|Bulb|Tear-jerker
-PIZZA|Dough disc|Neapolitan bake|Pie, in Naples
-QUICHE|Savoury tart|Lorraine bake|Egg pie
-PASTY|Cornish bake|Crimped pie|Pale
-CRIMP|Pasty edge|Pinch|Pleat
-EDGE|Crimped rim|Rim|Border
-RIM|Pie edge|Brim|Border
-BASE|Pie bottom|Bottom|Foundation
-FILL|Stuff|Pipe in|Load
-GOLDEN|Perfectly browned|Bronzed|Like good pastry
-BROWN|Toast|Bake to colour|Caramel colour
-PALE|Underbaked|Wan|Light
-DARK|Like rye|Black|Deep
-EVEN|Uniform, as a bake|Level|Flat
-LEVEL|Even|Flat|Spirit ___
-NEAT|Tidy, as piping|Precise|Trim
-MESSY|Untidy, as piping|Chaotic|Slapdash
-SLOPPY|Untidy|Slapdash|Careless
-LOOK|Visual score|Appearance|Peek
-TASTE|What judges do|Flavour|Sample
-TASTY|Delicious|Yummy|Flavourful
-YUM|Judge's reaction|Delicious!|Mmm!
-YUMMY|Tasty|Delicious|Moreish
-BITE|Taste|Morsel|Nibble
-BITES|Tastes|Morsels|Nibbles
-FLAVOR|Taste|Savour|Tang
-MOIST|Good sponge texture|Damp|Juicy
-DRY|Overbaked|Arid|Crumbly
-DENSE|Heavy bread|Thick|Close-textured
-HEAVY|Dense|Weighty|Leaden
-LIGHT|Airy|Fluffy|Featherweight
-AIRY|Like a sponge|Light|Breezy
-FLUFFY|Light|Airy|Soft
-SOFT|Pillowy|Tender|Gentle
-TENDER|Soft|Delicate|Loving
-RICH|Buttery|Indulgent|Heavy
-BLAND|Lacking flavour|Plain|Dull
-PLAIN|___ flour|Simple|Bland
-STRONG|___ flour|Firm|Powerful
-SELF|___-raising flour|Ego|Own
-RAISE|Lift|Rise|Elevate
-TIME|Countdown|Hours|Minutes
-TIMES|Ovens' durations|Clocks|Eras
-HOUR|Sixty minutes|Time|Bell
-HOURS|Long proves|Time|Durations
-MINUTE|Moment|Sixty seconds|Tiny
-CLOCK|Timer|Watch|Countdown
-UP|Time's ___!|Done|Over
-OVER|Time's ___|Done|Finished
-DONE|Baked|Cooked|Ready
-READY|Done|Set|Prepared
-GO|Ready, steady, ___|Start|Leave
-STEADY|Ready, ___, bake!|Stable|Calm
-ON|Your marks...|Switched in|Atop
-YOUR|___ time's up!|Belonging to you|Thy
-TOP|___ of the class|Lid|Best
-BEST|Star bake|Finest|Top
-WORST|Bottom of the class|Lowest|Poorest
-OUT|Leaving the tent|Gone|Eliminated
-LEAVE|Go home|Exit|Depart
-HOME|Where eliminated bakers go|House|Base
-GONE|Eliminated|Left|Eaten
-HUG|Comfort for a loser|Embrace|Squeeze
-TEAR|Emotional exit|Drop|Rip
-TEARS|Emotional exits|Drops|Rips
-NERVES|Tent jitters|Anxiety|Butterflies
-STRESS|Tent pressure|Strain|Emphasis
-PANIC|Collapse moment|Fright|Alarm
-FAIL|Collapse|Flop|Botch
-FLOP|Collapsed bake|Failure|Fall flat
-SINK|Collapse in the middle|Drop|Basin
-SANK|Collapsed|Dropped|Went down
-DROP|Collapse|Fall|Drip
-MELTDOWN|Collapse in the heat|Collapse|Tantrum
-COLLAPSE|Bake disaster|Fall in|Cave in
-DISASTER|Tent catastrophe|Calamity|Catastrophe
-BIN|Where a baked Alaska went|Trash|Rubbish
-ALASKA|Baked ___|US state|Ice-cream bake
-SUMMER|Series season|Warm months|Heatwave time
-JUNE|Melt-prone month|Summer month|Month
-SUN|Tent heat source|Star|Butter melter
-FIELD|Tent site|Meadow|Pasture
-GREEN|Lawn|Grass colour|Inexperienced
-LAWN|Tent grass|Green|Grass
-SHEEP|Countryside cutaway|Flock|Lambs
-DUCK|Countryside cutaway|Fowl|Dip
-FLAG|Bunting piece|Banner|Wave
-FLAGS|Bunting pieces|Banners|Waves
-TV|Channel 4 show|Telly|Box
-SHOW|Bake Off|Programme|Exhibit
-SERIES|Bake Off run|Season|Set
-SEASON|Series|Spice|Time
-FAN|Viewer|Supporter|Cooler
-FANS|Viewers|Supporters|Coolers
-PUN|Noel's joke|Wordplay|Play on words
-PUNS|Hosts' jokes|Wordplays|Quips
-JOKE|Host's quip|Gag|Jest
-GREAT|___ British Bake Off|Grand|Super
-UK|Bake Off nation|Britain|Blighty
-FETE|Village bake sale|Fair|Festival
-FAIR|Fete|Just|Pale
-SALE|Bake ___|Market|Deal
-STALL|Bake sale table|Booth|Stand
-WI|Women's Institute|Jam makers' group|Village bakers
-JAR|Jam holder|Pot|Jolt
-JARS|Jam holders|Pots|Jolts
-LABEL|Jar tag|Tag|Brand
-PRIZE|Rosette|Award|Trophy
-RIBBON|Prize|Tie|Band
-AWARD|Prize|Honour|Grant
-AT|___ the ready|In|Located
-TO|Head ___ the oven|Bound for|Until
-IN|___ the oven|Baking now|At home
-IT|Bake ___ off|That thing|Tag
-OFF|Bake ___|Away|Gone bad
-OF|Cup ___ tea|About|From
-NO|Soggy bottoms? ___!|Nay|Negative
-OH|Collapse reaction|Ah|Wow
-AH|Satisfied sigh|Oh|Aha
-SO|___ good!|Very|Thus
-ME|Pass ___ a slice|Myself|I
-WE|Bakers|Us|Ourselves
-US|Bakers|We|Ourselves
-BE|Let it ___ to cool|Exist|Live
-DO|Make|Party|Bash
-GOOD|Judge's verdict|Fine|Nice
-BAD|Soggy|Poor|Off
-NICE|Judge's praise|Pleasant|Good
-LOVELY|Prue's praise|Beautiful|Delightful
-OK|Middling verdict|Fine|All right
-FINE|Okay|Thin|Penalty
-WOW|Showstopper reaction|Amazing!|Gosh
-YES|Handshake moment|Aye|Agreement
-AGAIN|Rebake|Once more|Repeat
-TRY|Attempt|Taste|Test
-TEST|Taste|Trial|Exam
-ARE|Here you ___|Exist|Be
-EAT|Taste|Devour|Dine
-ATE|Tasted|Devoured|Dined
-EATEN|Devoured|Consumed|Gone
-SLICE|Cake portion|Piece|Cut
-SLICES|Cake portions|Pieces|Cuts
-CUT|Slice|Trim|Divide
-CUTS|Slices|Trims|Divides
-PIECE|Portion|Slice|Bit
-WEDGE|Cheesecake slice|Triangle|Chunk
-SQUARE|Traybake piece|Block|Four-sided
-CUBE|Sugar lump|Block|Dice
-LUMP|Sugar cube|Clump|Clot
-LUMPS|Bad batter|Clumps|Clots
-SMOOTH|Lump-free|Silky|Glossy
-SILKY|Smooth, like ganache|Glossy|Sleek
-SHINE|Glaze gleam|Gloss|Sparkle
-SHINY|Glazed|Glossy|Gleaming
-GLOSS|Shine|Sheen|Lustre
-SHEEN|Shine|Gloss|Lustre
-SPLIT|Curdled|Cracked|Halved
-CRACK|Cheesecake flaw|Split|Fissure
-CRACKS|Cheesecake flaws|Splits|Fissures
-HOLE|Crumpet feature|Gap|Pit
-HOLES|Crumpet features|Gaps|Pits
-BUBBLE|Batter air pocket|Pocket|Foam
-FOAM|Whisked egg|Froth|Bubbles
-FROTH|Foam|Bubbles|Head
-PEAK|Stiff ___|Point|Summit
-PEAKS|Stiff meringue tips|Points|Summits
-STIFF|Like whisked whites|Firm|Rigid
-WET|Batter state|Damp|Soggy
-DAMP|Moist|Wet|Clammy
-SOAK|Drench in syrup|Steep|Drench
-SOAKED|Drenched|Steeped|Saturated
-DRENCH|Soak|Saturate|Douse
-POACH|Simmer fruit|Steam|Simmer
-FRY|Doughnut method|Saute|Cook in oil
-FRIED|Like a doughnut|Sauteed|Cooked in oil
-STEAM|Pudding method|Vapour|Puff
-BOIL|Bagel step|Simmer|Heat
-BOILED|Like a bagel|Simmered|Heated
-CHURRO|Fried dough stick|Spanish treat|Sugar stick
-IDEA|Showstopper concept|Plan|Notion
-CHEEK|Bake Off innuendo|Sauce|Nerve
-FUR|Fuzzy mould on a forgotten loaf|Pelt|Coat
-TONE|Shade of icing|Hue|Colour
-STRAW|Cake-tester stand-in|___berry|Hay
-AGE|Mature, as a Christmas cake|Era|Years
-EURO|Money at a Paris patisserie|Continental cash|Currency of France
-CHILI|Spicy chocolate twist|Hot pepper|Heat in a savoury bake
-HOOK|Dough ___ on a mixer|Kneading attachment|Catch
-TENS|Perfect scores|Tenners|Dozens minus two
-EL|Spanish article|Letter after K|Chicago train
-SORT|Kind|Type|Organise the pantry
-RE|About|Concerning|Note after do
-DEVIL|___'s food cake|Imp|Rascal
-IRON|Cast-___ skillet|Waffle ___|Press
-ARM|What whisking tires|Limb|Mixer part
-END|Crust bit of a loaf|Finish|Final whistle in the tent
-USAGE|Flour ___|Use|Consumption
-GIG|Presenting job|Booking|Engagement
-RUN|Drip down a cake|Dash|Ladder
-THEMED|Like a showstopper brief|Topical|Like this puzzle
+GLUTEN|Dough's stretchy protein|Wheat protein|What kneading develops
+BLIND BAKE|Pre-cook a pastry case|Bake with baking beans|Avoid a soggy bottom
+COLLAPSE|Showstopper disaster|Sinking cake|Tower failure
+GINGERBREAD|Biscuit house material|Spiced bake|Man-shaped biscuit

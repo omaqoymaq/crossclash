@@ -1,533 +1,109 @@
-# Christmas theme: every answer, every clue angled at the holiday.
+# Christmas theme: only Christmas words, names and traditions.
 # Used by: node generator/cli.mjs --theme christmas --size large --title "Christmas special"
 CHRISTMAS|December 25th|Yuletide|The big day for Santa
+SANTA CLAUS|Man in the red suit|Father Christmas|Kris Kringle
+SANTA|Father Christmas|St Nick|Visitor down the chimney
 REINDEER|Sleigh pullers|Rudolph and friends|Dasher or Dancer
-MISTLETOE|Kissing plant|Sprig hung over a doorway|Berry-laden parasite in the hall
-SNOWFLAKE|Unique flake|Paper cut-out on the window|Six-sided crystal
-SNOWFLAKES|Unique crystals|Falling flakes|Paper window decorations
+RUDOLPH|Red-nosed reindeer|Sleigh leader on a foggy night|Ninth reindeer
+DASHER|First reindeer in the poem|Reindeer|Dancer's team-mate
+DANCER|Reindeer|Second in the poem|Prancer's team-mate
+PRANCER|Reindeer|Third in the poem|Vixen's team-mate
+VIXEN|Reindeer|Female fox in the team|Comet's team-mate
+COMET|Reindeer|Team-mate of Cupid|Streaker in the sky
+CUPID|Reindeer|Team-mate of Comet|Love archer on the roster
+BLITZEN|Reindeer|Donner's partner|Lightning in German
+SLEIGH|Santa's ride|Reindeer-drawn sled|Bells on a ___
+ELVES|Santa's helpers|Workshop staff|Toy makers
+WORKSHOP|Where elves toil|Santa's factory|North Pole toy shop
+NORTH POLE|Santa's home|Top of the world|Where letters to Santa go
 STOCKING|Hung by the chimney|Santa fills it|Sock for presents
-STOCKINGS|Hung by the chimney with care|Filled overnight|Mantel socks
-ORNAMENT|Bauble|Hanging tree decoration|Glass ball on a branch
-ORNAMENTS|Baubles|Tree decorations|Things in the attic box
-DECEMBER|Advent month|Twelfth month|Month of carols
-CHESTNUT|Roasted by an open fire|Nut from a street brazier|Old ___ (familiar story)
-CHESTNUTS|Roasting on an open fire|Brazier nuts|Stuffing nuts
-EVERGREEN|Fir, e.g.|Never bare|Tree that keeps its needles
-POINSETTIA|Red-leaved Christmas plant|Mexican Christmas flower|Potted plant with scarlet bracts
-FRUITCAKE|Dense festive bake|Rich iced cake|Cake with candied peel
-SNOWBALL|Thrown in a winter fight|Icy missile|Packed snow
-SNOWBALLS|Winter ammo|Icy missiles|Fight ammunition
-PRESENTS|Gifts under the tree|Wrapped surprises|Santa's sackful
-WRAPPING|Paper on gifts|Gift paper|Torn off on the morning
-NUTCRACKER|Tchaikovsky ballet|Wooden soldier|Shell-breaking tool
-YULETIDE|Christmas season|Festive time|Noel time
+CHIMNEY|Santa's way in|Stack on the roof|Flue
+MISTLETOE|Kissing plant|Sprig over the doorway|White-berried bough
+HOLLY|Prickly evergreen|Red-berried plant|___ and the ivy
+IVY|The holly and the ___|Climbing evergreen|Wreath twiner
+POINSETTIA|Red-leaved Christmas plant|Mexican Christmas flower|Potted scarlet plant
+WREATH|Door decoration|Ring of holly|Advent ring
+TINSEL|Glittery tree strands|Sparkly garland|Shiny tree trim
+BAUBLE|Glass tree ball|Tree decoration|Shiny ornament
+ORNAMENT|Tree bauble|Hanging decoration|Keepsake on a branch
+FAIRY LIGHTS|Twinkling tree strings|Strings of tiny bulbs|Tree lights, in Britain
+FIR|Christmas tree|Needled evergreen|Nordmann ___
+SPRUCE|Norway ___, Trafalgar Square's gift|Christmas tree|Needle-dropping conifer
+ADVENT|Season of countdown|Calendar of little doors|Four Sundays before Christmas
 NATIVITY|Manger scene|School play in December|Crib scene
 BETHLEHEM|Little town in the carol|Birthplace in the story|City of David
-SHEPHERD|Flock watcher by night|Nativity role with a tea towel|Crook carrier
-SHEPHERDS|Watched their flocks by night|Visitors to the manger|Tea-towel-headed actors
-CAROLERS|Doorstep singers|Choir in the snow|Wassailers
-CAROLLING|Singing door to door|Wassailing|Festive singing
-WORKSHOP|Where elves toil|Santa's factory|Toy-making place
-MINCEMEAT|Pie filling of fruit and suet|Mince pie contents|Spiced fruit mix
-PANETTONE|Italian Christmas bread|Tall fruit loaf|Milanese festive cake
-SNOWFALL|White Christmas wish|Flurry|Overnight dusting
-SNOWSTORM|Blizzard|Heavy flurry|White-out
-BLIZZARD|Snowstorm|White-out|Wild winter weather
-FIREPLACE|Hearth|Stockings hang above it|Where Santa lands
-FIRESIDE|By the hearth|Cosy spot|Where stories are told
-HOLIDAYS|Festive break|Season's greetings word|School break
-CELEBRATE|Make merry|Party|Mark the day
-CHOCOLATE|Advent calendar treat|Coin in the stocking|Yule log coating
-CINNAMON|Mulled wine spice|Bun spice|Stick in the cider
-PEPPERMINT|Candy cane flavour|Minty sweet|Bark flavour
-SNOWDRIFT|Bank of snow|Piled-up flurry|Wind-blown snow
-MIDNIGHT|Hour of the late Mass|Santa's busy time|Twelve o'clock
-GOODWILL|Peace on earth and ___|Kindness|Festive spirit
-TOBOGGAN|Snow sled|Ride down a hill|Sledge
-CRACKERS|They go bang at the table|Paper-hat holders|Pulled at dinner
-GIFTWRAP|Paper for presents|Wrapping paper|Cover a present
-UNWRAPPED|Opened, as a gift|Revealed|Torn open
-STARLIGHT|Glow from the star of the east|Night sky shine|Twinkle
-MERRIMENT|Festive fun|Jollity|Glee
-WINTERTIME|Season of Christmas|Cold months|Snowy time
-CANDLELIT|Like a carol service|Softly glowing|Lit by tapers
-SANTA|Father Christmas|St Nick|Man in the red suit
-CLAUS|Santa's surname|Mrs ___|Kris Kringle's last name
-ELF|Santa's helper|Toy maker|Shelf sitter
-ELVES|Workshop staff|Santa's helpers|Toy makers
-SLEIGH|Santa's ride|Reindeer-drawn sled|Sled
-SLED|Sleigh|Snowy ride|Toboggan
-SACK|Santa's bag|Bag of toys|Gift bag
-TOY|Gift from the workshop|Plaything|Elf product
-TOYS|Workshop output|Playthings|Stocking stuffers
-GIFT|Present|Thing under the tree|Wrapped surprise
-GIFTS|Presents|Things under the tree|Santa's load
-WRAP|Cover a gift|Use paper and tape|Hide a present
-BOW|Gift topper|Ribbon knot|Bit on a parcel
-BOWS|Gift toppers|Ribbon knots|Parcel decorations
-TAG|Gift label|To-and-from card|Name label
-TAGS|Gift labels|To-and-from cards|Name labels
-TREE|Fir in the living room|Spruce with lights|Thing to decorate
-TREES|Firs for sale|Spruces|Lot items
-FIR|Christmas tree|Evergreen|Needled tree
-FIRS|Christmas trees|Evergreens|Needled trees
-PINE|Christmas tree|Scent of the season|Evergreen
-CONE|Pine decoration|Fir fruit|Spray-painted decoration
-CONES|Pine decorations|Fir fruits|Gilded table decor
-STAR|Tree topper|Guide to the manger|Shining light
-STARS|Tree toppers|Lights above Bethlehem|Twinklers
-ANGEL|Tree topper|Gabriel, e.g.|Herald
-ANGELS|Heralds|Tree toppers|Winged singers
-HALO|Angel's ring|Nimbus|Glow above a head
-WINGS|Angel features|Costume parts|Feathered pair
-LIGHT|Tree bulb|Bright glow|Candle
-LIGHTS|Tree twinklers|Strings on the eaves|Fairy ___
-GLOW|Candlelight|Warm light|Firelight
-TINSEL|Shiny tree garland|Sparkly strands|Glittery tree trim
-HOLLY|Prickly green|Red-berried plant|___ and the ivy
-IVY|The holly and the ___|Climbing green|Wreath twiner
-BERRY|Red holly fruit|Little fruit|Mistletoe fruit
-WREATH|Door decoration|Ring of holly|Advent ring
-BAUBLE|Tree decoration|Glass ball|Shiny ornament
-RIBBON|Gift trim|Bow material|Satin strip
-CARD|Season's greetings sender|Mantel item|Posted greeting
-CARDS|Mantel display|Greetings in the post|Season's greetings
-NOEL|Christmas|First ___ (carol)|Yule
-YULE|Christmas|___ log|Midwinter feast
-CAROL|Festive song|Silent Night, e.g.|Doorstep song
-CAROLS|Festive songs|Hymns by candlelight|Doorstep songs
-HYMN|Church song|O Come All Ye Faithful, e.g.|Song of praise
-SING|Go carolling|Croon|Raise a voice
-SANG|Went carolling|Crooned|Gave voice
-SONG|Carol|Tune|Jingle
-CHOIR|Carol singers|Group in the loft|Chorus
-BELL|Sleigh jingler|Church ringer|Jingle ___
-BELLS|Jingle ___|Sleigh jinglers|Church peals
-JINGLE|Bell sound|Catchy tune|Tinkle
-RING|Bells do it|Peal|Chime
-CHIME|Bell sound|Ring|Peal
-CHURCH|Midnight Mass venue|Chapel|Carol service spot
-MASS|Midnight ___|Church service|Service
-PRAY|Kneel at the crib|Give thanks|Worship
-PEACE|___ on earth|Calm|Goodwill partner
-JOY|___ to the World|Delight|Festive feeling
-HOPE|Advent theme|Wish|Faith partner
-LOVE|___ Actually|Affection|Heart's gift
-WISH|Letter to Santa|Hope|Want
-WISHES|Christmas ___|Hopes|Letter contents
-LIST|Santa checks it twice|Gift rundown|Naughty or nice roll
-NICE|Opposite of naughty|Good|Pleasant
-COAL|Naughty child's gift|Lump in a stocking|Fuel
-GOOD|Nice, on Santa's list|Well behaved|Opposite of naughty
-MERRY|___ Christmas!|Jolly|Festive
-JOLLY|Like Santa|Merry|Cheerful
-HAPPY|___ holidays|Glad|Cheerful
-CHEER|Festive spirit|Good ___|Gladness
-CHEERS|Toast at dinner|Bottoms up!|Clinking word
-HO|Santa's laugh syllable|Laugh syllable, said thrice|Santa's chuckle
-EVE|Christmas ___|Night before|December 24th
-DAY|Boxing ___|Christmas ___|Big ___
-BOXING|___ Day|Post-Christmas sales day|December 26th
-STABLE|Nativity setting|Barn|Inn's outbuilding
-MANGER|Crib in a stable|Feeding trough|Away in a ___
-INN|No room there|Hotel|Lodging
-CRIB|Manger|Nativity scene|Baby bed
-BABY|Infant in the manger|Newborn|Little one
-STRAW|Manger bedding|Hay|Stable litter
-HAY|Manger fodder|Straw|Stable feed
-OX|Stable animal|Beast in the crib scene|Yoked beast
-ASS|Stable animal|Donkey|Beast of burden
-DONKEY|Mary's ride|Stable beast|Burro
-LAMB|Shepherd's charge|Young sheep|Nativity animal
-LAMBS|Shepherds' charges|Young sheep|Flock members
-FLOCK|Watched by night|Sheep|Herd
-SHEEP|Flock|Woolly animals|Field grazers
+MANGER|Away in a ___|Crib in the stable|Feeding trough
+STABLE|Nativity setting|No room at the inn, so here|Barn
+SHEPHERDS|Watched their flocks by night|Tea-towel-headed actors|First visitors to the manger
+WISE MEN|Magi|Three kings|Gift bearers from the East
+MAGI|Wise men|Three kings|Followers of the star
+GOLD|Gift of the Magi|Royal gift|Tinsel colour
+MYRRH|Gift of the Magi|Fragrant resin|Third gift
+ANGEL|Gabriel, e.g.|Tree topper|Herald
+GABRIEL|Angel of the Annunciation|Herald angel|Messenger to Mary
 MARY|Mother in the manger|Nativity mother|Virgin ___
 JOSEPH|Mary's husband|Carpenter of Nazareth|Nativity father
-KING|Wise man|Royal visitor|Magus
-KINGS|Wise men|Royal visitors|Three ___
-MAGI|Wise men|Three kings|Gift bearers from the East
-GOLD|Gift of the Magi|Yellow metal|Tinsel colour
-MYRRH|Gift of the Magi|Fragrant resin|Gift in a jar
-EAST|Where the star shone|Orient|Direction of the Magi
-CAMEL|Magi mount|Desert ride|Humped beast
-CAMELS|Magi mounts|Desert rides|Humped beasts
-SNOW|White Christmas stuff|Flakes|Winter blanket
-SNOWY|White, like Christmas|Wintry|Frosted
-FROSTY|___ the Snowman|Icy|Chilly
-FROST|Icy coat|Jack ___|Rime
-ICE|Skating surface|Frozen water|Cake topping
-ICY|Like the roads|Frozen|Slippery
-ICICLE|Frozen drip|Hanging spike|Eaves decoration
-SKATE|Glide on the rink|Ice ___|Blade
-SKATES|Rink footwear|Blades|Gifts for the rink
-RINK|Skating place|Ice arena|Frozen pond
-COLD|December weather|Chilly|Freezing
-CHILL|Winter nip|Cold|Relax by the fire
-WINTER|Christmas season|Cold time|Snowy months
-WHITE|___ Christmas|Snowy|Colour of the beard
-RED|Santa's suit colour|Holly berry colour|Rudolph's nose colour
-GREEN|Holly colour|Tree colour|Grinch colour
-NOSE|Rudolph's glowing feature|Snout|Carrot on a snowman
-COMET|Reindeer|Star with a tail|Blitzen's team-mate
-CUPID|Reindeer|Archer of love|Vixen's team-mate
-VIXEN|Reindeer|Female fox|Comet's team-mate
-DASHER|Reindeer|Team leader on the list|Dancer's team-mate
-DANCER|Reindeer|Ballerina|Prancer's team-mate
-ANTLER|Reindeer part|Headgear on a stag|Hat-band decoration
-HOOF|Reindeer foot|Clatter on the roof|Trotter
-HOOVES|Clatter on the roof|Reindeer feet|Trotters
-ROOF|Where Santa lands|House top|Sleigh landing pad
-SOOT|Santa's chimney stain|Flue dust|Black dust
-HEARTH|Fireplace|Fireside|Where the stockings hang below
-FIRE|Yule log glow|Blaze|Hearth heat
-LOG|Yule ___|Chocolate roll dessert|Hearth fuel
-LOGS|Hearth fuel|Firewood|Yule cakes
-WOOD|Firewood|Timber|Log stack
-WARM|Cosy by the fire|Toasty|Snug
-COSY|Like a fireside|Snug|Warm
-SNUG|Cosy|Warm in bed|Tucked up
-SOCK|Stocking|Footwear gift|Hosiery
-SOCKS|Classic gift|Stocking fillers|Hosiery
-SCARF|Woolly gift|Muffler|Neck warmer
-GLOVES|Woolly gift|Mittens|Hand warmers
-MITTEN|Woolly glove|Hand warmer|Thumb pocket
-JUMPER|Festive knit|Sweater|Pullover
-KNIT|Make a jumper|Purl's partner|Woollen
-WOOL|Jumper fabric|Yarn|Fleece
-HAT|Cracker prize|Santa's cap|Bobble ___
-HATS|Cracker paper crowns|Caps|Bobble ___
-PAPER|Wrapping ___|Cracker hat material|Gift wrap
-CROWN|Cracker hat|Paper hat|King's headgear
-JOKE|Cracker groaner|Gag|Pun on a slip
-JOKES|Cracker groaners|Puns|Gags
-BANG|Cracker sound|Pop|Snap
-SNAP|Cracker sound|Crack|Break
-PULL|Cracker action|Tug|Draw
-TURKEY|Christmas roast|Bird on the table|Big bird
-GOOSE|Traditional roast|Dickensian bird|Bird on the table
-ROAST|Christmas dinner|Cook the bird|Oven dish
+STAR|Tree topper|Guide to Bethlehem|___ of Wonder
+CAROL|Festive song|Silent Night, e.g.|Doorstep song
+CAROLS|Festive songs|Hymns by candlelight|Doorstep songs
+CAROLLERS|Doorstep singers|Choir in the snow|Wassailers
+SILENT NIGHT|Carol first sung in Austria|Stille Nacht|Holy night carol
+JINGLE BELLS|Dashing through the snow song|Sleigh-ride song|One-horse open sleigh tune
+WASSAIL|Spiced ale toast|Go carolling, old style|Here we come a-___
+NOEL|Christmas|The first ___|Yule
+YULE|Christmas|___ log|Midwinter feast
+YULETIDE|Christmas season|Festive time|Noel time
+YULE LOG|Chocolate log cake|Bûche de Noël|Hearth log
+CRACKERS|They go bang at dinner|Paper-hat holders|Pulled at the table
+PAPER HAT|Cracker crown|Dinner headwear|Tissue crown
+TURKEY|Christmas roast|Bird on the table|Wishbone bird
+STUFFING|Sage and onion side|Bird filling|Dressing
+SPROUTS|Divisive greens|Brussels ___|Mini cabbages
+CRANBERRY|Sauce berry|Tart red fruit|Turkey sauce fruit
 GRAVY|Roast sauce|Boat filler|Pour-over
-SPROUT|Green on the plate|Brussels ___|Mini cabbage
-STUFFING|Sage and onion side|Dressing|Bird filling
-HAM|Glazed roast|Boxing Day cold cut|Pig meat
-FIGGY|___ pudding|With figs|Fruity
-PIE|Mince ___|Pastry dish|Pudding alternative
-PIES|Mince ___|Pastries|Bakes
-MINCE|___ pie|Fruit mix|Chop small
-BRANDY|Pudding flame|Butter flavour|Cognac
-FLAME|Pudding light|Fire|Candle tip
-TRIFLE|Layered dessert|Sponge and custard|Bagatelle
-CAKE|Christmas ___|Iced bake|Yule log, e.g.
-ICING|Cake topping|Frosting|Royal ___
-MARZIPAN|Almond cake layer|Almond paste|Sugar paste
-SUGAR|Plum filling|Sweet stuff|Icing base
-PLUM|Sugar ___ fairy|Pudding fruit|Purple fruit
-FAIRY|Sugar plum ___|Tree topper|___ lights
-CANDY|___ cane|Sweets|Treats
-CANE|Candy ___|Striped hook|Stick
-GINGER|___bread man|Spice|Zingy root
-SPICE|Mulled wine addition|Seasoning|Nutmeg, e.g.
-SPICED|Mulled|Seasoned|Gingery
-CLOVE|Orange decoration spike|Spice bud|Pomander stud
-CLOVES|Pomander studs|Mulling spices|Ham spice
-NUTMEG|Eggnog spice|Grated spice|Custard dusting
-ORANGE|Stocking fruit|Clove-studded fruit|Citrus
-NUTS|Bowl on the sideboard|Walnuts and brazils|Crackers' targets
-NUT|Chestnut, e.g.|Kernel|Cracker's target
-WALNUT|Bowl nut|Shelled snack|Brain-like nut
-DATES|Boxed dried fruit|Sticky fruit|Calendar days
-FIG|Pudding fruit|Dried fruit|Leaf for modesty
+PUDDING|Christmas ___|Figgy ___|Flamed dessert
+BRANDY BUTTER|Pudding topping|Hard sauce|Rich pudding spread
+MINCE PIE|Pastry left for Santa|Fruity festive tart|Twelve-day treat
+MINCEMEAT|Mince pie filling|Spiced fruit mix|Suet and fruit mix
+FRUITCAKE|Iced festive bake|Rich cake with marzipan|Dense Christmas cake
+MARZIPAN|Almond paste on the cake|Layer under the icing|Sugary almond sweet
+GINGERBREAD|Man-shaped biscuit|House of biscuit|Spiced festive bake
+CANDY CANE|Striped hook sweet|Peppermint stick|Red-and-white treat
 EGGNOG|Creamy festive drink|Nog|Rum and egg drink
-NOG|Eggnog|Festive drink|Creamy drink
-CIDER|Mulled drink|Apple drink|Wassail base
-WINE|Mulled ___|Red or white|Toast drink
-MULLED|Warmed and spiced|Like gluhwein|Spiced, as wine
+MULLED WINE|Warm spiced red|Gluhwein|Christmas market drink
 SHERRY|Drink left for Santa|Fortified wine|Trifle splash
-PORT|After-dinner drink|Stilton partner|Fortified wine
-TOAST|Raise a glass|Cheers!|Speech
-COOKIE|Left out for Santa|Biscuit|Gingerbread man, e.g.
-MILK|Santa's drink|Glass by the cookies|Cookie partner
-CARROT|Rudolph's snack|Snowman's nose|Orange root
-TREAT|Present|Indulgence|Goody
-TREATS|Goodies|Sweets|Indulgences
-BAKE|Make mince pies|Oven-cook|Roast
-OVEN|Turkey's home|Range|Bake box
-FEAST|Christmas dinner|Banquet|Spread
-DINNER|Christmas ___|Main meal|Feast
-TABLE|Groaning board|Laid dinner spot|Where crackers are pulled
-CANDLE|Advent light|Taper|Table glow
-ADVENT|Season before Christmas|Calendar of doors|Arrival
-DOOR|Advent calendar window|Wreath spot|Entrance
-DOORS|Advent calendar windows|Entrances|Wreath spots
-WEEK|Advent stretch|Seven days|Holiday stretch
-EVENT|Nativity play, e.g.|Occasion|Do
-PARTY|Office do|Festive bash|Shindig
-DANCE|Party move|Ball|Jig
-BALL|Christmas dance|Bauble|Snowball
-GAME|Charades, e.g.|Board ___|Pastime
-GAMES|Party fun|Charades and more|Pastimes
-FILM|It's a Wonderful Life, e.g.|Movie|Christmas telly
-MOVIE|Home Alone, e.g.|Film|Telly treat
-SPIRIT|Christmas ___|Ghost|Mood
-GHOST|Marley, e.g.|Spirit|Christmas Past visitor
-GHOSTS|Scrooge's visitors|Spirits|Phantoms
-MISER|Scrooge|Skinflint|Penny-pincher
-TINY|___ Tim|Wee|Small
-TIM|Tiny ___|Cratchit son|Boy with a crutch
-GRINCH|Christmas stealer|Green grump|Seuss grump
-GRUMP|Grinch|Scrooge|Sourpuss
-BAH|___ humbug!|Scrooge scoff|Pah!
-HUMBUG|Bah ___!|Scrooge's scoff|Mint sweet
-POLE|North ___|Santa's home|Top of the world
-NORTH|___ Pole|Santa's direction|Arctic way
-ARCTIC|Santa's region|Polar|Freezing
-POLAR|___ Express|Arctic|North
-TRAIN|Toy under the tree|Polar Express|Model railway
-SHOP|Hunt for gifts|Store|Buy presents
-SHOPS|Busy stores|Stores|Buys gifts
-SALE|Boxing Day ___|Bargain event|Discount
-SALES|Boxing Day ___|Bargains|Discounts
-MALL|Santa's grotto site|Shopping centre|Arcade
-GROTTO|Santa's ___|Cave|Department store den
-LAP|Santa's knee|Seat for a child|Knees
-KNEE|Santa's seat for kids|Lap|Joint
-BEARD|Santa's white feature|Whiskers|Chin fluff
-BELT|Santa's black band|Waist strap|Buckled band
-BOOTS|Santa's black footwear|Wellies|Snow footwear
-SUIT|Santa's red outfit|Outfit|Costume
-COAT|Santa's red top|Jacket|Winter wear
-FUR|Santa's trim|Pelt|Fluffy edge
-FAMILY|Christmas gathering|Kin|Relatives
-KIDS|Up at dawn on the day|Children|Little ones
-CHILD|Born in Bethlehem|Kid|Little one
-HOME|Driving ___ for Christmas|House|Where the heart is
-HOUSE|Decorated home|Home|Dwelling
-VISIT|See relatives|Call on|Drop by
-GUEST|Christmas visitor|Visitor|Invitee
-GUESTS|Christmas visitors|Visitors|Invitees
-HUG|Festive greeting|Embrace|Squeeze
-KISS|Under the mistletoe|Peck|Smooch
-NAP|Post-dinner snooze|Doze|Forty winks
-SLEEP|Go to ___, Santa's coming|Slumber|Rest
-DREAM|Of a white Christmas|Vision|Wish
-NIGHT|Silent ___|Evening|Holy ___
-SILENT|___ Night|Quiet|Hushed
-HOLY|___ Night|Sacred|Blessed
-STILL|O little town of Bethlehem, how ___ we see thee lie|Quiet|Calm
-CALM|All is ___|Peaceful|Still
-BRIGHT|All is ___|Shining|Gleaming
-SHINE|Star does it|Glow|Gleam
-DAWN|When kids wake|Sunrise|Early light
-EARLY|Kids' wake-up time|At dawn|Not late
-OPEN|Unwrap|Tear into|Undo
-TEAR|Rip the paper|Rip|Rend
-UNWRAP|Open a gift|Undo|Reveal
-SURPRISE|Wrapped secret|Shock|Gift moment
-SECRET|___ Santa|Hidden|Confidential
-LETTER|Note to Santa|Missive|Mail
-POST|Send cards|Mail|Deliver
-STAMP|Card postage|Seal|Christmas ___
-SEASON|Festive ___|Time of year|Yuletide
-TIDE|Yule___|Time|Season
-BOX|Present holder|Carton|Telly, in Britain
-BOXES|Present holders|Cartons|Packages
-TAPE|Wrapping tool|Sticky strip|Sellotape
-BAG|Santa's sack|Gift ___|Sack
-SACKS|Santa's bags|Bags|Hessian holders
-LAND|Sleigh on the roof|Touch down|Alight
-FLY|Reindeer do it|Soar|Take wing
-SKY|Sleigh's path|Heavens|Up above
-MOON|Sleigh crosser|Night light|Lunar body
-GIVE|It's better to ___|Present|Donate
-GIVING|Season of ___|Generous|Presenting
-SHARE|Pass the sprouts|Divide|Split
-KIND|Festive virtue|Caring|Thoughtful
-ALE|Wassail drink|Beer|Pub pint
-ARE|We three kings ___|Exist|Be
-WE|___ three kings|Us|Ourselves
-US|To ___ a child is born|We|Ourselves
-ALL|O come ___ ye faithful|Everyone|Every one
-YE|O come all ___ faithful|You, of old|Thee
-OH|___ Christmas tree|Ah|Wow
-LO|___, how a rose|Behold|See!
-GO|___ tell it on the mountain|Leave|Head off
-TELL|Go ___ it on the mountain|Relate|Inform
-COME|O ___ all ye faithful|Arrive|Approach
-KNOW|Do they ___ it's Christmas?|Realise|Be aware
-DECK|___ the halls|Adorn|Decorate
-HALLS|Deck the ___|Corridors|Passages
-HALL|Decked place|Corridor|Village dance venue
-FA|___ la la|Note in a carol|Fourth note
-LA|Fa ___ (carol refrain)|Note in a carol|Sixth note
-NO|___ room at the inn|Nay|Not one
-ROOM|No ___ at the inn|Space|Chamber
-SO|Merry Christmas, ___ this is...|Thus|Very
-THREE|Kings in the carol|Wise men count|Trio
-TWO|Turtle doves|Pair|Duo
-DOVE|Turtle ___|Peace bird|Cooing bird
-DOVES|Two turtle ___|Peace birds|Cooers
-HEN|French ___|Laying bird|Female bird
-HENS|Three French ___|Layers|Coop birds
-SWAN|Seven ___ a-swimming|Graceful bird|Lake bird
-SWANS|Seven ___ a-swimming|Graceful birds|Lake birds
-GEESE|Six ___ a-laying|Honkers|Gaggle
-PEAR|Partridge's tree|Fruit|Bell-shaped fruit
-TWELVE|Days of Christmas|Dozen|Noon number
-DAYS|Twelve ___ of Christmas|Dates|Holiday stretch
-RINGS|Five gold ___|Bands|Peals
-LORDS|Ten ___ a-leaping|Nobles|Peers
-LEAP|Lords do it|Jump|Bound
-MAIDS|Eight ___ a-milking|Dairy girls|Servants
-PIPERS|Eleven ___ piping|Bagpipe players|Pied ___
-DRUM|Little ___mer Boy|Beat|Tom-tom
-TOP|Spinning toy|Tree peak|Best
-DOLL|Toy under the tree|Plaything|Barbie
-DOLLS|Toys under the tree|Playthings|Barbies
-BIKE|Big gift|Bicycle|Two-wheeler
-KITE|Gift for a breezy day|Flyer|String toy
-PUZZLE|Boxing Day pastime|Jigsaw|Brain teaser
-BOARD|___ games|Plank|Panel
-SHOW|Panto|Performance|Spectacle
-PANTO|Festive stage show|Oh no it isn't! show|Cinderella on stage in December
-STAGE|Panto platform|Boards|Theatre floor
-PLAY|Nativity ___|Drama|Act
-ACT|Panto turn|Perform|Scene
-ROLE|Part in the nativity|Part|Character
-TEA|Cuppa with the mince pies|Brew|Cuppa
-TOWEL|Shepherd's headdress, in school plays|Cloth|Dryer
-TINS|Biscuit holders|Cans|Quality Street holders
-TIN|Biscuit holder|Can|Metal box
-QUEEN|Speech maker at three|Monarch|Royal
-SPEECH|King's three o'clock broadcast|Address|Toast
-TELLY|Christmas ___|TV|Box
-NEW|___ Year next|Fresh|Brand ___
-YEAR|New ___ ahead|Twelvemonth|Annum
-END|Year's ___|Finish|Close
-LAST|___ Christmas, I gave you my heart|Final|Endure
-HEART|Last Christmas, I gave you my ___|Love|Core
-SLEDGE|Toboggan|Snow ride|Hill racer
-HILL|Sledging slope|Rise|Mound
-SLOPE|Sledge run|Incline|Hillside
-SKI|Winter break sport|Glide on snow|Piste board
-PISTE|Ski run|Slope|Snow track
-LODGE|Ski chalet|Cabin|Hut
-CABIN|Snowy hideaway|Hut|Log ___
-CHALET|Alpine lodge|Ski hut|Cabin
-COCOA|Hot chocolate|Mug drink|Fireside drink
-MUG|Cocoa holder|Cup|Festive gift
-CUP|Cocoa holder|Mug|Brew holder
-CREAM|Pudding pourer|Whipped topping|Dairy
-STEAM|Rises from the cocoa|Vapour|Puff
-HOT|___ chocolate|Warm|Toasty
-TOASTY|Fireside warm|Cosy|Warm
-AGLOW|Lit up|Glowing|Radiant
-GLEAM|Bauble shine|Glint|Sparkle
-SILVER|___ bells|Tinsel colour|Metal
-GOLDEN|Like a star|Gilded|Shining
-SHINY|Like a bauble|Glossy|Gleaming
-FUN|Festive frolics|Enjoyment|Laughs
-GLEE|Merriment|Joy|Delight
-EGG|___nog|Breakfast item|Oval
-RUM|Eggnog splash|Sailor's drink|Butter flavour
-BUTTER|Brandy ___|Spread|Rum ___
-BREAD|Ginger___|Loaf|Sauce base
-SAUCE|Bread ___ or cranberry|Gravy|Dressing
-SAGE|Stuffing herb|Herb|Wise one
-SALT|Gravy seasoning|Shaker|Grit for the path
-GRIT|Spread on icy paths|Sand|Courage
-PATH|Icy walkway|Track|Lane
-LANE|Snowy country road|Track|Path
-ROAD|Driving home for Christmas route|Highway|Street
-DRIVE|___ home for Christmas|Motor|Road trip
-CAR|Packed with presents|Auto|Ride
-TRIP|Visit to Gran's|Journey|Outing
-GRAN|Christmas visitor|Nana|Mum's mum, say
-NANA|Gran|Granny|Grandma
-AUNT|Relative with socks|Mum's sister|Relation
-UNCLE|Dad-joke teller|Relative|Mum's brother
-DAD|Turkey carver|Father|Pop
-MUM|Cook in chief|Mother|Ma
-PA|Dad|Father|Pop
-MA|Mum|Mother|Mam
-SON|Born in Bethlehem|Boy|Child
-BOY|Little drummer ___|Lad|Son
-LAD|Boy|Youngster|Chap
-GIRL|Little one|Lass|Daughter
-TOT|Small child|Toddler|Wee one
-TOTS|Small children|Toddlers|Wee ones
-ONE|Twelve days count start|Single|Unit
-TEN|Lords a-leaping|Decade number|Count
-SIX|Geese a-laying|Half a dozen|Number
-NINE|Ladies dancing|Number|Three threes
-FIVE|Gold rings|Hand count|Number
-SEVEN|Swans a-swimming|Number|Days in a week
-EIGHT|Maids a-milking|Octet|Number
-FOUR|Calling birds|Quartet|Number
-CALL|What four birds do|Ring|Phone
-BIRD|Partridge or turkey|Fowl|Robin, e.g.
-BIRDS|Calling ___|Fowl|Robins and wrens
-ROBIN|Card bird|Redbreast|Garden bird
-WREN|Little card bird|Tiny bird|St Stephen's bird
-OWL|Snowy ___|Night bird|Hooter
-TWEE|Overly cute|Saccharine|Dainty
-ELFIN|Like a little helper|Pixie-like|Impish
-SPRITE|Elf|Imp|Pixie
-IMP|Mischievous elf|Rascal|Scamp
-GNOME|Garden elf|Dwarf|Gonk
-ICED|Like the cake|Frosted|Frozen
-NOD|Doze by the fire|Assent|Bob
-DOZE|Snooze|Nap|Drowse
-REST|Boxing Day pastime|Relax|Sleep
-EAT|Feast|Dine|Tuck in
-ATE|Feasted|Dined|Tucked in
-FULL|After the pudding|Stuffed|Sated
-LEFT|___overs|Remaining|Gone
-OVER|Christmas is ___|Done|Finished
-ENDS|Season ___|Finishes|Tips
-ON|Lights ___|Switched in|Atop
-UP|Tree's ___|Raised|Awake
-AT|Home ___ Christmas|Located|In
-IN|Snowed ___|Home|At home
-TO|___ and from on the tag|Bound for|Until
-FROM|To and ___ on the tag|Sent by|Out of
-IT|Do they know ___'s Christmas?|That thing|Tag player
-IS|All ___ calm|Exists|Be
-BE|Let it ___|Exist|Live
-LET|___ it snow|Allow|Permit
-SEE|___ amid the winter's snow|Look|Spot
-OLD|___ Saint Nick|Aged|Vintage
-SAINT|___ Nick|Holy one|St
-NICK|Saint ___|Santa|Steal
-STEAL|What the Grinch did|Pinch|Nick
-OFF|Day ___|Away|Not working
-BREAK|Christmas ___|Rest|Snap
-FREE|Day ___|At liberty|Gratis
-NEEDLE|Fir leaf|Pine drop|Sewing tool
-SPRUCE|Christmas tree|Fir|Smarten up
-BRANCH|Bough|Tree arm|Limb
-BOUGH|Deck the halls with ___s|Branch|Limb
-BOUGHS|Deck the halls with them|Branches|Limbs
-UM|Hesitant start to a wish list|Er...|Pause before naming a gift
-TRIO|Three wise men, e.g.|Threesome of kings|Three French hens, e.g.
-OPTED|Chose turkey over goose|Picked|Went for the pudding
-EL|___ Nino, named for the Christ child|Spanish article|Article in Feliz Navidad country
-DEAR|___ Santa (letter opener)|Beloved|Pricey, like last-minute gifts
-PERIOD|Holiday ___|Festive stretch|Time between Christmas and New Year
-ANT|Not even a mouse stirred, nor this tiny worker|Colony insect|Tiny worker, like an elf
-ODD|Like one sock in a stocking|Strange|Like a lone mitten
-YEN|Longing for snow|Craving|Desire for figgy pudding
-EYES|Two coal ___ on a snowman|Peepers|What Santa twinkles with
-AD|Christmas TV commercial|Shop window promo|Festive commercial
-TRAIL|Sleigh tracks in the snow|Path|Reindeer tracks
-RATIO|Elves to Santa, e.g.|Proportion|Flour to butter, in mince pie pastry
-FACE|Santa's rosy one|Mug|Snowman's front
-DIETS|January resolutions|Food plans after the feast|Post-holiday regimes
-ENDED|Like the twelve days by January 6th|Finished|Over
-STEAK|Alternative to turkey|Beef cut|Boxing Day fry-up
-AM|Early hours of Christmas morning|Morning|Before noon
-ARM|One full of presents|Limb|Sleeve filler
-ID|Proof of age at the office party bar|Ego|Card at the door
-BYE|Santa's farewell|Farewell|Cheerio
-VOTES|Christmas No. 1 picks|Ballots|Polls for best jumper
-RISEN|Like Christmas bread dough|Up|Proved, like a panettone
+SNOWMAN|Carrot-nosed figure|Frosty, e.g.|Garden figure in a scarf
+FROSTY|___ the Snowman|Icy|Snowman of song
+SNOWFLAKE|Unique crystal|Paper cut-out|Six-sided flake
+SNOWBALL|Winter missile|Icy ball|Fight ammunition
+SCROOGE|Bah, humbug! miser|Ebenezer|Dickens' skinflint
+HUMBUG|Bah, ___!|Scrooge's scoff|Mint sweet
+MARLEY|Scrooge's ghostly partner|Jacob ___|Dead as a doornail ghost
+TINY TIM|God bless us, every one! boy|Cratchit son|Boy with a crutch
+CRATCHIT|Bob, Scrooge's clerk|Tiny Tim's family|Underpaid clerk's surname
+GRINCH|Christmas stealer|Green Seuss grump|Whoville villain
+NUTCRACKER|Tchaikovsky ballet|Wooden soldier|Clara's gift
+SUGAR PLUM|___ fairy|Ballet fairy|Sweet of the dreams
+ELF|Buddy, in a Will Ferrell film|Santa's helper|Shelf sitter
+HOME ALONE|Kevin's Christmas film|Film with Kevin and two burglars|Macaulay Culkin hit
+PANTO|Festive stage show|Oh no it isn't! show|Pantomime
+BOXING DAY|December 26th|Day for sales and football|St Stephen's Day
+EVE|Christmas ___|Night before|December 24th
+GIFTS|Presents|Things under the tree|Santa's load
+PRESENTS|Gifts under the tree|Wrapped surprises|Santa's sackful
+WRAPPING|Paper on gifts|Gift paper|Torn off in the morning
+RIBBON|Gift trim|Bow material|Satin strip
+SACK|Santa's bag|Bag of toys|Hessian gift bag
+TOYS|Workshop output|Playthings|Stocking stuffers
+LETTER|Note to Santa|Wish list|Post to the North Pole
+NAUGHTY|On the coal list|Bad, to Santa|Mischievous
+NICE|Opposite of naughty|Santa's good list|Pleasant
+COAL|Naughty child's gift|Lump in a stocking|Bad-list present
+SLEIGH BELLS|Jingling harness|Ring-ting-tingling sound|Bells on the reins
+ICICLES|Frozen drips|Eaves spikes|Dripping lights
+FROST|Jack ___|Rime|Icy coat
+SNOW|White Christmas wish|Flakes|Powder
+CHURCH|Midnight service venue|Carol service spot|Chapel
+CANDLE|Advent light|Christingle centre|Taper
+CHRISTINGLE|Orange with a candle|Children's candle service|Orange, ribbon and sweets
+EPIPHANY|January 6th feast|Magi's visit day|Twelfth day
